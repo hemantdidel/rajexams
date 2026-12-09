@@ -143,9 +143,15 @@
         </div>
     </main>
 
-    <footer class="bg-slate-900 text-slate-400 text-xs text-center py-4">
-        © 2026 RajExams • राजस्थान इतिहास एवं प्रतियोगी परीक्षा नोट्स
-    </footer>
+    <div id="footer2"></div>
+<script>
+    fetch('components/footer2.html')
+        .then(res => res.text())
+        .then(data => {
+            // रूट पेज के लिए लिंक को ../index.html से index.html में एडजस्ट करें
+            document.getElementById('footer2').innerHTML = data.replace(/\.\.\//g, '');
+        });
+</script>
 
 </body>
 </html>
