@@ -1,0 +1,1721 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>आमेर एवं जयपुर का कछवाहा राजवंश — गुलाबी नगरी वंशावली एवं इतिहास</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Yatra One & Noto Serif Devanagari for Pink City Royal Heritage -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700;800&family=Yatra+One&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            displayHindi: ['"Yatra One"', 'serif'],
+            serifHindi: ['"Noto Serif Devanagari"', 'serif'],
+          },
+          colors: {
+            pinkcity: {
+              deep: '#500724',
+              rose: '#9d174d',
+              terracotta: '#be185d',
+              blush: '#fff1f2',
+              petal: '#ffe4e6',
+              card: '#fffbfc',
+              emerald: '#065f46',
+              emeraldBright: '#047857',
+              rosegold: '#e11d48'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Noto Serif Devanagari', serif;
+      background-color: #fff1f2;
+      /* Delicate Jaipur Lattice (Jali) Geometric Background */
+      background-image:
+        radial-gradient(circle at 24px 24px, rgba(190, 24, 93, 0.08) 2px, transparent 2.5px),
+        radial-gradient(circle at 0px 0px, rgba(6, 95, 70, 0.07) 2px, transparent 2.5px),
+        linear-gradient(to right, rgba(225, 29, 72, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(225, 29, 72, 0.04) 1px, transparent 1px);
+      background-size: 48px 48px, 48px 48px, 24px 24px, 24px 24px;
+      color: #2d0a18;
+      overflow-x: hidden;
+    }
+
+    h1, .pinkcity-title {
+      font-family: 'Yatra One', 'Noto Serif Devanagari', serif;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #ffe4e6;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #9d174d;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #500724;
+    }
+
+    /* Hawa Mahal Lotus Dome Arch Frame for Portraits */
+    .hawa-mahal-arch {
+      border-radius: 50% 50% 16px 16px / 44% 44% 16px 16px;
+    }
+
+    /* Pink City Terracotta Card */
+    .jaipur-card {
+      background: linear-gradient(180deg, #ffffff 0%, #fff5f7 100%);
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .jaipur-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 30px -10px rgba(157, 23, 77, 0.26);
+      border-color: #9d174d;
+    }
+
+    /* Emerald & Rose Glow for Iconic Rulers */
+    @keyframes emeraldGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(4, 120, 87, 0.32); }
+      50% { box-shadow: 0 0 0 7px rgba(4, 120, 87, 0); }
+    }
+    .iconic-kachwaha {
+      animation: emeraldGlow 3s infinite;
+    }
+
+    /* Tree Viewport Dragging */
+    #treeViewport {
+      cursor: grab;
+      user-select: none;
+    }
+    #treeViewport:active {
+      cursor: grabbing;
+    }
+
+    /* Modal Entry Animation */
+    @keyframes lotusReveal {
+      from { opacity: 0; transform: scale(0.95) translateY(14px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .modal-reveal {
+      animation: lotusReveal 0.24s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- =========================================================
+       PINK CITY ROYAL HEADER (AMER & JAIPUR KACHWAHA DYNASTY)
+       ========================================================= -->
+  <header class="bg-gradient-to-r from-[#4a0620] via-[#9d174d] to-[#500724] text-rose-50 border-b-4 border-emerald-400 shadow-2xl sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 py-3.5 sm:py-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+        
+        <!-- Royal Crest & Title -->
+        <div class="flex items-center gap-3.5">
+          <!-- Kachwaha Panchranga & Surya Emblem -->
+          <div class="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-emerald-400 via-amber-300 to-rose-500 p-0.5 shadow-lg flex-shrink-0">
+            <div class="w-full h-full rounded-full bg-[#4a0620] flex items-center justify-center border border-rose-200/80">
+              <svg class="w-8 h-8 text-amber-300" viewBox="0 0 64 64" fill="none">
+                <!-- Lotus Dome + Sun Crest -->
+                <circle cx="32" cy="30" r="11" stroke="currentColor" stroke-width="2.2" fill="rgba(16,185,129,0.2)"/>
+                <path d="M32 8V15M32 45V52M10 30H17M47 30H54M16.5 14.5L21.5 19.5M42.5 40.5L47.5 45.5M47.5 14.5L42.5 19.5M21.5 40.5L16.5 45.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                <path d="M18 55C22 50 42 50 46 55" stroke="#34d399" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-[11px] tracking-wider bg-emerald-500/25 text-emerald-200 border border-emerald-300/50 px-2.5 py-0.5 rounded-full font-semibold">
+                यतो धर्मस्ततो जयः
+              </span>
+              <span class="text-xs text-rose-200 font-medium">
+                1137 ई. – 1971 ई. (39 शासक)
+              </span>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-normal text-amber-200 tracking-wide mt-0.5">
+              आमेर एवं जयपुर का कछवाहा राजवंश
+            </h1>
+            <p class="text-xs sm:text-sm text-rose-100/85">
+              दुलहराय से सवाई भवानी सिंह तक संपूर्ण वंशावली ट्री चार्ट, शाही चित्र (DP) एवं गुलाबी नगरी का गौरवशाली इतिहास
+            </p>
+          </div>
+        </div>
+
+        <!-- Search & Dual View Switcher -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <!-- Search Bar -->
+          <div class="relative flex-grow sm:flex-grow-0">
+            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-pinkcity-rose text-xs"></i>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="शासक, हवा महल, जंतर मंतर या युद्ध..."
+              class="w-full sm:w-64 pl-9 pr-3 py-2 rounded-full bg-white text-stone-900 placeholder-stone-500 text-sm border-2 border-rose-300 focus:outline-none focus:border-emerald-400 shadow-inner"
+            />
+          </div>
+
+          <!-- View Switcher -->
+          <div class="inline-flex rounded-full bg-[#330416] p-1 border border-rose-300/40 shadow-inner">
+            <button
+              id="btnTreeView"
+              onclick="switchView('tree')"
+              class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 bg-gradient-to-r from-emerald-500 to-teal-600 text-white shadow transition"
+            >
+              <i class="fa-solid fa-sitemap"></i> वंशावली ट्री
+            </button>
+            <button
+              id="btnTimelineView"
+              onclick="switchView('timeline')"
+              class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 text-rose-100 hover:text-white transition"
+            >
+              <i class="fa-solid fa-timeline"></i> कालक्रम सूची
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       ERA FILTER RIBBON
+       ========================================================= -->
+  <section class="bg-[#ffe4e6]/90 border-b border-rose-300 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+      
+      <!-- Era Filter Buttons -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0">
+        <span class="text-xs font-bold text-pinkcity-deep whitespace-nowrap flex items-center gap-1">
+          <i class="fa-solid fa-crown text-pinkcity-emeraldBright"></i> कालखंड:
+        </span>
+        <button onclick="filterEra('all')" data-era="all" class="era-btn active px-3.5 py-1 rounded-full text-xs font-semibold bg-pinkcity-rose text-white shadow whitespace-nowrap">
+          सभी शासक (39)
+        </button>
+        <button onclick="filterEra('early_amer')" data-era="early_amer" class="era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-stone-800 border border-rose-300 hover:bg-rose-100 whitespace-nowrap">
+          1. प्रारंभिक आमेर काल (1137–1548)
+        </button>
+        <button onclick="filterEra('mughal_alliance')" data-era="mughal_alliance" class="era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-stone-800 border border-rose-300 hover:bg-rose-100 whitespace-nowrap">
+          2. मुगल-कछवाहा मैत्री काल (1548–1699)
+        </button>
+        <button onclick="filterEra('sawai_jaipur')" data-era="sawai_jaipur" class="era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-stone-800 border border-rose-300 hover:bg-rose-100 whitespace-nowrap">
+          3. जयपुर स्थापना व सवाई काल (1699–1835)
+        </button>
+        <button onclick="filterEra('pink_modern')" data-era="pink_modern" class="era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-stone-800 border border-rose-300 hover:bg-rose-100 whitespace-nowrap">
+          4. गुलाबी नगरी व एकीकरण काल (1835–1971)
+        </button>
+      </div>
+
+      <!-- User Tip -->
+      <div class="text-xs text-pinkcity-deep font-medium flex items-center gap-1.5">
+        <i class="fa-solid fa-hand-pointer text-pinkcity-emeraldBright"></i>
+        <span>किसी भी शासक के कार्ड पर क्लिक कर पूरा इतिहास व कार्य देखें</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       VIEW 1: INTERACTIVE GENEALOGICAL TREE CHART
+       ========================================================= -->
+  <main id="treeViewContainer" class="flex-grow relative flex flex-col">
+    
+    <!-- Floating Zoom Controls -->
+    <div class="fixed bottom-5 right-5 z-30 flex flex-col gap-1.5 bg-white/95 backdrop-blur p-2 rounded-2xl shadow-xl border-2 border-rose-300">
+      <button onclick="zoomTree(0.12)" title="ज़ूम इन" class="w-9 h-9 rounded-xl bg-rose-50 hover:bg-pinkcity-rose hover:text-white text-pinkcity-deep font-bold flex items-center justify-center transition">
+        <i class="fa-solid fa-plus"></i>
+      </button>
+      <button onclick="resetTreeZoom()" title="सामान्य आकार (100%)" class="w-9 h-9 rounded-xl bg-emerald-50 hover:bg-pinkcity-emeraldBright hover:text-white text-pinkcity-emerald text-[11px] font-bold flex items-center justify-center transition">
+        100%
+      </button>
+      <button onclick="zoomTree(-0.12)" title="ज़ूम आउट" class="w-9 h-9 rounded-xl bg-rose-50 hover:bg-pinkcity-rose hover:text-white text-pinkcity-deep font-bold flex items-center justify-center transition">
+        <i class="fa-solid fa-minus"></i>
+      </button>
+    </div>
+
+    <!-- Legend Strip -->
+    <div class="max-w-7xl mx-auto w-full px-4 pt-4">
+      <div class="bg-white/90 border border-rose-300 rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-700 shadow-sm">
+        <div class="flex flex-wrap items-center gap-4">
+          <span class="flex items-center gap-1.5 font-semibold text-pinkcity-emerald">
+            <span class="w-3 h-3 rounded-full bg-emerald-600 ring-2 ring-rose-300 inline-block"></span> प्रतापी / युगप्रवर्तक शासक
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-6 h-0.5 bg-pinkcity-rose inline-block"></span> प्रत्यक्ष वंशक्रम (पिता-पुत्र)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-6 h-0.5 border-t-2 border-dashed border-emerald-700 inline-block"></span> भ्राता / दत्तक उत्तराधिकार
+          </span>
+        </div>
+        <div class="text-pinkcity-rose font-semibold">
+          <i class="fa-solid fa-arrows-up-down-left-right mr-1"></i> माउस या उंगली से ड्रैग कर वंशावली चार्ट घुमाएं
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Pan & Zoom Viewport -->
+    <div id="treeViewport" class="w-full flex-grow overflow-auto py-8 px-4">
+      <div id="treeCanvas" class="mx-auto transition-transform duration-150 origin-top" style="min-width: 1100px; max-width: 1260px;">
+        <!-- Tree Chart Rendered Dynamically -->
+      </div>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       VIEW 2: CHRONOLOGICAL TIMELINE LIST
+       ========================================================= -->
+  <main id="timelineViewContainer" class="hidden flex-grow max-w-5xl mx-auto w-full px-4 py-8">
+    <div id="timelineList" class="space-y-5">
+      <!-- Timeline Cards Rendered Dynamically -->
+    </div>
+  </main>
+
+  <!-- =========================================================
+       RULER DETAILED PROFILE MODAL
+       ========================================================= -->
+  <div id="rulerModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white border-2 border-rose-400 rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl modal-reveal my-auto">
+      
+      <!-- Modal Top Pink City Header -->
+      <div class="bg-gradient-to-r from-[#4a0620] via-[#9d174d] to-[#500724] p-5 sm:p-6 text-rose-50 relative border-b-4 border-emerald-400">
+        <button onclick="closeModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/30 hover:bg-emerald-500 hover:text-white text-white flex items-center justify-center transition">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+
+        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
+          <!-- Hawa Mahal Lotus Dome Portrait -->
+          <div id="modalAvatar" class="w-28 h-32 sm:w-32 sm:h-36 hawa-mahal-arch border-4 border-amber-300 shadow-2xl overflow-hidden bg-rose-100 flex-shrink-0">
+            <!-- Portrait SVG -->
+          </div>
+
+          <!-- Header Info -->
+          <div class="text-center sm:text-left flex-grow">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-1.5">
+              <span id="modalOrderBadge" class="bg-emerald-400 text-stone-950 text-xs font-extrabold px-3 py-0.5 rounded-full">
+                शासक #1
+              </span>
+              <span id="modalEraBadge" class="bg-white/15 border border-rose-200/40 text-rose-100 text-xs px-3 py-0.5 rounded-full">
+                प्रारंभिक आमेर काल
+              </span>
+            </div>
+
+            <h2 id="modalName" class="text-2xl sm:text-3xl font-bold text-amber-200">
+              दुलहराय (तेजकरण)
+            </h2>
+            <p id="modalTitle" class="text-sm sm:text-base text-rose-100 font-medium mt-0.5">
+              ढूंढाड़ में कछवाहा राजवंश के संस्थापक
+            </p>
+
+            <!-- Reign & Lineage Badges -->
+            <div class="mt-3.5 flex flex-wrap justify-center sm:justify-start gap-2 text-xs">
+              <div class="bg-black/30 border border-rose-300/40 px-3 py-1.5 rounded-xl">
+                <span class="text-amber-300 font-bold"><i class="fa-regular fa-calendar-days mr-1"></i>शासनकाल:</span>
+                <span id="modalReign" class="font-semibold">1137 – 1170 ई.</span>
+              </div>
+              <div class="bg-black/30 border border-rose-300/40 px-3 py-1.5 rounded-xl">
+                <span class="text-emerald-300 font-bold"><i class="fa-solid fa-sitemap mr-1"></i>वंश परिचय:</span>
+                <span id="modalRelation">सोढ़देव के पुत्र</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Content Body -->
+      <div class="p-5 sm:p-6 space-y-5 max-h-[65vh] overflow-y-auto bg-[#fffbfc]">
+        
+        <!-- Historical Overview -->
+        <div class="bg-[#fff1f2] border-l-4 border-pinkcity-rose rounded-r-2xl p-4">
+          <h3 class="text-sm font-bold text-pinkcity-rose uppercase tracking-wider mb-1 flex items-center gap-2">
+            <i class="fa-solid fa-scroll text-pinkcity-emeraldBright"></i> ऐतिहासिक परिचय
+          </h3>
+          <p id="modalSummary" class="text-sm sm:text-base text-stone-800 leading-relaxed"></p>
+        </div>
+
+        <!-- Two Column Grid: Works & Battles -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Major Works -->
+          <div class="bg-white border border-rose-200 rounded-2xl p-4 shadow-sm">
+            <h3 class="text-base font-bold text-pinkcity-rose mb-2.5 flex items-center gap-2 border-b border-rose-100 pb-1.5">
+              <i class="fa-solid fa-gem text-pinkcity-emeraldBright"></i> प्रमुख कार्य एवं उपलब्धियां
+            </h3>
+            <ul id="modalWorks" class="space-y-2 text-sm text-stone-800"></ul>
+          </div>
+
+          <!-- Battles & Treaties -->
+          <div class="bg-white border border-emerald-200 rounded-2xl p-4 shadow-sm">
+            <h3 class="text-base font-bold text-pinkcity-emerald mb-2.5 flex items-center gap-2 border-b border-emerald-100 pb-1.5">
+              <i class="fa-solid fa-shield-halved text-pinkcity-rose"></i> प्रमुख युद्ध, संधियां व घटनाएं
+            </h3>
+            <ul id="modalBattles" class="space-y-2 text-sm text-stone-800"></ul>
+          </div>
+        </div>
+
+        <!-- Architecture & Cultural Legacy -->
+        <div class="bg-gradient-to-r from-rose-50 via-pink-50 to-emerald-50 border border-rose-300 rounded-2xl p-4 flex items-start gap-3">
+          <div class="w-10 h-10 rounded-xl bg-pinkcity-rose text-amber-200 flex items-center justify-center flex-shrink-0 mt-0.5 shadow">
+            <i class="fa-solid fa-landmark"></i>
+          </div>
+          <div>
+            <h4 class="text-sm font-bold text-pinkcity-deep">स्थापत्य, कला एवं गुलाबी नगरी विरासत</h4>
+            <p id="modalArchitecture" class="text-sm text-stone-800 mt-0.5 leading-relaxed"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Navigation Footer -->
+      <div class="bg-[#ffe4e6] px-5 py-3 border-t border-rose-300 flex items-center justify-between gap-2">
+        <button id="btnPrevRuler" onclick="navigateRuler(-1)" class="px-4 py-2 rounded-full bg-white hover:bg-pinkcity-rose hover:text-white text-stone-800 font-semibold text-xs sm:text-sm border border-rose-300 transition flex items-center gap-1.5">
+          <i class="fa-solid fa-arrow-left"></i> <span id="prevRulerName">पिछले शासक</span>
+        </button>
+        <button onclick="closeModal()" class="px-5 py-2 rounded-full bg-pinkcity-rose text-white font-semibold text-xs sm:text-sm hover:bg-pinkcity-deep transition shadow">
+          बंद करें
+        </button>
+        <button id="btnNextRuler" onclick="navigateRuler(1)" class="px-4 py-2 rounded-full bg-white hover:bg-pinkcity-rose hover:text-white text-stone-800 font-semibold text-xs sm:text-sm border border-rose-300 transition flex items-center gap-1.5">
+          <span id="nextRulerName">अगले शासक</span> <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="bg-[#4a0620] text-rose-200/90 text-center py-4 px-4 text-xs border-t-2 border-emerald-400 mt-auto">
+    <p>आमेर एवं गुलाबी नगरी जयपुर का गौरवशाली कछवाहा राजवंश • राजस्थान इतिहास एवं संस्कृति अध्ययन पोर्टल</p>
+  </footer>
+
+  <!-- =========================================================
+       JAVASCRIPT: COMPLETE 39 KACHWAHA RULERS (1137 - 1971 CE)
+       ========================================================= -->
+  <script>
+    /**
+     * आमेर एवं जयपुर के कछवाहा राजवंश के सभी 39 शासकों का संपूर्ण कालक्रम डेटा
+     * किसी भी शासक की असली फोटो लगाने हेतु `customImage` में इमेज URL डाल सकते हैं।
+     */
+    const kachwahaRulers = [
+      {
+        id: 1,
+        name: "दुलहराय (तेजकरण)",
+        reign: "1137 – 1170 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "ढूंढाड़ में कछवाहा राजवंश के संस्थापक",
+        relation: "नरवर (ग्वालियर) के शासक सोढ़देव के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fde047", skin: "#e0ac69", beard: "full", tilak: true, bg: "#500724" },
+        summary: "दुलहराय (मूल नाम तेजकरण) ने 1137 ई. में ग्वालियर (नरवर) से आकर ढूंढाड़ क्षेत्र में कछवाहा राजवंश की नींव रखी। उन्होंने बड़गुर्जरों से दौसा और मीणाओं से मांची छीनकर अपना राज्य स्थापित किया।",
+        works: [
+          "1137 ई. में दौसा को जीतकर कछवाहा वंश की प्रथम राजधानी बनाया।",
+          "मांची के मीणाओं को पराजित कर इसका नाम 'रामगढ़' रखा और कुलदेवी जमवाय माता का मंदिर बनवाया।"
+        ],
+        battles: [
+          "दौसा के बड़गुर्जरों और मांची-भांडारेज के मीणा शासकों पर निर्णायक विजय।"
+        ],
+        architecture: "जमवारामगढ़ में कछवाहा वंश की कुलदेवी 'जमवाय माता' के भव्य मंदिर का निर्माण करवाया।"
+      },
+      {
+        id: 2,
+        name: "काकिलदेव",
+        reign: "1170 – 1216 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर (अम्बावती) को राजधानी बनाने वाले शासक",
+        relation: "दुलहराय के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fbbf24", skin: "#dca56a", beard: "full", tilak: true, bg: "#4a0620" },
+        summary: "काकिलदेव ने 1207 ई. में सुसावत मीणाओं से आमेर (अम्बावती) छीना और इसे कछवाहा वंश की राजधानी बनाया, जो अगले 520 वर्षों तक राजधानी रही।",
+        works: [
+          "1207 ई. में आमेर को जीतकर ढूंढाड़ की नई राजधानी बनाया।",
+          "मेड़ और बैराठ क्षेत्र तक राज्य की सीमाओं का विस्तार किया।"
+        ],
+        battles: [
+          "सुसावत मीणाओं व यादवों के विरुद्ध सफल सैन्य अभियान।"
+        ],
+        architecture: "आमेर में 'अंबिकेश्वर महादेव मंदिर' एवं प्रारंभिक गढ़ का निर्माण करवाया।"
+      },
+      {
+        id: 3,
+        name: "हनुदेव",
+        reign: "1216 – 1232 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर के प्रारंभिक सुदृढ़ीकरण शासक",
+        relation: "काकिलदेव के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#db2777", trim: "#fef08a", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#831843" },
+        summary: "हनुदेव ने अपने पिता काकिलदेव द्वारा स्थापित आमेर राजधानी की सुरक्षा और प्रशासनिक व्यवस्था को सुदृढ़ किया।",
+        works: [
+          "आमेर के आसपास के स्थानीय सामंतों को संगठित रखा।"
+        ],
+        battles: [
+          "सीमांत क्षेत्रों में स्थानीय विद्रोहों का दमन।"
+        ],
+        architecture: "आमेर दुर्ग की प्रारंभिक सुरक्षा दीवारों का विस्तार।"
+      },
+      {
+        id: 4,
+        name: "जान्हड़देव",
+        reign: "1232 – 1253 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "ढूंढाड़ रक्षक शासक",
+        relation: "हनुदेव के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be123c", trim: "#fbbf24", skin: "#d8a060", beard: "full", tilak: true, bg: "#4c0519" },
+        summary: "जान्हड़देव ने दिल्ली सल्तनत के प्रारंभिक आक्रमणों के दौर में आमेर की स्वाधीनता को अक्षुण्ण बनाए रखा।",
+        works: [
+          "आमेर राज्य की आंतरिक शांति और कृषि व्यवस्था को बढ़ावा दिया।"
+        ],
+        battles: [
+          "तुर्क आक्रमणकारियों से ढूंढाड़ की रक्षा।"
+        ],
+        architecture: "आमेर की पहाड़ियों में जल संग्रहण हेतु बावड़ियों का निर्माण।"
+      },
+      {
+        id: 5,
+        name: "पजवनराय",
+        reign: "1253 – 1276 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "पृथ्वीराज चौहान के वीर सेनापति",
+        relation: "जान्हड़देव के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#500724" },
+        summary: "पजवनराय अद्वितीय योद्धा और सम्राट पृथ्वीराज चौहान तृतीय के प्रमुख सामंत व सेनापति थे। उन्होंने 64 युद्धों में भाग लिया और संयोगिता हरण के समय कन्नौज की सेना को रोके रखा।",
+        works: [
+          "पृथ्वीराज चौहान के भरोसेमंद सेनानायक के रूप में कछवाहा शक्ति की प्रतिष्ठा बढ़ाई।",
+          "महोबा युद्ध में चंदेल सेनापति आल्हा-ऊदल के विरुद्ध वीरता दिखाई।"
+        ],
+        battles: [
+          "कन्नौज का युद्ध: संयोगिता को दिल्ली ले जाते समय जयचंद की विशाल सेना से लड़ते हुए वीरगति पाई।"
+        ],
+        architecture: "आमेर में सैन्य चौकियों व कोटड़ियों का विस्तार।"
+      },
+      {
+        id: 6,
+        name: "मलयसी",
+        reign: "1276 – 1317 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "दीर्घकालीन शासक",
+        relation: "पजवनराय के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fde047", skin: "#dca56a", beard: "full", tilak: true, bg: "#831843" },
+        summary: "मलयसी ने 41 वर्षों तक आमेर पर शासन किया और खिलजी सल्तनत के कठिन समय में भी कछवाहा राज्य को सुरक्षित रखा।",
+        works: [
+          "अलाउद्दीन खिलजी के राजस्थान अभियानों के दौरान कूटनीति से आमेर को विनाश से बचाया।"
+        ],
+        battles: [
+          "स्थानीय जागीरदारों के विद्रोहों का दमन।"
+        ],
+        architecture: "आमेर के मंदिरों व जल कुंडों का संरक्षण।"
+      },
+      {
+        id: 7,
+        name: "विजयदेव",
+        reign: "1317 – 1335 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर के शासक",
+        relation: "मलयसी के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#e11d48", trim: "#fef08a", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#881337" },
+        summary: "विजयदेव ने आमेर की प्रशासनिक व्यवस्था को सुचारू रूप से संचालित किया और सामंतों में एकता बनाए रखी।",
+        works: [
+          "ढूंढाड़ क्षेत्र में व्यापारिक मार्गों की सुरक्षा सुनिश्चित की।"
+        ],
+        battles: [
+          "सीमांत झड़पों में आमेर की सीमाओं की रक्षा।"
+        ],
+        architecture: "आमेर घाटी में सुरक्षा द्वारों का निर्माण।"
+      },
+      {
+        id: 8,
+        name: "राजदेव",
+        reign: "1335 – 1366 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "कछवाहा राजवंश के विस्तारक",
+        relation: "विजयदेव के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fbbf24", skin: "#d8a060", beard: "full", tilak: true, bg: "#500724" },
+        summary: "राजदेव ने 31 वर्षों तक शासन किया और आमेर के प्राचीन राजमहल (कदमी महल) की नींव रखी।",
+        works: [
+          "आमेर में प्राचीन 'कदमी महल' का निर्माण करवाया, जहाँ आगे चलकर जयपुर के सभी राजाओं का राजतिलक होता था।"
+        ],
+        battles: [
+          "तुगलक काल की अस्थिरता के बीच आमेर को स्वायत्त बनाए रखा।"
+        ],
+        architecture: "आमेर दुर्ग का सबसे प्राचीन भाग 'कदमी महल' इन्हीं के द्वारा निर्मित है।"
+      },
+      {
+        id: 9,
+        name: "किल्हणदेव",
+        reign: "1366 – 1388 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर के पराक्रमी शासक",
+        relation: "राजदेव के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be123c", trim: "#fde047", skin: "#e0ac69", beard: "full", tilak: true, bg: "#4c0519" },
+        summary: "किल्हणदेव ने अपने पिता राजदेव के निर्माण कार्यों को आगे बढ़ाया और कछवाहा सामंतों की शक्ति को संगठित किया।",
+        works: [
+          "आमेर के आसपास नए गांव बसाकर कृषि उत्पादन बढ़ाया।"
+        ],
+        battles: [
+          "मेवात के आक्रमणकारियों को ढूंढाड़ की सीमा से खदेड़ा।"
+        ],
+        architecture: "आमेर में प्राचीन शिवालयों का जीर्णोद्धार।"
+      },
+      {
+        id: 10,
+        name: "कुंतलदेव",
+        reign: "1388 – 1406 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर के शासक",
+        relation: "किल्हणदेव के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fef08a", skin: "#dca56a", beard: "mustache", tilak: true, bg: "#831843" },
+        summary: "कुंतलदेव के समय तैमूर के आक्रमण (1398 ई.) के कारण उत्तर भारत में अराजकता फैली, किंतु उन्होंने आमेर को सुरक्षित रखा।",
+        works: [
+          "अकाल और राजनीतिक अस्थिरता के दौर में प्रजा को संरक्षण दिया।"
+        ],
+        battles: [
+          "सीमावर्ती सामंतों पर नियंत्रण बनाए रखा।"
+        ],
+        architecture: "आमेर दुर्ग की प्राचीरों का सुदृढ़ीकरण।"
+      },
+      {
+        id: 11,
+        name: "जुणसीदेव",
+        reign: "1406 – 1428 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर के शासक",
+        relation: "कुंतलदेव के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fbbf24", skin: "#e0ac69", beard: "full", tilak: true, bg: "#500724" },
+        summary: "जुणसीदेव ने 22 वर्षों तक शांतिपूर्ण शासन किया और आमेर को सांस्कृतिक केंद्र के रूप में विकसित किया।",
+        works: [
+          "आमेर में मंदिरों व धर्मशालाओं के निर्माण को प्रोत्साहन दिया।"
+        ],
+        battles: [
+          "मेवात व अलवर क्षेत्र के विद्रोहियों पर विजय।"
+        ],
+        architecture: "आमेर घाटी में मावठा झील के प्रारंभिक बांध का विकास।"
+      },
+      {
+        id: 12,
+        name: "उदयकरण",
+        reign: "1428 – 1439 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "शेखावाटी एवं नरुका शाखा के पूर्वज",
+        relation: "जुणसीदेव के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#db2777", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#831843" },
+        summary: "उदयकरण कछवाहा वंश के विस्तार में अत्यंत महत्वपूर्ण हैं। इनके पुत्र बालाजी के वंशज 'शेखावत' (राव शेखाजी से शेखावाटी क्षेत्र) तथा पुत्र बरसिंह के वंशज 'नरुका' (अलवर राजवंश) कहलाए।",
+        works: [
+          "कछवाहा वंश की दो महान उप-शाखाओं—शेखावत (सीकर-झुंझुनूं) और नरुका (अलवर) का उद्गम इन्हीं से हुआ।"
+        ],
+        battles: [
+          "सांभर और अजमेर सीमा पर तुर्क सूबेदारों से संघर्ष।"
+        ],
+        architecture: "आमेर और बरवाड़ा क्षेत्र में गढ़ियों का निर्माण।"
+      },
+      {
+        id: 13,
+        name: "नरसिंहदेव",
+        reign: "1439 – 1467 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर के शासक",
+        relation: "उदयकरण के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fbbf24", skin: "#d8a060", beard: "full", tilak: true, bg: "#4a0620" },
+        summary: "नरसिंहदेव ने 28 वर्षों तक आमेर पर शासन किया और राणा कुंभा के समकालीन रहते हुए मेवाड़ के साथ सौहार्दपूर्ण संबंध रखे।",
+        works: [
+          "आमेर राज्य की प्रशासनिक व्यवस्था को सुदृढ़ रखा।"
+        ],
+        battles: [
+          "स्थानीय सामंती विवादों का समाधान।"
+        ],
+        architecture: "आमेर में नरसिंहजी के मंदिर का निर्माण।"
+      },
+      {
+        id: 14,
+        name: "बनवीर",
+        reign: "1467 – 1488 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर के शासक",
+        relation: "नरसिंहदेव के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be123c", trim: "#fde047", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#4c0519" },
+        summary: "बनवीर ने 21 वर्षों तक आमेर का शासन संभाला और शेखावत सरदारों के साथ पारिवारिक तालमेल बनाए रखा।",
+        works: [
+          "राव शेखाजी को अमरसर क्षेत्र की स्वायत्तता में सहयोग दिया।"
+        ],
+        battles: [
+          "पठान आक्रमणकारियों से ढूंढाड़ की रक्षा।"
+        ],
+        architecture: "आमेर के जलाशयों व बागों का विकास।"
+      },
+      {
+        id: 15,
+        name: "उद्धरणदेव",
+        reign: "1488 – 1503 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर के शासक",
+        relation: "बनवीर के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fef08a", skin: "#dca56a", beard: "full", tilak: true, bg: "#500724" },
+        summary: "उद्धरणदेव ने लोदी सल्तनत के विस्तार के समय आमेर की स्वतंत्रता बनाए रखी।",
+        works: [
+          "आमेर की सैन्य शक्ति को पुनर्गठित किया।"
+        ],
+        battles: [
+          "सिकंदर लोदी के सूबेदारों की गतिविधियों को ढूंढाड़ से दूर रखा।"
+        ],
+        architecture: "आमेर दुर्ग में आवास भवनों का विस्तार।"
+      },
+      {
+        id: 16,
+        name: "चंद्रसेन",
+        reign: "1503 – 1527 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "आमेर के शासक",
+        relation: "उद्धरणदेव के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fbbf24", skin: "#e0ac69", beard: "full", tilak: true, bg: "#831843" },
+        summary: "चंद्रसेन ने मेवाड़ के महाराणा सांगा के उत्कर्ष काल में आमेर का शासन चलाया और राजपूत संघ के साथ मैत्री रखी।",
+        works: [
+          "आमेर राज्य को आंतरिक कलह से मुक्त रखा।"
+        ],
+        battles: [
+          "सीमांत क्षेत्रों में शांति बनाए रखी।"
+        ],
+        architecture: "आमेर में मंदिरों को भूमि अनुदान प्रदान किए।"
+      },
+      {
+        id: 17,
+        name: "पृथ्वीराज कछवाहा",
+        reign: "1527 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "'बारह कोटड़ी' सामंती व्यवस्था के जनक एवं खानवा के वीर योद्धा",
+        relation: "चंद्रसेन के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#be123c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#4c0519" },
+        summary: "पृथ्वीराज कछवाहा ने अपने 12 पुत्रों में आमेर राज्य को 12 जागीरों में बांटकर प्रसिद्ध '12 कोटड़ी व्यवस्था' की शुरुआत की। वे रामानंदी संप्रदाय के संत कृष्णदास पयहारी के अनुयायी थे और खानवा युद्ध में राणा सांगा की ओर से लड़े।",
+        works: [
+          "आमेर की ऐतिहासिक '12 कोटड़ी' (12 जागीरदारी स्तंभ) व्यवस्था की स्थापना की।",
+          "गलताजी (जयपुर) में नाथ योगियों के स्थान पर रामानंदी संप्रदाय की पीठ स्थापित करवाई।"
+        ],
+        battles: [
+          "खानवा का युद्ध (17 मार्च 1527 ई.): बाबर के विरुद्ध महाराणा सांगा की ओर से वीरतापूर्वक लड़े और घायल सांगा को युद्धभूमि से सुरक्षित बाहर निकाला।"
+        ],
+        architecture: "गलता तीर्थ (जयपुर) के मंदिरों और कुंडों के विकास में मुख्य योगदान।"
+      },
+      {
+        id: 18,
+        name: "पूरणमल",
+        reign: "1527 – 1534 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "पृथ्वीराज कछवाहा के उत्तराधिकारी",
+        relation: "पृथ्वीराज कछवाहा के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fde047", skin: "#dca56a", beard: "mustache", tilak: true, bg: "#500724" },
+        summary: "पृथ्वीराज कछवाहा के बाद पूरणमल आमेर की गद्दी पर बैठे, किंतु पारिवारिक उत्तराधिकार संघर्ष के कारण उनका शासन अधिक लंबा नहीं चल सका।",
+        works: [
+          "आमेर की 12 कोटड़ी व्यवस्था को सुचारू रूप से चलाया।"
+        ],
+        battles: [
+          "हुमायूं के भाई हिंडाल की सहायता करते हुए 1534 ई. में वीरगति पाई।"
+        ],
+        architecture: "कोई प्रमुख निर्माण नहीं।"
+      },
+      {
+        id: 19,
+        name: "भीमदेव",
+        reign: "1534 – 1537 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "अल्पकालीन शासक",
+        relation: "पृथ्वीराज कछवाहा के पुत्र (पूरणमल के भाई)",
+        branchType: "branch",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#db2777", trim: "#fbbf24", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#831843" },
+        summary: "पूरणमल के पश्चात उनके भाई भीमदेव ने तीन वर्षों तक आमेर का शासन संभाला।",
+        works: [
+          "आमेर के सामंतों को एकजुट रखने का प्रयास किया।"
+        ],
+        battles: [
+          "आंतरिक संघर्षों का सामना किया।"
+        ],
+        architecture: "कोई प्रमुख निर्माण नहीं।"
+      },
+      {
+        id: 20,
+        name: "रतनसिंह",
+        reign: "1537 – 1548 ई.",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "शेरशाह सूरी की अधीनता स्वीकारने वाले शासक",
+        relation: "भीमदेव के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fef08a", skin: "#d8a060", beard: "full", tilak: true, bg: "#4a0620" },
+        summary: "रतनसिंह के शासनकाल में शेरशाह सूरी का राजस्थान पर आक्रमण हुआ। 1544 ई. में उन्होंने शेरशाह सूरी से समझौता कर आमेर को हमले से बचाया।",
+        works: [
+          "1544 ई. में शेरशाह सूरी की अधीनता स्वीकार कर आमेर की प्रजा को युद्ध की विभीषिका से बचाया।"
+        ],
+        battles: [
+          "चाचा सांगा द्वारा सांगानेर बसाया गया; पारिवारिक षड्यंत्र के कारण 1548 ई. में मृत्यु।"
+        ],
+        architecture: "आमेर की सुरक्षा व्यवस्था का रखरखाव।"
+      },
+      {
+        id: 21,
+        name: "आसकरण",
+        reign: "1548 ई. (कुछ दिन)",
+        era: "early_amer",
+        eraLabel: "प्रारंभिक आमेर काल",
+        title: "अत्यंत अल्पकालीन शासक",
+        relation: "भीमदेव के पुत्र (रतनसिंह के भाई)",
+        branchType: "branch",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fde047", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#500724" },
+        summary: "रतनसिंह के बाद आसकरण कुछ ही दिनों के लिए आमेर के शासक बने, किंतु सामंतों ने उन्हें हटाकर पृथ्वीराज के पुत्र भारमल को शासक बना दिया।",
+        works: [
+          "बाद में अकबर द्वारा उन्हें नरवर की जागीर प्रदान की गई।"
+        ],
+        battles: [
+          "कोई युद्ध नहीं।"
+        ],
+        architecture: "कोई निर्माण नहीं।"
+      },
+      {
+        id: 22,
+        name: "राजा भारमल (बिहारीमल)",
+        reign: "1548 – 1574 ई.",
+        era: "mughal_alliance",
+        eraLabel: "मुगल-कछवाहा मैत्री काल",
+        title: "मुगलों से वैवाहिक संबंध व संधि करने वाले प्रथम राजपूत शासक",
+        relation: "पृथ्वीराज कछवाहा के पुत्र",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fbbf24", skin: "#e0ac69", beard: "full", tilak: true, bg: "#4a0620" },
+        summary: "राजा भारमल ने आमेर को मेवाड़ के हाजी खां और अपने भतीजे सूजा के आक्रमणों से बचाने के लिए कूटनीति का सहारा लिया। जनवरी 1562 में सांगानेर में अकबर से भेंट कर अधीनता स्वीकार की और फरवरी 1562 में सांभर में अपनी पुत्री हरखाबाई (जोधाबाई) का विवाह अकबर से किया।",
+        works: [
+          "1562 ई. में मुगल सम्राट अकबर से संधि व वैवाहिक संबंध स्थापित करने वाले राजपूताने के प्रथम शासक बने।",
+          "अकबर ने इन्हें 'अमीर-उल-उमरा' और 'राजा' की उपाधि तथा 5000 का मनसब प्रदान किया।",
+          "1570 के नागौर दरबार के आयोजन में अकबर की सहायता की।"
+        ],
+        battles: [
+          "मेवात के मुगल सूबेदार शरीफुद्दीन और भतीजे सूजा की संयुक्त सेना से आमेर की रक्षा की।"
+        ],
+        architecture: "आमेर महल के प्रारंभिक हिस्सों एवं लवाण (दौसा) कस्बे का विकास करवाया।"
+      },
+      {
+        id: 23,
+        name: "राजा भगवंतदास",
+        reign: "1574 – 1589 ई.",
+        era: "mughal_alliance",
+        eraLabel: "मुगल-कछवाहा मैत्री काल",
+        title: "अकबर के विश्वासपात्र सेनापति एवं पंजाब के सूबेदार",
+        relation: "राजा भारमल के ज्येष्ठ पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be123c", trim: "#fef08a", skin: "#dca56a", beard: "full", tilak: true, bg: "#4c0519" },
+        summary: "राजा भगवंतदास को अकबर ने 5000 का मनसब और 'राजा' की उपाधि दी। वे 7 वर्षों तक पंजाब के सूबेदार रहे। 1585 ई. में इन्होंने अपनी पुत्री मानबाई का विवाह शहजादे सलीम (जहांगीर) से किया (जिनसे खुसरो का जन्म हुआ)।",
+        works: [
+          "1573 ई. में अकबर के दूत बनकर महाराणा प्रताप को समझाने उदयपुर गए (तीसरा शिष्टमंडल)।",
+          "कश्मीर के शासक यूसुफ खां को मुगल दरबार में लाने में प्रमुख भूमिका निभाई।"
+        ],
+        battles: [
+          "सरनाल का युद्ध (1572 ई.): गुजरात में अकबर के प्राणों की रक्षा करते हुए अद्भुत वीरता दिखाई।"
+        ],
+        architecture: "आमेर में 'भगवंतदास के महल' और मथुरा में हरीदेव मंदिर का निर्माण करवाया।"
+      },
+      {
+        id: 24,
+        name: "महाराजा मानसिंह प्रथम",
+        reign: "1589 – 1614 ई.",
+        era: "mughal_alliance",
+        eraLabel: "मुगल-कछवाहा मैत्री काल",
+        title: "अकबर के नवरत्न, 'फर्जंद' एवं 7000 मनसबदार महासेनापति",
+        relation: "राजा भगवंतदास के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fbbf24", skin: "#e0ac69", beard: "full", tilak: true, bg: "#500724" },
+        summary: "महाराजा मानसिंह प्रथम भारतीय इतिहास के महानतम सेनापतियों में गिने जाते हैं। अकबर ने उन्हें 'फर्जंद' (दत्तक पुत्र) और 'मिर्जा राजा' की उपाधि तथा सर्वाधिक 7000 का मनसब दिया। उन्होंने काबुल, बंगाल, बिहार और उड़ीसा में मुगल साम्राज्य का परचम लहराया।",
+        works: [
+          "बिहार, बंगाल (3 बार) और काबुल के सूबेदार रहे; बंगाल में 'अकबरनगर' (राजमहल) और बिहार में 'मानपुर' बसाया।",
+          "पूर्वी बंगाल के राजा केदार को पराजित कर वहां से 'शिला माता' की मूर्ति लाकर आमेर दुर्ग में स्थापित की।",
+          "मुरारीदान ('मानप्रकाश') और जगन्नाथ जैसे विद्वानों को आश्रय दिया।"
+        ],
+        battles: [
+          "हल्दीघाटी का युद्ध (18 जून 1576 ई.): महाराणा प्रताप के विरुद्ध शाही मुगल सेना का नेतृत्व किया।",
+          "काबुल विजय (1581 ई.), उड़ीसा विजय (1592 ई.) तथा कूचबिहार विजय (1596 ई.)।"
+        ],
+        architecture: "आमेर के विश्व प्रसिद्ध राजमहलों (दीवान-ए-आम आदि) का निर्माण, शिला माता मंदिर, जगत शिरोमणि मंदिर (रानी कनकावती द्वारा पुत्र जगतसिंह की स्मृति में) तथा वृंदावन में गोविंददेव जी का भव्य मंदिर बनवाया।"
+      },
+      {
+        id: 25,
+        name: "भावसिंह",
+        reign: "1614 – 1621 ई.",
+        era: "mughal_alliance",
+        eraLabel: "मुगल-कछवाहा मैत्री काल",
+        title: "जहांगीर के कृपापात्र शासक",
+        relation: "महाराजा मानसिंह प्रथम के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fde047", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#4a0620" },
+        summary: "मानसिंह की मृत्यु के बाद जहांगीर ने जगतसिंह के पुत्र महासिंह के स्थान पर मानसिंह के जीवित पुत्र भावसिंह को आमेर की गद्दी दी।",
+        works: [
+          "जहांगीर द्वारा 4000 का मनसब प्राप्त किया और दक्कन में सेवाएं दीं।"
+        ],
+        battles: [
+          "दक्कन में मलिक अंबर के विरुद्ध मुगल अभियान में भाग लिया (1621 ई. में बुरहानपुर में निधन)।"
+        ],
+        architecture: "आमेर के महलों का रखरखाव।"
+      },
+      {
+        id: 26,
+        name: "मिर्जा राजा जयसिंह प्रथम",
+        reign: "1621 – 1667 ई.",
+        era: "mughal_alliance",
+        eraLabel: "मुगल-कछवाहा मैत्री काल",
+        title: "तीन मुगल बादशाहों के सेनापति एवं 'पुरंदर की संधि' के सूत्रधार",
+        relation: "महासिंह के पुत्र (महाराजा मानसिंह प्रथम के पौत्र)",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#be123c", trim: "#fbbf24", skin: "#e0ac69", beard: "full", tilak: true, bg: "#4c0519" },
+        summary: "मिर्जा राजा जयसिंह प्रथम ने 46 वर्षों तक आमेर पर शासन किया और तीन मुगल बादशाहों (जहांगीर, शाहजहां और औरंगजेब) की सेवा की। शाहजहां ने उन्हें 1639 ई. में 'मिर्जा राजा' की उपाधि दी।",
+        works: [
+          "11 जून 1665 ई. को छत्रपति शिवाजी महाराज के साथ ऐतिहासिक 'पुरंदर की संधि' संपन्न करवाई।",
+          "प्रसिद्ध हिंदी कवि बिहारी इन्हीं के दरबारी कवि थे, जिन्होंने 'बिहारी सतसई' (713 दोहे) की रचना की (जयसिंह प्रत्येक दोहे पर एक स्वर्ण अशर्फी देते थे)।"
+        ],
+        battles: [
+          "कंधार अभियान, बहादुरपुर का युद्ध (1658 ई. में शाह शुजा को हराया) तथा पुरंदर अभियान (1665 ई.)।"
+        ],
+        architecture: "आमेर में भव्य 'दीवान-ए-खास (शीश महल)', 'जय मंदिर', 'सुख निवास' तथा चील का टीला पहाड़ी पर विशाल 'जयगढ़ दुर्ग' का निर्माण करवाया।"
+      },
+      {
+        id: 27,
+        name: "रामसिंह प्रथम",
+        reign: "1667 – 1688 ई.",
+        era: "mughal_alliance",
+        eraLabel: "मुगल-कछवाहा मैत्री काल",
+        title: "आगरा व असम के सूबेदार",
+        relation: "मिर्जा राजा जयसिंह प्रथम के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fef08a", skin: "#dca56a", beard: "full", tilak: true, bg: "#500724" },
+        summary: "1666 ई. में जब छत्रपति शिवाजी आगरा दरबार में आए, तब वे रामसिंह प्रथम की हवेली (जयपुर हाउस) में ही ठहरे थे। औरंगजेब ने संदेहवश इन्हें असम के कठिन मोर्चे पर भेज दिया था।",
+        works: [
+          "आमेर में संगीत और साहित्य को संरक्षण दिया; कुलपति मिश्र (बिहारी के भांजे) इन्हीं के दरबारी कवि थे।"
+        ],
+        battles: [
+          "असम और कोहाट (काबुल सीमा) के दुर्गम अभियानों का नेतृत्व किया।"
+        ],
+        architecture: "आमेर में रामसिंह के महल और बगीचों का निर्माण।"
+      },
+      {
+        id: 28,
+        name: "बिशनसिंह",
+        reign: "1688 – 1699 ई.",
+        era: "mughal_alliance",
+        eraLabel: "मुगल-कछवाहा मैत्री काल",
+        title: "मथुरा के फौजदार",
+        relation: "रामसिंह प्रथम के पौत्र (किशनसिंह के पुत्र)",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fbbf24", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#831843" },
+        summary: "बिशनसिंह ने मात्र 16 वर्ष की आयु में आमेर की गद्दी संभाली। औरंगजेब ने इन्हें मथुरा का फौजदार नियुक्त किया था।",
+        works: [
+          "जटवाड़ा और सिनसिनी क्षेत्र में प्रशासनिक नियंत्रण स्थापित किया।"
+        ],
+        battles: [
+          "जाट विद्रोहियों के विरुद्ध अभियान तथा काबुल सीमा पर सेवाएं (1699 ई. में काबुल में निधन)।"
+        ],
+        architecture: "आमेर दुर्ग के महलों का विस्तार।"
+      },
+      {
+        id: 29,
+        name: "सवाई जयसिंह द्वितीय",
+        reign: "1699 – 1743 ई.",
+        era: "sawai_jaipur",
+        eraLabel: "जयपुर स्थापना व सवाई काल",
+        title: "जयपुर नगर के संस्थापक, महान खगोलशास्त्री एवं 'सवाई' उपाधि धारक",
+        relation: "बिशनसिंह के ज्येष्ठ पुत्र (मूल नाम विजयसिंह)",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#500724" },
+        summary: "औरंगजेब ने इनकी वाक्पटुता और बुद्धिमत्ता से प्रभावित होकर इन्हें 'सवाई' की उपाधि दी। इन्होंने 18 नवंबर 1727 को वास्तुकार विद्याधर भट्टाचार्य की योजना से भारत का पहला सुनियोजित आधुनिक शहर 'जयपुर' बसाया।",
+        works: [
+          "18 नवंबर 1727 ई. को जयपुर शहर की स्थापना की और इसे आमेर के स्थान पर नई राजधानी बनाया।",
+          "खगोलशास्त्र के लिए भारत में 5 'जंतर-मंतर' (वेधशालाएं) — जयपुर, दिल्ली, उज्जैन, मथुरा और वाराणसी में बनवाए।",
+          "नक्षत्रों की शुद्ध सारणी 'जीज-ए-मुहम्मदशाही' और 'जयसिंह कारिका' ग्रंथ तैयार करवाए।",
+          "1734 ई. में मराठों के विरुद्ध 'हुरड़ा सम्मेलन' का आयोजन किया तथा 1740 ई. में 'अश्वमेध यज्ञ' करवाने वाले अंतिम हिंदू शासक बने।"
+        ],
+        battles: [
+          "जाजऊ का युद्ध (1707), पिलसुद का युद्ध (1715), मंदसौर युद्ध (1733) तथा गंगवाना युद्ध (1741)।"
+        ],
+        architecture: "जयपुर का परकोटा, चंद्रमहल (सिटी पैलेस), जंतर-मंतर (यूनेस्को विश्व धरोहर), नाहरगढ़ दुर्ग (सुदर्शनगढ़), जलमहल, गोविंददेवजी मंदिर तथा जयगढ़ में विश्व की सबसे बड़ी पहियों वाली तोप 'जयबाण' का निर्माण।"
+      },
+      {
+        id: 30,
+        name: "सवाई ईश्वरी सिंह",
+        reign: "1743 – 1750 ई.",
+        era: "sawai_jaipur",
+        eraLabel: "जयपुर स्थापना व सवाई काल",
+        title: "ईसरलाट (सरगासूली) के निर्माता",
+        relation: "सवाई जयसिंह द्वितीय के ज्येष्ठ पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fbbf24", skin: "#dca56a", beard: "mustache", tilak: true, bg: "#4a0620" },
+        summary: "सवाई जयसिंह के निधन के बाद ईश्वरी सिंह और उनके सौतेले भाई माधोसिंह के बीच भीषण उत्तराधिकार युद्ध हुआ। 1750 ई. में मल्हारराव होल्कर की मराठा सेना के दबाव से व्यथित होकर इन्होंने आत्महत्या कर ली।",
+        works: [
+          "राजमहल युद्ध (1747 ई.) में मेवाड़, कोटा, बूंदी और माधोसिंह की संयुक्त सेना को पराजित किया।"
+        ],
+        battles: [
+          "राजमहल का युद्ध (1747 ई.) एवं बगरू का युद्ध (1748 ई.)।"
+        ],
+        architecture: "राजमहल युद्ध की विजय के उपलक्ष्य में त्रिपोलिया बाजार (जयपुर) में सात मंजिला 'ईसरलाट' (सरगासूली) का निर्माण करवाया।"
+      },
+      {
+        id: 31,
+        name: "सवाई माधोसिंह प्रथम",
+        reign: "1750 – 1768 ई.",
+        era: "sawai_jaipur",
+        eraLabel: "जयपुर स्थापना व सवाई काल",
+        title: "सवाई माधोपुर नगर के संस्थापक एवं मराठा आक्रमणों के प्रतिरोधक",
+        relation: "सवाई जयसिंह द्वितीय व मेवाड़ राजकुमारी चंद्रकुंवरी के पुत्र",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#be123c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#4c0519" },
+        summary: "सवाई माधोसिंह प्रथम ने मराठों की बढ़ती लूटपाट के विरुद्ध कड़ा रुख अपनाया। 1751 ई. में जयपुर नगर में मराठा सैनिकों के उपद्रव पर नागरिकों व सेना ने उन्हें खदेड़ दिया। 1763 ई. में इन्होंने सवाई माधोपुर शहर बसाया।",
+        works: [
+          "1763 ई. में रणथंभौर दुर्ग के निकट 'सवाई माधोपुर' नगर की स्थापना की।",
+          "मुगल बादशाह अहमदशाह से रणथंभौर दुर्ग प्राप्त किया।"
+        ],
+        battles: [
+          "काकोड़ का युद्ध (1759 ई.): मल्हारराव होल्कर की मराठा सेना को हराया।",
+          "भटवाड़ा का युद्ध (1761 ई.): रणथंभौर के अधिकार को लेकर कोटा के शत्रुशाल से युद्ध।",
+          "मावंडा-मंडोली का युद्ध (1767 ई.): भरतपुर के जाट शासक जवाहर सिंह को पराजित किया।"
+        ],
+        architecture: "जयपुर में 'मोती डूंगरी के महल', नाहरगढ़ में अपनी नौ पासवानों के लिए एक जैसे 9 महल (माधवेन्द्र भवन) तथा चाकसू में शीतला माता का मंदिर बनवाया।"
+      },
+      {
+        id: 32,
+        name: "सवाई पृथ्वीसिंह द्वितीय",
+        reign: "1768 – 1778 ई.",
+        era: "sawai_jaipur",
+        eraLabel: "जयपुर स्थापना व सवाई काल",
+        title: "बाल्यावस्था के शासक",
+        relation: "सवाई माधोसिंह प्रथम के ज्येष्ठ पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#db2777", trim: "#fde047", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#831843" },
+        summary: "पृथ्वीसिंह द्वितीय मात्र 5 वर्ष की आयु में गद्दी पर बैठे। राजमाता चूंडावतजी के संरक्षण में शासन चला, किंतु 15 वर्ष की आयु में घोड़े से गिरने के कारण इनका निधन हो गया।",
+        works: [
+          "अल्पवयस्क होने के कारण राजमाता व मंत्रियों द्वारा प्रशासन संचालित हुआ।"
+        ],
+        battles: [
+          "अलवर के प्रतापसिंह नरुका द्वारा स्वतंत्र राज्य की स्थापना इसी काल में हुई।"
+        ],
+        architecture: "कोई प्रमुख निर्माण नहीं।"
+      },
+      {
+        id: 33,
+        name: "सवाई प्रतापसिंह",
+        reign: "1778 – 1803 ई.",
+        era: "sawai_jaipur",
+        eraLabel: "जयपुर स्थापना व सवाई काल",
+        title: "हवा महल के निर्माता, 'ब्रजनिधि' कवि एवं 'गंधर्व बाईसी' के संरक्षक",
+        relation: "सवाई माधोसिंह प्रथम के पुत्र (पृथ्वीसिंह के भाई)",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fef08a", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#500724" },
+        summary: "सवाई प्रतापसिंह जयपुर की कला, संगीत और साहित्य के महानतम संरक्षकों में थे। स्वयं 'ब्रजनिधि' उपनाम से कविताएं लिखते थे और इनके दरबार में 22 विद्वानों व कलाकारों की मंडली 'गंधर्व बाईसी' शोभा बढ़ाती थी। 1799 में इन्होंने विश्व प्रसिद्ध हवा महल बनवाया।",
+        works: [
+          "1799 ई. में वास्तुकार लालचंद उस्ता की देखरेख में 953 खिड़कियों वाला 5 मंजिला 'हवा महल' बनवाया।",
+          "जयपुर में तमाशा लोकनाट्य शैली की शुरुआत करवाई और संगीत सम्मेलन आयोजित कर 'राधागोविंद संगीत सार' ग्रंथ लिखवाया।",
+          "जयपुर चित्रकला शैली का स्वर्ण युग इन्हीं के काल में रहा।"
+        ],
+        battles: [
+          "तुंगा का युद्ध (28 जुलाई 1787 ई.): जोधपुर के विजयसिंह के साथ मिलकर महादजी सिंधिया की मराठा सेना को परास्त किया।",
+          "पाटन (1790) व मालपुरा (1800) के युद्धों में मराठों से संघर्ष।"
+        ],
+        architecture: "हवा महल (जयपुर) एवं प्रीतम निवास चौक का निर्माण।"
+      },
+      {
+        id: 34,
+        name: "सवाई जगतसिंह द्वितीय",
+        reign: "1803 – 1818 ई.",
+        era: "sawai_jaipur",
+        eraLabel: "जयपुर स्थापना व सवाई काल",
+        title: "ईस्ट इंडिया कंपनी से 1818 की संधि करने वाले शासक",
+        relation: "सवाई प्रतापसिंह के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fbbf24", skin: "#dca56a", beard: "mustache", tilak: true, bg: "#4a0620" },
+        summary: "सवाई जगतसिंह द्वितीय के समय मेवाड़ की राजकुमारी कृष्णा कुमारी के विवाह को लेकर जयपुर और जोधपुर के बीच भीषण संघर्ष हुआ। 1818 में पिंडारियों व मराठों से त्रस्त होकर इन्होंने अंग्रेजों से संधि की।",
+        works: [
+          "2 अप्रैल 1818 ई. को ईस्ट इंडिया कंपनी (चार्ल्स मेटकॉफ) के साथ सहायक संधि पर हस्ताक्षर किए।"
+        ],
+        battles: [
+          "गिंगोली का युद्ध (1807 ई.): जोधपुर के महाराजा मानसिंह को पराजित किया।"
+        ],
+        architecture: "जयपुर में जगत शिरोमणि व महलों का सुंदरीकरण।"
+      },
+      {
+        id: 35,
+        name: "सवाई जयसिंह तृतीय",
+        reign: "1818 – 1835 ई.",
+        era: "sawai_jaipur",
+        eraLabel: "जयपुर स्थापना व सवाई काल",
+        title: "मरणोपरांत जन्म लेने वाले शासक",
+        relation: "सवाई जगतसिंह द्वितीय के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#be123c", trim: "#fde047", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#4c0519" },
+        summary: "जगतसिंह द्वितीय के निधन के बाद रानी भटियाणीजी के गर्भ से जयसिंह तृतीय का जन्म हुआ और जन्म से ही उन्हें जयपुर का महाराजा घोषित किया गया।",
+        works: [
+          "राजमाता भटियाणी और ब्रिटिश पॉलिटिकल एजेंट के संरक्षण में शासन संचालित हुआ।"
+        ],
+        battles: [
+          "कोई युद्ध नहीं।"
+        ],
+        architecture: "सिटी पैलेस परिसर में आंतरिक सुधार।"
+      },
+      {
+        id: 36,
+        name: "सवाई रामसिंह द्वितीय",
+        reign: "1835 – 1880 ई.",
+        era: "pink_modern",
+        eraLabel: "गुलाबी नगरी व एकीकरण काल",
+        title: "जयपुर को 'गुलाबी रंग' से रंगवाने वाले आधुनिक निर्माता",
+        relation: "सवाई जयसिंह तृतीय के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#500724" },
+        summary: "सवाई रामसिंह द्वितीय को आधुनिक जयपुर का जनक कहा जाता है। 1876 ई. में प्रिंस ऑफ वेल्स (एडवर्ड सप्तम) के जयपुर आगमन पर इन्होंने पूरे शहर को गुलाबी रंग (Terracotta Pink) से रंगवाया, जिससे जयपुर को 'गुलाबी नगरी (Pink City)' की विश्वव्यापी पहचान मिली।",
+        works: [
+          "1876 ई. में संपूर्ण जयपुर शहर को गुलाबी रंग से रंगवाया।",
+          "1857 की क्रांति में ब्रिटिश सरकार का साथ दिया, जिसके बदले अंग्रेजों ने इन्हें 'सितार-ए-हिंद' की उपाधि और कोटपूतली परगना दिया।",
+          "जयपुर में आधुनिक शिक्षा के लिए 'महाराजा कॉलेज', 'संस्कृत कॉलेज' और कला के लिए 1857 में 'मदरसा-ए-हुनरी' (वर्तमान राजस्थान स्कूल ऑफ आर्ट्स) की स्थापना की।",
+          "सती प्रथा, समाधि प्रथा और मानव व्यापार पर कठोर प्रतिबंध लगाया।"
+        ],
+        battles: [
+          "1857 के विद्रोह के दौरान शांति व्यवस्था बनाए रखी।"
+        ],
+        architecture: "रामनिवास बाग, अल्बर्ट हॉल (1876 में नींव रखी), रामप्रकाश थिएटर (उत्तर भारत का पहला आधुनिक रंगमंच) और जयपुर में गैस लाइट व नल जल योजना की शुरुआत।"
+      },
+      {
+        id: 37,
+        name: "सवाई माधोसिंह द्वितीय",
+        reign: "1880 – 1922 ई.",
+        era: "pink_modern",
+        eraLabel: "गुलाबी नगरी व एकीकरण काल",
+        title: "मुबारक महल के निर्माता एवं महान दानवीर ('बब्बर शेर')",
+        relation: "ईसरदा ठिकाने से गोद लिए गए शासक",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fbbf24", skin: "#e0ac69", beard: "full", tilak: true, bg: "#4a0620" },
+        summary: "सवाई माधोसिंह द्वितीय अपनी धार्मिक निष्ठा और उदार दानशीलता के लिए प्रसिद्ध थे। 1902 ई. में एडवर्ड सप्तम के राज्याभिषेक में इंग्लैंड जाते समय ये दो विशाल चांदी के कलशों (गंगाजली) में गंगाजल भरकर साथ ले गए थे।",
+        works: [
+          "पंडित मदन मोहन मालवीय के आग्रह पर 'बनारस हिंदू विश्वविद्यालय (BHU)' की स्थापना के लिए 5 लाख रुपये का ऐतिहासिक दान दिया।",
+          "जयपुर में डाक टिकट और पोस्टकार्ड (1904 ई.) की शुरुआत की।",
+          "जयपुर में रेलवे लाइन का विस्तार करवाया।"
+        ],
+        battles: [
+          "प्रथम विश्व युद्ध (1914–18 ई.) में जयपुर की सेना और संसाधनों से ब्रिटिश सरकार की सहायता की।"
+        ],
+        architecture: "सिटी पैलेस में 'मुबारक महल' (राजपूत, मुगल व यूरोपीय शैली का संगम) का निर्माण तथा विश्व के सबसे बड़े चांदी के पात्र (सिटी पैलेस में सुरक्षित) बनवाए।"
+      },
+      {
+        id: 38,
+        name: "सवाई मानसिंह द्वितीय",
+        reign: "1922 – 1949 ई. (राजप्रमुख: 1949–1956)",
+        era: "pink_modern",
+        eraLabel: "गुलाबी नगरी व एकीकरण काल",
+        title: "राजस्थान के प्रथम एवं एकमात्र आजीवन 'राजप्रमुख' तथा विश्वविख्यात पोलो खिलाड़ी",
+        relation: "ईसरदा के ठाकुर सवाई सिंह के पुत्र (दत्तक पुत्र)",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#be185d", trim: "#fef08a", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#500724" },
+        summary: "सवाई मानसिंह द्वितीय (मोर मुकुट सिंह) ने आधुनिक जयपुर को नई ऊंचाइयों पर पहुंचाया। 30 मार्च 1949 को वृहद राजस्थान के निर्माण पर इन्हें आजीवन 'राजप्रमुख' बनाया गया। वे विश्व के सर्वश्रेष्ठ पोलो खिलाड़ियों में से एक थे और स्पेन में भारत के राजदूत भी रहे।",
+        works: [
+          "30 मार्च 1949 ई. को जयपुर रियासत का वृहद राजस्थान में विलय किया और 1956 तक राजस्थान के 'राजप्रमुख' रहे।",
+          "मिर्जा इस्माइल (प्रधानमंत्री) के सहयोग से जयपुर शहर का चारदीवारी से बाहर आधुनिक विस्तार (मिर्जा इस्माइल रोड - MI Road, सी-स्कीम) करवाया।",
+          "1957 में इंग्लैंड में पोलो विश्व कप जीतकर भारत का गौरव बढ़ाया।"
+        ],
+        battles: [
+          "द्वितीय विश्व युद्ध में सक्रिय सैन्य सेवा प्रदान की।"
+        ],
+        architecture: "सवाई मानसिंह अस्पताल (SMS Hospital), सवाई मानसिंह स्टेडियम, राजमहल पैलेस और आधुनिक जयपुर की आधारभूत संरचना।"
+      },
+      {
+        id: 39,
+        name: "सवाई भवानी सिंह",
+        reign: "1970 – 1971 ई. (उपाधि काल)",
+        era: "pink_modern",
+        eraLabel: "गुलाबी नगरी व एकीकरण काल",
+        title: "1971 भारत-पाक युद्ध के महावीर चक्र विजेता एवं अंतिम नाममात्र शासक",
+        relation: "सवाई मानसिंह द्वितीय के ज्येष्ठ पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#9d174d", trim: "#fbbf24", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#4a0620" },
+        summary: "सवाई भवानी सिंह 1971 ई. में प्रिवी पर्स समाप्त होने तक जयपुर के नाममात्र के अंतिम शासक रहे। भारतीय सेना की 10वीं पैराशूट कमांडो बटालियन का नेतृत्व करते हुए 1971 के युद्ध में अदम्य साहस के लिए उन्हें 'महावीर चक्र' से सम्मानित किया गया।",
+        works: [
+          "1971 के भारत-पाकिस्तान युद्ध में छाछरो (सिंध) क्षेत्र में पैरा कमांडो ऑपरेशन का नेतृत्व कर ऐतिहासिक विजय दिलाई और 'महावीर चक्र' प्राप्त किया।",
+          "भारतीय सेना में ब्रिगेडियर पद पर सेवाएं दीं तथा ब्रुनेई में भारत के उच्चायुक्त रहे।",
+          "जयपुर की स्थापत्य और सांस्कृतिक धरोहर के संरक्षण हेतु ट्रस्टों का संचालन किया।"
+        ],
+        battles: [
+          "1971 का भारत-पाक युद्ध (छाछरो सेक्टर, राजस्थान-सिंध सीमा) — अद्वितीय सैन्य शौर्य।"
+        ],
+        architecture: "सिटी पैलेस संग्रहालय (महाराजा सवाई मानसिंह द्वितीय म्यूजियम) एवं जयगढ़ विरासत का संरक्षण।"
+      }
+    ];
+
+    /* =========================================================================
+       CUSTOM PINK CITY ROYAL PORTRAIT (DP) SVG GENERATOR
+       Features Dhundhar Turban, Emerald Necklace (Panna Kantha) & Lotus Halo
+       ========================================================================= */
+    function generateJaipurAvatarSVG(ruler) {
+      if (ruler.customImage && ruler.customImage.trim() !== "") {
+        return `<img src="${ruler.customImage}" alt="${ruler.name}" class="w-full h-full object-cover" onerror="this.style.display='none'" />`;
+      }
+
+      const s = ruler.avatarStyle || { turban: "#be185d", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#500724" };
+      const uid = `jp_${ruler.id}`;
+
+      const beardMarkup = s.beard === "full"
+        ? `<path d="M31 64 C31 83, 69 83, 69 64 C66 74, 57 77, 50 77 C43 77, 34 74, 31 64 Z" fill="#1c1917"/>
+           <path d="M38 62 Q50 58 62 62 Q57 67 50 64 Q43 67 38 62 Z" fill="#0c0a09"/>`
+        : `<path d="M35 62 Q44 56 50 61 Q56 56 65 62 Q58 66 50 63 Q42 66 35 62 Z" fill="#1c1917"/>`;
+
+      const tilakMarkup = s.tilak
+        ? `<path d="M48.5 39 L51.5 39 L50.7 48 L49.3 48 Z" fill="#e11d48"/>
+           <circle cx="50" cy="49.5" r="1.4" fill="#fef08a"/>`
+        : "";
+
+      return `
+        <svg viewBox="0 0 100 114" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="${uid}_bg" cx="50%" cy="35%" r="68%">
+              <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="${s.bg}"/>
+            </radialGradient>
+            <linearGradient id="${uid}_angarkha" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="${s.turban}"/>
+              <stop offset="100%" stop-color="#330416"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Pink City Terracotta Rose Backdrop -->
+          <rect width="100" height="114" fill="url(#${uid}_bg)"/>
+          <!-- Emerald & Gold Lotus Halo -->
+          <circle cx="50" cy="46" r="34" fill="none" stroke="#34d399" stroke-width="1.3" stroke-dasharray="3 2" opacity="0.85"/>
+          <circle cx="50" cy="46" r="28" fill="#ffe4e6" fill-opacity="0.14"/>
+
+          <!-- Royal Kachwaha Angarkha -->
+          <path d="M14 114 C16 87, 33 79, 50 79 C67 79, 84 87, 86 114 Z" fill="url(#${uid}_angarkha)" stroke="#fde047" stroke-width="1.5"/>
+          
+          <!-- Jaipur Famous Emerald & Pearl Necklace (Panna Kantha) -->
+          <path d="M35 81 Q50 94 65 81" fill="none" stroke="#fef08a" stroke-width="2.5" stroke-dasharray="2.5 1.5"/>
+          <path d="M31 84 Q50 101 69 84" fill="none" stroke="#34d399" stroke-width="1.6"/>
+          <rect x="46.5" y="86.5" width="7" height="7" rx="1.5" transform="rotate(45 50 90)" fill="#059669" stroke="#fef08a" stroke-width="1.2"/>
+
+          <!-- Neck -->
+          <rect x="43" y="65" width="14" height="16" rx="4" fill="${s.skin}"/>
+
+          <!-- Royal Face -->
+          <path d="M33 43 C33 30, 67 30, 67 43 L66 59 C66 71, 57 77, 50 77 C43 77, 34 71, 34 59 Z" fill="${s.skin}"/>
+
+          <!-- Pearl & Emerald Ear Studs -->
+          <circle cx="32.5" cy="56" r="2.3" fill="#fef08a" stroke="#065f46" stroke-width="0.9"/>
+          <circle cx="67.5" cy="56" r="2.3" fill="#fef08a" stroke="#065f46" stroke-width="0.9"/>
+
+          <!-- Eyes & Eyebrows -->
+          <path d="M38 48 Q42 45 46 48" fill="none" stroke="#1c1917" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M54 48 Q58 45 62 48" fill="none" stroke="#1c1917" stroke-width="1.7" stroke-linecap="round"/>
+          <ellipse cx="42" cy="51.5" rx="2.6" ry="1.8" fill="#1c1917"/>
+          <ellipse cx="58" cy="51.5" rx="2.6" ry="1.8" fill="#1c1917"/>
+          <circle cx="42.7" cy="51" r="0.65" fill="#fff"/>
+          <circle cx="58.7" cy="51" r="0.65" fill="#fff"/>
+
+          <!-- Nose -->
+          <path d="M50 49 L48.5 57 L51.5 57" fill="none" stroke="#9a6b3b" stroke-width="1.4" stroke-linecap="round"/>
+
+          <!-- Tilak -->
+          ${tilakMarkup}
+
+          <!-- Mustache / Beard -->
+          ${beardMarkup}
+
+          <!-- Dhundhari / Jaipur Royal Pagri (Turban) -->
+          <path d="M26 40 C25 21, 75 21, 74 40 C64 34, 36 34, 26 40 Z" fill="${s.turban}" stroke="#fde047" stroke-width="1.3"/>
+          <path d="M27 37 Q50 22 73 35" fill="none" stroke="${s.trim}" stroke-width="3.2"/>
+          <path d="M73 37 Q50 22 27 35" fill="none" stroke="${s.turban}" stroke-width="4.6"/>
+          <path d="M72 37 Q50 23 28 35" fill="none" stroke="${s.trim}" stroke-width="1.5"/>
+
+          <!-- Emerald & Gold Kalgi (Turban Jewel) -->
+          <path d="M47 23 Q51 10 57 14 Q53 20 49 24 Z" fill="#fef08a" stroke="#065f46" stroke-width="1"/>
+          <circle cx="49" cy="24" r="3.2" fill="#059669" stroke="#fde047" stroke-width="1.2"/>
+        </svg>
+      `;
+    }
+
+    /* =========================================================================
+       STATE & FILTERING
+       ========================================================================= */
+    let currentView = 'tree';
+    let currentEra = 'all';
+    let searchQuery = '';
+    let selectedRulerIndex = 0;
+    let currentZoom = 1;
+
+    function getFilteredRulers() {
+      return kachwahaRulers.filter(r => {
+        const matchesEra = currentEra === 'all' || r.era === currentEra;
+        const q = searchQuery.trim().toLowerCase();
+        if (!q) return matchesEra;
+        const searchable = [
+          r.name, r.reign, r.title, r.summary,
+          ...(r.works || []), ...(r.battles || []), r.architecture || ''
+        ].join(' ').toLowerCase();
+        return matchesEra && searchable.includes(q);
+      });
+    }
+
+    /* =========================================================================
+       RENDER TREE CHART VIEW (PINK CITY SERPENTINE LOTUS GENEALOGY)
+       ========================================================================= */
+    function renderTreeView() {
+      const container = document.getElementById('treeCanvas');
+      const filtered = getFilteredRulers();
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-16 bg-white rounded-3xl border-2 border-rose-300 max-w-md mx-auto shadow">
+            <i class="fa-solid fa-magnifying-glass text-4xl text-pinkcity-rose mb-3"></i>
+            <h3 class="text-lg font-bold text-stone-800">कोई शासक नहीं मिला</h3>
+            <p class="text-sm text-stone-600 mt-1">कृपया खोज शब्द बदलें या 'सभी शासक' चुनें।</p>
+          </div>
+        `;
+        return;
+      }
+
+      const cols = 4;
+      const rows = [];
+      for (let i = 0; i < filtered.length; i += cols) {
+        rows.push(filtered.slice(i, i + cols));
+      }
+
+      let html = `<div class="space-y-11 relative">`;
+
+      rows.forEach((row, rowIdx) => {
+        const isReversed = rowIdx % 2 === 1;
+        const displayRow = isReversed ? [...row].reverse() : row;
+
+        html += `
+          <div class="relative">
+            <!-- Pink-Emerald Connector Bar Behind Row -->
+            <div class="hidden md:block absolute top-1/2 left-14 right-14 h-1 bg-gradient-to-r from-pinkcity-rose via-emerald-600 to-pinkcity-rose -translate-y-1/2 z-0 rounded-full opacity-75"></div>
+            
+            <!-- Row Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5 relative z-10">
+              ${displayRow.map((ruler, colIdx) => {
+                const isLastInRow = isReversed ? (colIdx === 0) : (colIdx === displayRow.length - 1);
+                const arrowIcon = isReversed ? 'fa-arrow-left' : 'fa-arrow-right';
+                const arrowPos = isReversed ? '-left-3.5' : '-right-3.5';
+
+                return `
+                  <div class="relative flex items-stretch">
+                    <div
+                      onclick="openRulerModal(${ruler.id})"
+                      class="jaipur-card w-full border-2 ${ruler.iconic ? 'border-emerald-500 iconic-kachwaha' : 'border-rose-300'} rounded-2xl p-3.5 cursor-pointer flex flex-col justify-between shadow-md relative overflow-hidden"
+                    >
+                      <!-- Top Corner Emerald Badge for Iconic Rulers -->
+                      ${ruler.iconic ? `
+                        <div class="absolute top-0 right-0 bg-gradient-to-l from-emerald-700 to-emerald-600 text-amber-200 text-[10px] font-bold px-2.5 py-0.5 rounded-bl-xl shadow">
+                          <i class="fa-solid fa-gem text-amber-300 mr-0.5"></i> प्रतापी शासक
+                        </div>
+                      ` : ''}
+
+                      <div>
+                        <!-- Top Section: Hawa Mahal Arch DP + Name -->
+                        <div class="flex items-center gap-3">
+                          <div class="w-16 h-18 hawa-mahal-arch border-2 border-pinkcity-rose overflow-hidden flex-shrink-0 shadow bg-rose-100">
+                            ${generateJaipurAvatarSVG(ruler)}
+                          </div>
+                          <div class="min-w-0">
+                            <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-full bg-pinkcity-rose text-white mb-1">
+                              #${ruler.id} • ${ruler.reign}
+                            </span>
+                            <h3 class="text-base font-bold text-stone-900 leading-snug truncate" title="${ruler.name}">
+                              ${ruler.name}
+                            </h3>
+                            <p class="text-[11px] text-pinkcity-emerald font-semibold truncate">
+                              ${ruler.branchType === 'branch' ? 'भ्राता / दत्तक उत्तराधिकार' : 'प्रत्यक्ष वंशक्रम'}
+                            </p>
+                          </div>
+                        </div>
+
+                        <!-- Title / Epithet -->
+                        <p class="mt-2.5 text-xs font-bold text-pinkcity-deep line-clamp-2 min-h-[2rem]">
+                          ${ruler.title}
+                        </p>
+
+                        <!-- Key Work Snippet -->
+                        <div class="mt-2 pt-2 border-t border-rose-200 text-[11px] text-stone-700 line-clamp-2">
+                          <span class="font-bold text-pinkcity-rose">प्रमुख कार्य:</span> ${ruler.works[0]}
+                        </div>
+                      </div>
+
+                      <!-- Footer CTA -->
+                      <div class="mt-3 pt-1.5 flex items-center justify-between text-[11px] font-bold text-pinkcity-emerald">
+                        <span>${ruler.eraLabel.split(' ')[0]}</span>
+                        <span class="text-pinkcity-rose flex items-center gap-1">
+                          पूरा इतिहास <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </span>
+                      </div>
+                    </div>
+
+                    <!-- Lotus Connector Node -->
+                    ${!isLastInRow ? `
+                      <div class="hidden md:flex absolute ${arrowPos} top-1/2 -translate-y-1/2 z-20 w-7 h-7 rounded-full bg-pinkcity-emeraldBright text-white border-2 border-white shadow items-center justify-center text-xs">
+                        <i class="fa-solid ${arrowIcon}"></i>
+                      </div>
+                    ` : ''}
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- Vertical Generation Drop Connector -->
+            ${rowIdx < rows.length - 1 ? `
+              <div class="hidden md:flex justify-${isReversed ? 'start pl-28' : 'end pr-28'} mt-2 -mb-9 relative z-10">
+                <div class="flex flex-col items-center">
+                  <div class="w-1 h-6 bg-pinkcity-rose"></div>
+                  <div class="w-7 h-7 rounded-full bg-pinkcity-rose text-amber-200 border-2 border-emerald-400 flex items-center justify-center text-xs shadow">
+                    <i class="fa-solid fa-arrow-down"></i>
+                  </div>
+                  <div class="w-1 h-5 bg-pinkcity-rose"></div>
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      });
+
+      html += `</div>`;
+      container.innerHTML = html;
+    }
+
+    /* =========================================================================
+       RENDER CHRONOLOGICAL TIMELINE VIEW
+       ========================================================================= */
+    function renderTimelineView() {
+      const container = document.getElementById('timelineList');
+      const filtered = getFilteredRulers();
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white p-8 rounded-2xl border border-rose-300 text-center">
+            <p class="text-stone-700 font-bold">कोई परिणाम नहीं मिला।</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(ruler => `
+        <div onclick="openRulerModal(${ruler.id})" class="jaipur-card border-2 ${ruler.iconic ? 'border-emerald-500' : 'border-rose-200'} rounded-2xl p-4 sm:p-5 cursor-pointer shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+            <!-- Hawa Mahal Arch Portrait -->
+            <div class="w-20 h-22 hawa-mahal-arch border-2 border-pinkcity-rose overflow-hidden flex-shrink-0 shadow bg-rose-100 mx-auto sm:mx-0">
+              ${generateJaipurAvatarSVG(ruler)}
+            </div>
+
+            <!-- Info -->
+            <div class="flex-grow text-center sm:text-left">
+              <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                <span class="bg-pinkcity-rose text-white text-xs font-bold px-3 py-0.5 rounded-full">
+                  क्रम #${ruler.id} • ${ruler.reign}
+                </span>
+                <span class="bg-emerald-50 text-pinkcity-emerald border border-emerald-200 text-xs font-semibold px-3 py-0.5 rounded-full">
+                  ${ruler.eraLabel}
+                </span>
+                ${ruler.iconic ? `<span class="bg-amber-300 text-stone-950 text-xs font-bold px-2.5 py-0.5 rounded-full"><i class="fa-solid fa-gem"></i> युगप्रवर्तक</span>` : ''}
+              </div>
+
+              <h3 class="text-xl font-bold text-stone-900 mt-1.5">${ruler.name}</h3>
+              <p class="text-sm font-bold text-pinkcity-rose">${ruler.title}</p>
+              <p class="text-xs sm:text-sm text-stone-700 mt-1.5 line-clamp-2">${ruler.summary}</p>
+            </div>
+
+            <!-- Action Button -->
+            <div class="sm:self-center flex-shrink-0">
+              <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-pinkcity-rose hover:bg-pinkcity-deep text-white text-xs font-bold transition shadow">
+                विस्तार से पढ़ें <i class="fa-solid fa-arrow-right"></i>
+              </span>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* =========================================================================
+       MODAL HANDLERS
+       ========================================================================= */
+    function openRulerModal(rulerId) {
+      const idx = kachwahaRulers.findIndex(r => r.id === rulerId);
+      if (idx === -1) return;
+      selectedRulerIndex = idx;
+      const ruler = kachwahaRulers[idx];
+
+      document.getElementById('modalAvatar').innerHTML = generateJaipurAvatarSVG(ruler);
+      document.getElementById('modalOrderBadge').textContent = `शासक #${ruler.id} / ${kachwahaRulers.length}`;
+      document.getElementById('modalEraBadge').textContent = ruler.eraLabel;
+      document.getElementById('modalName').textContent = ruler.name;
+      document.getElementById('modalTitle').textContent = ruler.title;
+      document.getElementById('modalReign').textContent = ruler.reign;
+      document.getElementById('modalRelation').textContent = ruler.relation;
+      document.getElementById('modalSummary').textContent = ruler.summary;
+
+      document.getElementById('modalWorks').innerHTML = ruler.works.map(w => `
+        <li class="flex items-start gap-2">
+          <i class="fa-solid fa-circle-check text-pinkcity-emeraldBright mt-1 flex-shrink-0"></i>
+          <span>${w}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('modalBattles').innerHTML = ruler.battles.map(b => `
+        <li class="flex items-start gap-2">
+          <i class="fa-solid fa-shield-halved text-pinkcity-rose mt-1 flex-shrink-0"></i>
+          <span>${b}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('modalArchitecture').textContent = ruler.architecture || "पारंपरिक प्रशासन एवं सुरक्षा निर्माण।";
+
+      const prevBtn = document.getElementById('btnPrevRuler');
+      const nextBtn = document.getElementById('btnNextRuler');
+      if (idx > 0) {
+        prevBtn.disabled = false;
+        prevBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+        document.getElementById('prevRulerName').textContent = kachwahaRulers[idx - 1].name;
+      } else {
+        prevBtn.disabled = true;
+        prevBtn.classList.add('opacity-40', 'cursor-not-allowed');
+        document.getElementById('prevRulerName').textContent = "प्रथम शासक";
+      }
+
+      if (idx < kachwahaRulers.length - 1) {
+        nextBtn.disabled = false;
+        nextBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+        document.getElementById('nextRulerName').textContent = kachwahaRulers[idx + 1].name;
+      } else {
+        nextBtn.disabled = true;
+        nextBtn.classList.add('opacity-40', 'cursor-not-allowed');
+        document.getElementById('nextRulerName').textContent = "अंतिम शासक";
+      }
+
+      document.getElementById('rulerModal').classList.remove('hidden');
+    }
+
+    function navigateRuler(step) {
+      const targetIdx = selectedRulerIndex + step;
+      if (targetIdx >= 0 && targetIdx < kachwahaRulers.length) {
+        openRulerModal(kachwahaRulers[targetIdx].id);
+      }
+    }
+
+    function closeModal() {
+      document.getElementById('rulerModal').classList.add('hidden');
+    }
+
+    /* =========================================================================
+       VIEW SWITCHING, ERA FILTERING, SEARCH & ZOOM
+       ========================================================================= */
+    function switchView(view) {
+      currentView = view;
+      const treeContainer = document.getElementById('treeViewContainer');
+      const timelineContainer = document.getElementById('timelineViewContainer');
+      const btnTree = document.getElementById('btnTreeView');
+      const btnTime = document.getElementById('btnTimelineView');
+
+      if (view === 'tree') {
+        treeContainer.classList.remove('hidden');
+        timelineContainer.classList.add('hidden');
+        btnTree.className = "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 bg-gradient-to-r from-emerald-500 to-teal-600 text-white shadow transition";
+        btnTime.className = "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 text-rose-100 hover:text-white transition";
+        renderTreeView();
+      } else {
+        treeContainer.classList.add('hidden');
+        timelineContainer.classList.remove('hidden');
+        btnTime.className = "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 bg-gradient-to-r from-emerald-500 to-teal-600 text-white shadow transition";
+        btnTree.className = "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 text-rose-100 hover:text-white transition";
+        renderTimelineView();
+      }
+    }
+
+    function filterEra(era) {
+      currentEra = era;
+      document.querySelectorAll('.era-btn').forEach(btn => {
+        if (btn.dataset.era === era) {
+          btn.className = "era-btn active px-3.5 py-1 rounded-full text-xs font-semibold bg-pinkcity-rose text-white shadow whitespace-nowrap";
+        } else {
+          btn.className = "era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-stone-800 border border-rose-300 hover:bg-rose-100 whitespace-nowrap";
+        }
+      });
+      if (currentView === 'tree') renderTreeView();
+      else renderTimelineView();
+    }
+
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      if (currentView === 'tree') renderTreeView();
+      else renderTimelineView();
+    });
+
+    function zoomTree(delta) {
+      currentZoom = Math.min(1.4, Math.max(0.6, +(currentZoom + delta).toFixed(2)));
+      document.getElementById('treeCanvas').style.transform = `scale(${currentZoom})`;
+    }
+
+    function resetTreeZoom() {
+      currentZoom = 1;
+      document.getElementById('treeCanvas').style.transform = `scale(1)`;
+    }
+
+    /* =========================================================================
+       MOUSE DRAG-TO-PAN FOR TREE VIEWPORT
+       ========================================================================= */
+    const viewport = document.getElementById('treeViewport');
+    let isDown = false;
+    let startX, startY, scrollLeft, scrollTop;
+
+    viewport.addEventListener('mousedown', (e) => {
+      if (e.target.closest('.jaipur-card')) return;
+      isDown = true;
+      startX = e.pageX - viewport.offsetLeft;
+      startY = e.pageY - viewport.offsetTop;
+      scrollLeft = viewport.scrollLeft;
+      scrollTop = viewport.scrollTop;
+    });
+    viewport.addEventListener('mouseleave', () => { isDown = false; });
+    viewport.addEventListener('mouseup', () => { isDown = false; });
+    viewport.addEventListener('mousemove', (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - viewport.offsetLeft;
+      const y = e.pageY - viewport.offsetTop;
+      viewport.scrollLeft = scrollLeft - (x - startX) * 1.3;
+      viewport.scrollTop = scrollTop - (y - startY) * 1.3;
+    });
+
+    // Keyboard Shortcuts
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal();
+      } else if (!document.getElementById('rulerModal').classList.contains('hidden')) {
+        if (e.key === 'ArrowRight') navigateRuler(1);
+        if (e.key === 'ArrowLeft') navigateRuler(-1);
+      }
+    });
+
+    document.getElementById('rulerModal').addEventListener('click', (e) => {
+      if (e.target.id === 'rulerModal') closeModal();
+    });
+
+    window.onload = function () {
+      renderTreeView();
+    };
+  </script>
+</body>
+</html>
