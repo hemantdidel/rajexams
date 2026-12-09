@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>मेवाड़ का सूर्यवंशी राजवंश (गुहिल एवं सिसोदिया) — कालक्रम एवं वंशावली</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Rozha One & Noto Serif Devanagari for Mewar Royal Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            royalDisplay: ['"Rozha One"', 'serif'],
+            serifHindi: ['"Noto Serif Devanagari"', 'serif'],
+          },
+          colors: {
+            mewar: {
+              midnight: '#0f172a',
+              navy: '#1e293b',
+              teal: '#0f766e',
+              deepTeal: '#115e59',
+              kesariya: '#ea580c',
+              saffron: '#f97316',
+              gold: '#f59e0b',
+              pearl: '#f8fafc',
+              ivory: '#fffbeb'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Noto Serif Devanagari', serif;
+      background-color: #f8fafc;
+      /* Subtle Lake Pichola Ripples & Surya Mandala Watermark Pattern */
+      background-image:
+        radial-gradient(circle at 20px 20px, rgba(15, 118, 110, 0.06) 2px, transparent 2.5px),
+        radial-gradient(circle at 60px 60px, rgba(234, 88, 12, 0.05) 2px, transparent 2.5px),
+        linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+      background-size: 80px 80px, 80px 80px, 28px 28px, 28px 28px;
+      color: #0f172a;
+      overflow-x: hidden;
+    }
+
+    h1, .mewar-title {
+      font-family: 'Rozha One', 'Noto Serif Devanagari', serif;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+      height: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #e2e8f0;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #0f766e;
+      border-radius: 999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #0f172a;
+    }
+
+    /* Mewar Toran / Chhatri Arch Frame for Portraits */
+    .mewar-toran-arch {
+      border-radius: 46% 46% 14px 14px / 36% 36% 14px 14px;
+    }
+
+    /* Lake Palace & Surya Card Styling */
+    .mewar-card {
+      background: linear-gradient(180deg, #ffffff 0%, #f1f5f9 100%);
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .mewar-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 32px -10px rgba(15, 118, 110, 0.25);
+      border-color: #ea580c;
+    }
+
+    /* Sun Glow for Iconic Rulers */
+    @keyframes sunRadiance {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(234, 88, 12, 0.32); }
+      50% { box-shadow: 0 0 0 7px rgba(234, 88, 12, 0); }
+    }
+    .iconic-mewar {
+      animation: sunRadiance 3s infinite;
+    }
+
+    /* Tree Viewport Panning */
+    #treeViewport {
+      cursor: grab;
+      user-select: none;
+    }
+    #treeViewport:active {
+      cursor: grabbing;
+    }
+
+    /* Modal Entry */
+    @keyframes modalSlideUp {
+      from { opacity: 0; transform: scale(0.95) translateY(16px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .modal-pop {
+      animation: modalSlideUp 0.24s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- =========================================================
+       MEWAR SURYAVANSHI & LAKE PALACE ROYAL HEADER
+       ========================================================= -->
+  <header class="bg-gradient-to-r from-[#0f172a] via-[#115e59] to-[#0f172a] text-slate-50 border-b-4 border-orange-500 shadow-2xl sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 py-3.5 sm:py-4">
+      <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3.5">
+        
+        <!-- Royal Mewar Surya Emblem & Title -->
+        <div class="flex items-center gap-3.5">
+          <!-- Radiant Sun (Suryavanshi Crest) -->
+          <div class="w-13 h-13 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-amber-300 via-orange-500 to-teal-500 p-0.5 shadow-lg flex-shrink-0">
+            <div class="w-full h-full rounded-full bg-[#0f172a] flex items-center justify-center border border-amber-300/80">
+              <svg class="w-9 h-9 text-amber-400" viewBox="0 0 64 64" fill="none">
+                <!-- Radiant Sun with Mewar Motto -->
+                <circle cx="32" cy="32" r="12" fill="rgba(245,158,11,0.22)" stroke="currentColor" stroke-width="2.2"/>
+                <path d="M32 6V14M32 50V58M6 32H14M50 32H58M13.6 13.6L19.3 19.3M44.7 44.7L50.4 50.4M50.4 13.6L44.7 19.3M19.3 44.7L13.6 50.4" stroke="#f97316" stroke-width="2.4" stroke-linecap="round"/>
+                <circle cx="32" cy="30" r="2.2" fill="currentColor"/>
+                <path d="M26 35Q32 39 38 35" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+
+          <div>
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="text-[11px] tracking-wider bg-orange-500/25 text-amber-200 border border-orange-400/50 px-2.5 py-0.5 rounded-full font-semibold">
+                जो दृढ़ राखे धर्म को तिही राखे करतार
+              </span>
+              <span class="text-xs text-teal-200 font-medium">
+                566 ई. – 1955 ई. (30 प्रमुख शासक)
+              </span>
+            </div>
+            <h1 class="text-2xl sm:text-3xl font-normal text-amber-300 tracking-wide mt-0.5">
+              मेवाड़ का सूर्यवंशी राजवंश (गुहिल एवं सिसोदिया)
+            </h1>
+            <p class="text-xs sm:text-sm text-slate-200/90">
+              गुहादित्य व बप्पा रावल से महाराणा प्रताप और भूपालसिंह तक संपूर्ण कालक्रम, शाही चित्र (DP) एवं गौरवशाली गाथा
+            </p>
+          </div>
+        </div>
+
+        <!-- Search & View Mode Switcher (Default: कालक्रम सूची) -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <!-- Search Bar -->
+          <div class="relative flex-grow sm:flex-grow-0">
+            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-mewar-teal text-xs"></i>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="शासक, हल्दीघाटी, दुर्ग या झील खोजें..."
+              class="w-full sm:w-64 pl-9 pr-3 py-2 rounded-full bg-white text-slate-900 placeholder-slate-500 text-sm border-2 border-teal-400/70 focus:outline-none focus:border-orange-400 shadow-inner"
+            />
+          </div>
+
+          <!-- View Toggle Buttons (कालक्रम सूची Active by Default) -->
+          <div class="inline-flex rounded-full bg-[#090d16] p-1 border border-teal-400/40 shadow-inner">
+            <button
+              id="btnTimelineView"
+              onclick="switchView('timeline')"
+              class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 bg-gradient-to-r from-orange-600 to-amber-500 text-white shadow transition"
+            >
+              <i class="fa-solid fa-timeline"></i> कालक्रम सूची
+            </button>
+            <button
+              id="btnTreeView"
+              onclick="switchView('tree')"
+              class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 text-slate-200 hover:text-white transition"
+            >
+              <i class="fa-solid fa-sitemap"></i> वंशावली ट्री
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       BRANCH & ERA FILTER RIBBON
+       ========================================================= -->
+  <section class="bg-slate-200/80 border-b border-slate-300 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+      
+      <!-- Filter Buttons -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0">
+        <span class="text-xs font-bold text-mewar-midnight whitespace-nowrap flex items-center gap-1">
+          <i class="fa-solid fa-sun text-mewar-kesariya"></i> शाखा / काल:
+        </span>
+        <button onclick="filterEra('all')" data-era="all" class="era-btn active px-3.5 py-1 rounded-full text-xs font-semibold bg-mewar-midnight text-amber-300 shadow whitespace-nowrap">
+          सभी शासक (30)
+        </button>
+        <button onclick="filterEra('guhil')" data-era="guhil" class="era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-slate-800 border border-slate-300 hover:bg-teal-50 whitespace-nowrap">
+          1. गुहिल शाखा — रावल काल (566–1303)
+        </button>
+        <button onclick="filterEra('sisodia_golden')" data-era="sisodia_golden" class="era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-slate-800 border border-slate-300 hover:bg-teal-50 whitespace-nowrap">
+          2. सिसोदिया स्वर्ण युग — कुंभा व सांगा (1326–1540)
+        </button>
+        <button onclick="filterEra('pratap_resistance')" data-era="pratap_resistance" class="era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-slate-800 border border-slate-300 hover:bg-teal-50 whitespace-nowrap">
+          3. प्रताप, उदयपुर व मुगल संघर्ष (1540–1710)
+        </button>
+        <button onclick="filterEra('lake_modern')" data-era="lake_modern" class="era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-slate-800 border border-slate-300 hover:bg-teal-50 whitespace-nowrap">
+          4. उत्तर-मुगल, संधि व एकीकरण (1710–1955)
+        </button>
+      </div>
+
+      <!-- Helper Hint -->
+      <div class="text-xs text-mewar-midnight font-medium flex items-center gap-1.5">
+        <i class="fa-solid fa-hand-pointer text-mewar-kesariya"></i>
+        <span>किसी भी शासक पर क्लिक कर संपूर्ण जीवन परिचय व कार्य देखें</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       VIEW 1 (DEFAULT ACTIVE): CHRONOLOGICAL TIMELINE LIST
+       ========================================================= -->
+  <main id="timelineViewContainer" class="flex-grow max-w-5xl mx-auto w-full px-4 py-8">
+    <div id="timelineList" class="relative border-l-4 border-mewar-teal ml-3 sm:ml-6 space-y-6">
+      <!-- Chronological List Rendered Dynamically -->
+    </div>
+  </main>
+
+  <!-- =========================================================
+       VIEW 2 (TOGGLEABLE): INTERACTIVE GENEALOGICAL TREE CHART
+       ========================================================= -->
+  <main id="treeViewContainer" class="hidden flex-grow relative flex flex-col">
+    
+    <!-- Floating Zoom Controls -->
+    <div class="fixed bottom-5 right-5 z-30 flex flex-col gap-1.5 bg-white/95 backdrop-blur p-2 rounded-2xl shadow-xl border-2 border-mewar-teal">
+      <button onclick="zoomTree(0.12)" title="ज़ूम इन" class="w-9 h-9 rounded-xl bg-teal-50 hover:bg-mewar-teal hover:text-white text-mewar-midnight font-bold flex items-center justify-center transition">
+        <i class="fa-solid fa-plus"></i>
+      </button>
+      <button onclick="resetTreeZoom()" title="सामान्य आकार (100%)" class="w-9 h-9 rounded-xl bg-orange-50 hover:bg-mewar-kesariya hover:text-white text-mewar-kesariya text-[11px] font-bold flex items-center justify-center transition">
+        100%
+      </button>
+      <button onclick="zoomTree(-0.12)" title="ज़ूम आउट" class="w-9 h-9 rounded-xl bg-teal-50 hover:bg-mewar-teal hover:text-white text-mewar-midnight font-bold flex items-center justify-center transition">
+        <i class="fa-solid fa-minus"></i>
+      </button>
+    </div>
+
+    <!-- Legend Strip -->
+    <div class="max-w-7xl mx-auto w-full px-4 pt-4">
+      <div class="bg-white/95 border border-slate-300 rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-700 shadow-sm">
+        <div class="flex flex-wrap items-center gap-4">
+          <span class="flex items-center gap-1.5 font-semibold text-mewar-kesariya">
+            <span class="w-3 h-3 rounded-full bg-orange-600 ring-2 ring-amber-300 inline-block"></span> प्रतापी / युगप्रवर्तक शासक
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-6 h-0.5 bg-mewar-teal inline-block"></span> प्रत्यक्ष वंशक्रम (पिता-पुत्र)
+          </span>
+          <span class="flex items-center gap-1.5">
+            <span class="w-6 h-0.5 border-t-2 border-dashed border-orange-600 inline-block"></span> शाखा परिवर्तन / भ्राता उत्तराधिकार
+          </span>
+        </div>
+        <div class="text-mewar-teal font-semibold">
+          <i class="fa-solid fa-arrows-up-down-left-right mr-1"></i> माउस या उंगली से ड्रैग कर वंशावली ट्री को खिसकाएं
+        </div>
+      </div>
+    </div>
+
+    <!-- Pan & Zoom Tree Viewport -->
+    <div id="treeViewport" class="w-full flex-grow overflow-auto py-8 px-4">
+      <div id="treeCanvas" class="mx-auto transition-transform duration-150 origin-top" style="min-width: 1100px; max-width: 1260px;">
+        <!-- Tree Chart Rendered Dynamically -->
+      </div>
+    </div>
+  </main>
+
+  <!-- =========================================================
+       RULER DETAILED BIOGRAPHY MODAL
+       ========================================================= -->
+  <div id="rulerModal" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div class="bg-white border-2 border-teal-500 rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl modal-pop my-auto">
+      
+      <!-- Modal Top Mewar Header -->
+      <div class="bg-gradient-to-r from-[#0f172a] via-[#115e59] to-[#0f172a] p-5 sm:p-6 text-slate-50 relative border-b-4 border-orange-500">
+        <button onclick="closeModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/35 hover:bg-orange-500 hover:text-white text-white flex items-center justify-center transition">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+
+        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
+          <!-- Mewar Toran Arch Portrait -->
+          <div id="modalAvatar" class="w-28 h-32 sm:w-32 sm:h-36 mewar-toran-arch border-4 border-amber-400 shadow-2xl overflow-hidden bg-slate-800 flex-shrink-0">
+            <!-- Portrait SVG -->
+          </div>
+
+          <!-- Header Info -->
+          <div class="text-center sm:text-left flex-grow">
+            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-1.5">
+              <span id="modalOrderBadge" class="bg-orange-500 text-white text-xs font-extrabold px-3 py-0.5 rounded-full">
+                शासक #1
+              </span>
+              <span id="modalEraBadge" class="bg-white/15 border border-teal-300/40 text-teal-100 text-xs px-3 py-0.5 rounded-full">
+                गुहिल शाखा
+              </span>
+            </div>
+
+            <h2 id="modalName" class="text-2xl sm:text-3xl font-normal text-amber-300">
+              गुहादित्य (गुहिल)
+            </h2>
+            <p id="modalTitle" class="text-sm sm:text-base text-slate-100 font-medium mt-0.5">
+              मेवाड़ के गुहिल राजवंश के संस्थापक एवं आदिपुरुष
+            </p>
+
+            <!-- Reign & Lineage Badges -->
+            <div class="mt-3.5 flex flex-wrap justify-center sm:justify-start gap-2 text-xs">
+              <div class="bg-black/35 border border-amber-400/40 px-3 py-1.5 rounded-xl">
+                <span class="text-amber-300 font-bold"><i class="fa-regular fa-calendar-days mr-1"></i>शासनकाल:</span>
+                <span id="modalReign" class="font-semibold">566 ई.</span>
+              </div>
+              <div class="bg-black/35 border border-teal-300/40 px-3 py-1.5 rounded-xl">
+                <span class="text-teal-300 font-bold"><i class="fa-solid fa-sitemap mr-1"></i>वंश संबंध:</span>
+                <span id="modalRelation">शिलादित्य व पुष्पावती के पुत्र</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Content Body -->
+      <div class="p-5 sm:p-6 space-y-5 max-h-[65vh] overflow-y-auto bg-slate-50">
+        
+        <!-- Historical Summary -->
+        <div class="bg-white border-l-4 border-mewar-kesariya rounded-r-2xl p-4 shadow-sm">
+          <h3 class="text-sm font-bold text-mewar-kesariya uppercase tracking-wider mb-1 flex items-center gap-2">
+            <i class="fa-solid fa-scroll text-mewar-teal"></i> ऐतिहासिक परिचय
+          </h3>
+          <p id="modalSummary" class="text-sm sm:text-base text-slate-800 leading-relaxed"></p>
+        </div>
+
+        <!-- Two Column Grid: Works & Battles -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Major Works -->
+          <div class="bg-white border border-teal-200 rounded-2xl p-4 shadow-sm">
+            <h3 class="text-base font-bold text-mewar-teal mb-2.5 flex items-center gap-2 border-b border-teal-100 pb-1.5">
+              <i class="fa-solid fa-sun text-mewar-kesariya"></i> प्रमुख कार्य एवं उपलब्धियां
+            </h3>
+            <ul id="modalWorks" class="space-y-2 text-sm text-slate-800"></ul>
+          </div>
+
+          <!-- Battles & Treaties -->
+          <div class="bg-white border border-orange-200 rounded-2xl p-4 shadow-sm">
+            <h3 class="text-base font-bold text-mewar-kesariya mb-2.5 flex items-center gap-2 border-b border-orange-100 pb-1.5">
+              <i class="fa-solid fa-shield-halved text-mewar-midnight"></i> प्रमुख युद्ध, संधियां व घटनाएं
+            </h3>
+            <ul id="modalBattles" class="space-y-2 text-sm text-slate-800"></ul>
+          </div>
+        </div>
+
+        <!-- Architecture & Cultural Legacy -->
+        <div class="bg-gradient-to-r from-teal-50 via-slate-100 to-amber-50 border border-teal-300 rounded-2xl p-4 flex items-start gap-3">
+          <div class="w-10 h-10 rounded-xl bg-mewar-midnight text-amber-300 flex items-center justify-center flex-shrink-0 mt-0.5 shadow">
+            <i class="fa-solid fa-landmark"></i>
+          </div>
+          <div>
+            <h4 class="text-sm font-bold text-mewar-midnight">स्थापत्य, झीलें एवं सांस्कृतिक विरासत</h4>
+            <p id="modalArchitecture" class="text-sm text-slate-800 mt-0.5 leading-relaxed"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Navigation Footer -->
+      <div class="bg-slate-200 px-5 py-3 border-t border-slate-300 flex items-center justify-between gap-2">
+        <button id="btnPrevRuler" onclick="navigateRuler(-1)" class="px-4 py-2 rounded-full bg-white hover:bg-mewar-teal hover:text-white text-slate-800 font-semibold text-xs sm:text-sm border border-slate-300 transition flex items-center gap-1.5">
+          <i class="fa-solid fa-arrow-left"></i> <span id="prevRulerName">पिछले शासक</span>
+        </button>
+        <button onclick="closeModal()" class="px-5 py-2 rounded-full bg-mewar-midnight text-amber-300 font-semibold text-xs sm:text-sm hover:bg-slate-800 transition shadow">
+          बंद करें
+        </button>
+        <button id="btnNextRuler" onclick="navigateRuler(1)" class="px-4 py-2 rounded-full bg-white hover:bg-mewar-teal hover:text-white text-slate-800 font-semibold text-xs sm:text-sm border border-slate-300 transition flex items-center gap-1.5">
+          <span id="nextRulerName">अगले शासक</span> <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- =========================================================
+       CLEAN EDUCATIONAL FOOTER
+       ========================================================= -->
+  <footer class="bg-[#0f172a] text-slate-300 text-center py-4 px-4 text-xs border-t-2 border-orange-500 mt-auto">
+    <p>मेवाड़ का गौरवशाली सूर्यवंशी राजवंश (गुहिल एवं सिसोदिया) • राजस्थान इतिहास एवं विरासत अध्ययन पोर्टल</p>
+  </footer>
+
+  <!-- =========================================================
+       JAVASCRIPT: ALL 30 MAJOR MEWAR RULERS (566 - 1955 CE)
+       ========================================================= -->
+  <script>
+    /**
+     * मेवाड़ (उदयपुर/चित्तौड़) के गुहिल एवं सिसोदिया राजवंश के सभी 30 प्रमुख शासकों का संपूर्ण कालक्रम डेटा
+     * किसी भी शासक की असली फोटो लगाने के लिए `customImage` में इमेज URL डालें।
+     */
+    const mewarRulers = [
+      {
+        id: 1,
+        name: "गुहादित्य (गुहिल)",
+        reign: "566 ई.",
+        era: "guhil",
+        eraLabel: "गुहिल शाखा (रावल काल)",
+        title: "मेवाड़ के गुहिल राजवंश के संस्थापक एवं आदिपुरुष",
+        relation: "वल्लभी के शासक शिलादित्य एवं रानी पुष्पावती के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#ea580c", trim: "#fde047", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "गुहादित्य ने 566 ई. में मेवाड़ क्षेत्र में गुहिल वंश की स्थापना की। इनका लालन-पालन वीरनगर की ब्राह्मणी कमलावती ने किया और भील सरदार उंदरी के सहयोग से इन्होंने मेवाड़ में शासन प्रारंभ किया।",
+        works: [
+          "566 ई. में मेवाड़ में गुहिल राजवंश की नींव रखी।",
+          "भील जनजाति के साथ सौहार्द और राजतिलक की ऐतिहासिक परंपरा की शुरुआत की (मेवाड़ के राजचिह्न में आज भी भील योद्धा अंकित हैं)।"
+        ],
+        battles: [
+          "मेवाड़ के स्थानीय सामंतों को संगठित कर स्वतंत्र गुहिल राज्य स्थापित किया।"
+        ],
+        architecture: "नागदा (उदयपुर के निकट) को गुहिल वंश की प्रारंभिक राजधानी के रूप में विकसित किया।"
+      },
+      {
+        id: 2,
+        name: "बप्पा रावल (कालभोज)",
+        reign: "734 – 753 ई.",
+        era: "guhil",
+        eraLabel: "गुहिल शाखा (रावल काल)",
+        title: "चित्तौड़ विजेता, एकलिंगजी मंदिर के निर्माता एवं मेवाड़ के वास्तविक संस्थापक",
+        relation: "महेंद्र द्वितीय के पुत्र (हारित ऋषि के शिष्य)",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#c2410c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#115e59" },
+        summary: "बप्पा रावल (मूल नाम कालभोज) ने अपने गुरु हारित ऋषि की कृपा से 734 ई. में मौर्य शासक मान मोरी को पराजित कर अभेद्य 'चित्तौड़गढ़ दुर्ग' पर अधिकार किया। उन्होंने कैलाशपुरी में एकलिंगजी का मंदिर बनवाया और स्वयं को 'एकलिंगजी का दीवान' मानकर शासन किया।",
+        works: [
+          "734 ई. में चित्तौड़गढ़ दुर्ग जीतकर गुहिल वंश को अजेय शक्ति प्रदान की।",
+          "मेवाड़ में सर्वप्रथम सोने के सिक्के (115 ग्रेन के) चलवाए, जिन पर कामधेनु, शिवलिंग और सूर्य के चिह्न अंकित थे।",
+          "कैलाशपुरी (नागदा) में मेवाड़ के कुलदेवता 'एकलिंगजी' (लकुलीश संप्रदाय) के मंदिर का निर्माण करवाया।"
+        ],
+        battles: [
+          "अरब आक्रमणकारियों (जुनेद व कासिम की सेना) को परास्त कर गजनी तक खदेड़ा (रावलपिंडी शहर इन्हीं के नाम से जाना गया)।"
+        ],
+        architecture: "एकलिंगजी मंदिर (कैलाशपुरी, उदयपुर) तथा नागदा में सहस्रबाहु (सास-बहू) मंदिर परिसर का प्रारंभिक विकास।"
+      },
+      {
+        id: 3,
+        name: "अल्लट (आलू रावल)",
+        reign: "951 – 971 ई.",
+        era: "guhil",
+        eraLabel: "गुहिल शाखा (रावल काल)",
+        title: "आहड़ को दूसरी राजधानी बनाने वाले एवं मेवाड़ में नौकरशाही के जनक",
+        relation: "रावल भर्तृभट्ट द्वितीय के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fbbf24", skin: "#dca56a", beard: "mustache", tilak: true, bg: "#0f172a" },
+        summary: "अल्लट ने नागदा के स्थान पर 'आहड़' (आघाटपुर) को मेवाड़ की दूसरी राजधानी बनाया और इसे प्रमुख अंतरराष्ट्रीय व्यापारिक केंद्र के रूप में विकसित किया। उन्होंने हूण राजकुमारी हरियादेवी से विवाह किया।",
+        works: [
+          "मेवाड़ में सर्वप्रथम व्यवस्थित 'नौकरशाही' (Bureaucracy - अमात्य, संधिविग्रहक, अक्षपटलिक आदि पदों) का गठन किया।",
+          "आहड़ को व्यापार व वाणिज्य के बड़े केंद्र के रूप में बसाया।"
+        ],
+        battles: [
+          "प्रतिहार शासक देवपाल को पराजित कर मेवाड़ की संप्रभुता सिद्ध की।"
+        ],
+        architecture: "आहड़ (उदयपुर) में 'वराह मंदिर' का निर्माण करवाया (सारणेश्वर प्रशस्ति 953 ई. से जानकारी मिलती है)।"
+      },
+      {
+        id: 4,
+        name: "रावल जैत्रसिंह",
+        reign: "1213 – 1253 ई.",
+        era: "guhil",
+        eraLabel: "गुहिल शाखा (रावल काल)",
+        title: "दिल्ली सुल्तान इल्तुतमिश को परास्त करने वाले प्रतापी शासक",
+        relation: "रावल पद्मसिंह के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#ea580c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "डॉ. दशरथ शर्मा ने रावल जैत्रसिंह के शासनकाल को 'मध्यकालीन मेवाड़ का स्वर्ण युग' कहा है। उन्होंने भूताला के युद्ध में दिल्ली के सुल्तान इल्तुतमिश की विशाल सेना को करारी शिकस्त दी और चित्तौड़गढ़ को मेवाड़ की राजधानी बनाया।",
+        works: [
+          "नागदा के नष्ट होने के बाद 'चित्तौड़गढ़' को मेवाड़ की स्थायी राजधानी बनाया।",
+          "मेवाड़ की सैन्य और प्रशासनिक प्रतिष्ठा को पूरे उत्तरी भारत में सर्वोच्च स्थान दिलाया।"
+        ],
+        battles: [
+          "भूताला का युद्ध (1227 ई.): दिल्ली सुल्तान इल्तुतमिश की सेना को पराजित किया (जयसिंह सूरी के नाटक 'हम्मीर मद मर्दन' में इसका सजीव वर्णन है)।"
+        ],
+        architecture: "चित्तौड़गढ़ दुर्ग की सुरक्षा व्यवस्था एवं मंदिरों का सुदृढ़ीकरण।"
+      },
+      {
+        id: 5,
+        name: "रावल रतनसिंह",
+        reign: "1302 – 1303 ई.",
+        era: "guhil",
+        eraLabel: "गुहिल शाखा (रावल काल)",
+        title: "गुहिल (रावल) शाखा के अंतिम शासक एवं चित्तौड़ के प्रथम साका के नायक",
+        relation: "रावल समरसिंह के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#b91c1c", trim: "#fbbf24", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "रावल रतनसिंह के शासनकाल में 1303 ई. में दिल्ली के सुल्तान अलाउद्दीन खिलजी ने चित्तौड़ पर आक्रमण किया। 8 माह के घेरे के बाद रावल रतनसिंह, गोरा और बादल ने केसरिया किया तथा रानी पद्मिनी के नेतृत्व में 1600 रानियों ने जौहर किया (चित्तौड़ का प्रथम साका)।",
+        works: [
+          "मातृभूमि और स्वाभिमान की रक्षा के लिए अदम्य बलिदान दिया; इनके साथ गुहिल वंश की 'रावल शाखा' का अंत हुआ।"
+        ],
+        battles: [
+          "चित्तौड़ का युद्ध एवं प्रथम साका (26 अगस्त 1303 ई.): अलाउद्दीन खिलजी के विरुद्ध ऐतिहासिक बलिदान (मलिक मोहम्मद जायसी ने 1540 में 'पद्मावत' ग्रंथ लिखा)।"
+        ],
+        architecture: "चित्तौड़गढ़ दुर्ग में 'पद्मिनी महल' एवं जल महल इस गौरवगाथा के साक्षी हैं।"
+      },
+      {
+        id: 6,
+        name: "राणा हम्मीर सिसोदिया",
+        reign: "1326 – 1364 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "सिसोदिया शाखा के संस्थापक, 'मेवाड़ का उद्धारक' एवं 'विषम घाटी पंचानन'",
+        relation: "सिसोदा ठिकाने के अरिसिंह के पुत्र (राहप की शाखा)",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#ea580c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#115e59" },
+        summary: "1303 ई. के बाद 23 वर्षों तक चित्तौड़ पर खिलजी और तुगलक वंश का अधिकार रहा। 1326 ई. में सिसोदा गांव के वीर हम्मीर ने मालदेव सोनगरा के पुत्र जैसा को हराकर पुनः चित्तौड़ पर गुहिल-सिसोदिया ध्वज फहराया। तभी से मेवाड़ के शासक 'महाराणा' और वंश 'सिसोदिया' कहलाया।",
+        works: [
+          "मेवाड़ को गुलामी से मुक्त कराकर 'सिसोदिया राजवंश' की स्थापना की, इसलिए इन्हें 'मेवाड़ का उद्धारक' कहा जाता है।",
+          "कुंभलगढ़ प्रशस्ति में इन्हें 'विषम घाटी पंचानन' (विकट परिस्थितियों में सिंह के समान) तथा रसिकप्रिया में 'वीर राजा' कहा गया है।"
+        ],
+        battles: [
+          "सिंगोली का युद्ध (1336 ई.): दिल्ली के सुल्तान मुहम्मद बिन तुगलक की सेना को परास्त कर सुल्तान को बंदी बनाया।"
+        ],
+        architecture: "चित्तौड़गढ़ दुर्ग में सिसोदिया वंश की इष्टदेवी 'अन्नपूर्णा माता' (बिरवड़ी माता) का मंदिर बनवाया।"
+      },
+      {
+        id: 7,
+        name: "राणा क्षेत्रसिंह (खेता)",
+        reign: "1364 – 1382 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "मेवाड़-मालवा संघर्ष के सूत्रधार एवं विस्तारक शासक",
+        relation: "राणा हम्मीर सिसोदिया के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fbbf24", skin: "#dca56a", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "राणा क्षेत्रसिंह ने अजमेर, जहाजपुर, मांडलगढ़ और छप्पन के क्षेत्रों को जीतकर मेवाड़ की सीमाओं का विस्तार किया और मालवा के सुल्तान दिलावर खां को पराजित किया।",
+        works: [
+          "मेवाड़ और मालवा के बीच सदियों तक चलने वाले संघर्ष में मेवाड़ को प्रारंभिक बढ़त दिलाई।",
+          "मांडलगढ़ और छप्पन क्षेत्रों पर अधिकार किया।"
+        ],
+        battles: [
+          "मालवा के सुल्तान दिलावर खां गौरी पर विजय; 1382 ई. में बूंदी के लालसिंह हाड़ा से युद्ध करते हुए वीरगति पाई।"
+        ],
+        architecture: "मांडलगढ़ दुर्ग की रक्षा व्यवस्था को सुदृढ़ किया।"
+      },
+      {
+        id: 8,
+        name: "राणा लाखा (लक्षसिंह)",
+        reign: "1382 – 1421 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "पिछोला झील एवं जावर चांदी की खान के काल के शासक",
+        relation: "राणा क्षेत्रसिंह के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#c2410c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "राणा लाखा के शासनकाल में उदयपुर के जावर में चांदी और सीसे की विशाल खानें निकलीं, जिससे मेवाड़ की आर्थिक समृद्धि कई गुना बढ़ गई। इन्हीं के समय एक बंजारे (पिच्छू/छीतरमल) ने प्रसिद्ध पिछोला झील का निर्माण करवाया।",
+        works: [
+          "जावर की खानों से प्राप्त अपार धन से मेवाड़ के किलों और मंदिरों का व्यापक जीर्णोद्धार करवाया।",
+          "मारवाड़ की राजकुमारी हंसाबाई से इनका विवाह हुआ, जिसके लिए इनके ज्येष्ठ पुत्र कुंवर चूंडा ने आजीवन मेवाड़ की गद्दी त्यागने की भीष्म प्रतिज्ञा की (चूंडा 'मेवाड़ के भीष्म पितामह' कहलाए)।"
+        ],
+        battles: [
+          "गया (बिहार) के तीर्थयात्रियों पर लगने वाला मुगल/तुर्क कर माफ करवाया तथा बदनोर और बेराठगढ़ पर विजय प्राप्त की।"
+        ],
+        architecture: "उदयपुर की विश्व प्रसिद्ध 'पिछोला झील' का निर्माण इसी काल में हुआ।"
+      },
+      {
+        id: 9,
+        name: "राणा मोकल",
+        reign: "1421 – 1433 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "समिद्धेश्वर मंदिर के जीर्णोद्धारकर्ता एवं कला संरक्षक",
+        relation: "राणा लाखा एवं हंसाबाई के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fde047", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#1e293b" },
+        summary: "राणा मोकल ने अल्पवयस्क होने के कारण प्रारंभ में राव चूंडा और बाद में अपने मामा रणमल राठौड़ के संरक्षण में शासन किया। इन्होंने गुजरात के सुल्तान अहमदशाह और नागौर के फिरोज खां को पराजित किया।",
+        works: [
+          "द्वारकानाथ मंदिर (चित्तौड़) और एकलिंगजी के परकोटे का निर्माण करवाया।"
+        ],
+        battles: [
+          "रामपुरा का युद्ध (1428 ई.): नागौर के फिरोज खां को हराया।",
+          "1433 ई. में झीलवाड़ा सैन्य शिविर में चाचा और मेरा द्वारा इनकी हत्या कर दी गई।"
+        ],
+        architecture: "चित्तौड़गढ़ दुर्ग में स्थित त्रिभुवन नारायण मंदिर का जीर्णोद्धार करवाकर इसे 'समिद्धेश्वर मंदिर' नाम दिया।"
+      },
+      {
+        id: 10,
+        name: "महाराणा कुंभा",
+        reign: "1433 – 1468 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "'अभिनव भरताचार्य', 'हिंदू सुरताण', 'राणो रासो' एवं मेवाड़ स्थापत्य के जनक",
+        relation: "राणा मोकल के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#ea580c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा कुंभा मेवाड़ के महानतम निर्माता, अजेय योद्धा और प्रकांड विद्वान थे। कविराज श्यामलदास के 'वीर विनोद' के अनुसार मेवाड़ के 84 दुर्गों में से 32 दुर्गों का निर्माण अकेले कुंभा ने करवाया। मालवा विजय के उपलक्ष्य में उन्होंने 'विजय स्तंभ' बनवाया।",
+        works: [
+          "स्वयं 'संगीत राज', 'संगीत मीमांसा', 'सूड प्रबंध' तथा जयदेव के 'गीत गोविंद' पर 'रसिकप्रिया' टीका लिखी।",
+          "मंडन (प्रमुख शिल्पी) को संरक्षण दिया, जिसने 'देवमूर्ति प्रकरण', 'राजवल्लभ' और 'वास्तुसार' ग्रंथ लिखे।",
+          "1453 ई. में मारवाड़ के राव जोधा के साथ ऐतिहासिक 'आवल-बावल की संधि' की।"
+        ],
+        battles: [
+          "सारंगपुर का युद्ध (1437 ई.): मालवा के सुल्तान महमूद खिलजी को हराकर बंदी बनाया।",
+          "बदनोर का युद्ध (1457 ई.): मालवा और गुजरात की संयुक्त सेना (चांपानेर संधि) को परास्त किया।"
+        ],
+        architecture: "विजय स्तंभ (कीर्ति स्तंभ - 9 मंजिला, चित्तौड़गढ़), कुंभलगढ़ दुर्ग (36 किमी लंबी विश्व की दूसरी सबसे बड़ी दीवार), अचलगढ़ दुर्ग, बसंती दुर्ग, कुंभस्वामी मंदिर तथा रणकपुर के जैन मंदिर (धरणाकशाह द्वारा कुंभा के काल में निर्मित)।"
+      },
+      {
+        id: 11,
+        name: "महाराणा रायमल",
+        reign: "1473 – 1509 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "एकलिंगजी मंदिर को वर्तमान स्वरूप देने वाले शासक",
+        relation: "महाराणा कुंभा के पुत्र (उदा के छोटे भाई)",
+        branchType: "branch",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fbbf24", skin: "#dca56a", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "पितृहंता उदा (उदयकरण) को अपदस्थ कर 1473 ई. में महाराणा रायमल गद्दी पर बैठे। इन्होंने मालवा के सुल्तान गियासशाह को पराजित किया और मेवाड़ की सांस्कृतिक विरासत को समृद्ध किया।",
+        works: [
+          "कैलाशपुरी स्थित 'एकलिंगजी मंदिर' का पुनर्निर्माण कर उसे वर्तमान भव्य स्वरूप प्रदान किया।",
+          "उनके पुत्रों पृथ्वीराज ('उड़ना राजकुमार'), जयमल और संग्रामसिंह (राणा सांगा) ने मेवाड़ की कीर्ति बढ़ाई।"
+        ],
+        battles: [
+          "दाड़िमपुर और मांडलगढ़ के युद्धों में मालवा के सुल्तान गयासुद्दीन खिलजी की सेना को पराजित किया।"
+        ],
+        architecture: "एकलिंगजी मंदिर का वर्तमान स्वरूप एवं चित्तौड़ में अद्भुतजी का मंदिर।"
+      },
+      {
+        id: 12,
+        name: "महाराणा सांगा (संग्रामसिंह)",
+        reign: "1509 – 1528 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "'हिंदूपत', 'सैनिकों का भग्नावशेष' एवं अंतिम हिंदू सम्राट जिन्होंने राजपूताना एकजुट किया",
+        relation: "महाराणा रायमल के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#b91c1c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा सांगा उत्तर भारत के सबसे शक्तिशाली सम्राट थे। एक आंख, एक हाथ और एक पैर खोने तथा शरीर पर 80 घाव होने के बावजूद उन्होंने दिल्ली, मालवा और गुजरात के सुल्तानों को परास्त किया। खानवा युद्ध में बाबर के विरुद्ध उन्होंने पूरे राजपूताने को एक झंडे ('पाती पेरवन' प्रथा) के नीचे खड़ा किया।",
+        works: [
+          "राजस्थान के सभी राजपूत शासकों (मारवाड़, आमेर, बीकानेर, ईडर, चंदेरी, मेवात) को 'पाती पेरवन' परंपरा से एकजुट किया।",
+          "दिल्ली सुल्तान इब्राहिम लोदी और मालवा के महमूद खिलजी द्वितीय को युद्ध में पराजित किया।"
+        ],
+        battles: [
+          "खातोली का युद्ध (1517 ई.) व बाड़ी का युद्ध (1518 ई.): दिल्ली सुल्तान इब्राहिम लोदी को हराया।",
+          "गागरोन का युद्ध (1519 ई.): मालवा के सुल्तान महमूद खिलजी द्वितीय को परास्त कर बंदी बनाया।",
+          "बयाना का युद्ध (फरवरी 1527 ई.): बाबर की सेना को हराया।",
+          "खानवा का युद्ध (17 मार्च 1527 ई.): बाबर की तोपों और तुलुगमा पद्धति के विरुद्ध भीषण संग्राम।"
+        ],
+        architecture: "चित्तौड़ दुर्ग एवं मेवाड़ के दुर्गों का सुदृढ़ीकरण।"
+      },
+      {
+        id: 13,
+        name: "राणा रतनसिंह द्वितीय",
+        reign: "1528 – 1531 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "महाराणा सांगा के प्रथम उत्तराधिकारी",
+        relation: "महाराणा सांगा के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#c2410c", trim: "#fde047", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#1e293b" },
+        summary: "महाराणा सांगा के निधन के बाद उनके बड़े पुत्र रतनसिंह द्वितीय शासक बने, किंतु बूंदी के राव सूरजमल हाड़ा के साथ शिकार (अहेरिया उत्सव) के दौरान हुए संघर्ष में 1531 ई. में दोनों की मृत्यु हो गई।",
+        works: [
+          "खानवा युद्ध के बाद मेवाड़ की बिखरी हुई शक्ति को संभालने का प्रयास किया।"
+        ],
+        battles: [
+          "बूंदी के राव सूरजमल के साथ अहेरिया उत्सव में हुए द्वंद्व युद्ध में वीरगति।"
+        ],
+        architecture: "चित्तौड़ में रत्नेश्वर महादेव मंदिर व कुंड।"
+      },
+      {
+        id: 14,
+        name: "राणा विक्रमादित्य",
+        reign: "1531 – 1536 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "चित्तौड़ के दूसरे साका के काल के शासक",
+        relation: "महाराणा सांगा एवं रानी कर्मावती के पुत्र",
+        branchType: "branch",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fbbf24", skin: "#dca56a", beard: "mustache", tilak: true, bg: "#0f172a" },
+        summary: "राणा विक्रमादित्य के अल्पवयस्क शासनकाल में 1534–35 ई. में गुजरात के सुल्तान बहादुरशाह ने चित्तौड़ पर आक्रमण किया। तब राजमाता कर्मावती ने हुमायूं को राखी भेजी और देवलिया के रावत बाघसिंह के नेतृत्व में केसरिया तथा रानी कर्मावती के नेतृत्व में जौहर (चित्तौड़ का दूसरा साका) हुआ।",
+        works: [
+          "राजमाता कर्मावती की देखरेख में शासन संचालित हुआ; 1536 ई. में बनवीर द्वारा विक्रमादित्य की हत्या कर दी गई।"
+        ],
+        battles: [
+          "चित्तौड़ का द्वितीय साका (मार्च 1535 ई.): गुजरात के सुल्तान बहादुरशाह के विरुद्ध रावत बाघसिंह और रानी कर्मावती का बलिदान।"
+        ],
+        architecture: "चित्तौड़ में नवलखा भंडार व सुरक्षा बुर्ज।"
+      },
+      {
+        id: 15,
+        name: "बनवीर",
+        reign: "1536 – 1540 ई.",
+        era: "sisodia_golden",
+        eraLabel: "सिसोदिया स्वर्ण युग",
+        title: "पन्ना धाय के अमर बलिदान का काल",
+        relation: "पृथ्वीराज सिसोदिया का दासीपुत्र",
+        branchType: "branch",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#7f1d1d", trim: "#fbbf24", skin: "#d8a060", beard: "full", tilak: false, bg: "#0f172a" },
+        summary: "विक्रमादित्य की हत्या कर बनवीर चित्तौड़ की गद्दी पर बैठ गया और बालक उदयसिंह को भी मारना चाहता था, किंतु स्वामीभक्त 'पन्ना धाय' ने अपने पुत्र चंदन का बलिदान देकर उदयसिंह को सुरक्षित कुंभलगढ़ पहुंचा दिया। 1540 ई. में उदयसिंह ने मावली युद्ध में बनवीर को हराकर गद्दी छीन ली।",
+        works: [
+          "चित्तौड़ दुर्ग में 'नवलखा बुर्ज' (तुलजा भवानी मंदिर के पास) का निर्माण करवाया।"
+        ],
+        battles: [
+          "मावली का युद्ध (1540 ई.): उदयसिंह द्वितीय और मालदेव की सेना से पराजित होकर चित्तौड़ से भाग गया।"
+        ],
+        architecture: "चित्तौड़ दुर्ग का नवलखा बुर्ज।"
+      },
+      {
+        id: 16,
+        name: "महाराणा उदयसिंह द्वितीय",
+        reign: "1540 – 1572 ई.",
+        era: "pratap_resistance",
+        eraLabel: "प्रताप, उदयपुर व मुगल संघर्ष",
+        title: "झीलों की नगरी 'उदयपुर' के संस्थापक एवं चित्तौड़ के तीसरे साका के शासक",
+        relation: "महाराणा सांगा के पुत्र (पन्ना धाय द्वारा रक्षित)",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा उदयसिंह द्वितीय ने अरावली की सुरक्षित पहाड़ियों के बीच 1559 ई. में 'उदयपुर' नगर की स्थापना की और इसे मेवाड़ की राजधानी बनाया। 1567–68 ई. में अकबर के चित्तौड़ आक्रमण के समय वीर जयमल राठौड़ और पत्ता सिसोदिया के नेतृत्व में चित्तौड़ का तीसरा साका हुआ।",
+        works: [
+          "1559 ई. में उदयपुर शहर की स्थापना की, जिससे मुगल आक्रमणों के दौरान मेवाड़ को एक सुरक्षित प्राकृतिक राजधानी मिली।",
+          "सिंचाई और पेयजल के लिए विशाल 'उदयसागर झील' (1559–1565 ई.) का निर्माण करवाया।"
+        ],
+        battles: [
+          "हरमाड़ा का युद्ध (1557 ई.): हाजी खां व राव मालदेव से संघर्ष।",
+          "चित्तौड़ का तृतीय साका (फरवरी 1568 ई.): मुगल सम्राट अकबर के विरुद्ध जयमल मेड़तिया, पत्ता सिसोदिया और कल्लाजी राठौड़ का अद्वितीय बलिदान।"
+        ],
+        architecture: "उदयपुर नगर, मोती मगरी महल, उदयसागर झील और राजमहल (सिटी पैलेस उदयपुर) का प्रारंभिक निर्माण।"
+      },
+      {
+        id: 17,
+        name: "महाराणा प्रताप",
+        reign: "1572 – 1597 ई.",
+        era: "pratap_resistance",
+        eraLabel: "प्रताप, उदयपुर व मुगल संघर्ष",
+        title: "'मेवाड़ केसरी', 'हल्दीघाटी का शेर' एवं भारतीय स्वाधीनता के अमर प्रतीक",
+        relation: "महाराणा उदयसिंह द्वितीय एवं रानी जयवंताबाई के ज्येष्ठ पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#ea580c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा प्रताप ने मुगल सम्राट अकबर की विशाल शक्ति के सामने कभी सिर नहीं झुकाया। भामाशाह के आर्थिक सहयोग और भील सेनापति राणा पूंजा के साथ मिलकर उन्होंने अरावली के जंगलों से छापामार युद्ध लड़ते हुए मेवाड़ के अधिकांश हिस्से को पुनः स्वतंत्र करवा लिया।",
+        works: [
+          "आजीवन स्वाधीनता की रक्षा की और अकबर के चारों शांति शिष्टमंडलों (जलाल खां, मानसिंह, भगवंतदास, टोडरमल) के अधीनता प्रस्तावों को ठुकराया।",
+          "1585 ई. में लूणा चावंडिया को हराकर 'चावंड' को मेवाड़ की आपातकालीन राजधानी बनाया।",
+          "चावंड चित्रकला शैली का सूत्रपात करवाया (चित्रकार निसारदीन) तथा चक्रपाणि मिश्र ने 'विश्ववल्लभ' और 'राज्याभिषेक पद्धति' ग्रंथ लिखे।"
+        ],
+        battles: [
+          "हल्दीघाटी का युद्ध (18 जून 1576 ई.): मानसिंह के नेतृत्व वाली मुगल सेना के विरुद्ध विश्व प्रसिद्ध युद्ध (चेतक घोड़े और हकीम खां सूरी का अद्वितीय बलिदान)।",
+          "कुंभलगढ़ का युद्ध (1578 ई.): शाहबाज खां से संघर्ष।",
+          "दिवेर का युद्ध (अक्टूबर 1582 ई.): सुल्तान खां को परास्त कर मुगल चौकियों पर कब्जा किया (कर्नल टॉड ने इसे 'मेवाड़ का मैराथन' कहा)।"
+        ],
+        architecture: "चावंड में चामुंडा माता मंदिर, महल और मायरा की गुफा व बांडोली में इनकी 8 खंभों की छतरी स्थित है।"
+      },
+      {
+        id: 18,
+        name: "महाराणा अमरसिंह प्रथम",
+        reign: "1597 – 1620 ई.",
+        era: "pratap_resistance",
+        eraLabel: "प्रताप, उदयपुर व मुगल संघर्ष",
+        title: "ससम्मान 'मुगल-मेवाड़ संधि (1615)' करने वाले वीर शासक",
+        relation: "महाराणा प्रताप के ज्येष्ठ पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fbbf24", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा अमरसिंह प्रथम ने 18 वर्षों तक जहांगीर की मुगल सेनाओं का डटकर मुकाबला किया (ऊंटाळा व दिवेर के युद्धों में विजय पाई)। अंततः मेवाड़ की जनता की पीड़ा को देखते हुए सरदारों के आग्रह पर 5 फरवरी 1615 को जहांगीर के साथ ससम्मान संधि की।",
+        works: [
+          "1615 ई. की मुगल-मेवाड़ संधि में अपनी शर्तें मनवाईं—मेवाड़ के महाराणा कभी मुगल दरबार में उपस्थित नहीं होंगे और न ही मुगलों से वैवाहिक संबंध बनाएंगे।",
+          "संधि के तहत चित्तौड़गढ़ दुर्ग मेवाड़ को वापस मिला (केवल किले की मरम्मत न करने की शर्त के साथ)।"
+        ],
+        battles: [
+          "ऊंटाळा का युद्ध (1599 ई.) एवं दिवेर का द्वितीय युद्ध (1606 ई.)।"
+        ],
+        architecture: "उदयपुर सिटी पैलेस में 'अमर विलास' (बाड़ी महल) का निर्माण करवाया; आहड़ की महासतियां में पहली छतरी इन्हीं की बनी।"
+      },
+      {
+        id: 19,
+        name: "महाराणा करणसिंह द्वितीय",
+        reign: "1620 – 1628 ई.",
+        era: "pratap_resistance",
+        eraLabel: "प्रताप, उदयपुर व मुगल संघर्ष",
+        title: "जगमंदिर महल के प्रारंभिक निर्माता एवं शाहजहां के आतिथेय",
+        relation: "महाराणा अमरसिंह प्रथम के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#c2410c", trim: "#fef08a", skin: "#dca56a", beard: "full", tilak: true, bg: "#115e59" },
+        summary: "मुगल दरबार में जाने वाले मेवाड़ के प्रथम युवराज करणसिंह थे। शासक बनने के बाद जब शहजादा खुर्रम (शाहजहां) ने जहांगीर के विरुद्ध विद्रोह किया, तो करणसिंह ने उन्हें उदयपुर के जगमंदिर में शरण दी।",
+        works: [
+          "मेवाड़ की न्याय और परगना प्रशासन व्यवस्था में सुधार किए।"
+        ],
+        battles: [
+          "शांतिपूर्ण शासनकाल; मुगलों के साथ मैत्रीपूर्ण संबंध बने रहे।"
+        ],
+        architecture: "पिछोला झील के मध्य 'जगमंदिर पैलेस' का निर्माण प्रारंभ करवाया (इसी से प्रेरित होकर शाहजहां ने आगरा में ताजमहल बनवाया) तथा सिटी पैलेस में 'कर्ण विलास' बनवाया।"
+      },
+      {
+        id: 20,
+        name: "महाराणा जगतसिंह प्रथम",
+        reign: "1628 – 1652 ई.",
+        era: "pratap_resistance",
+        eraLabel: "प्रताप, उदयपुर व मुगल संघर्ष",
+        title: "जगदीश मंदिर (सपनों का मंदिर) एवं जगमंदिर के पूर्णकर्ता",
+        relation: "महाराणा करणसिंह द्वितीय के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fde047", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा जगतसिंह प्रथम अपनी दानशीलता और स्थापत्य कला के लिए प्रसिद्ध थे। इन्होंने अपने पिता द्वारा शुरू किए गए जगमंदिर महल को पूरा करवाया और उदयपुर में भव्य जगदीश मंदिर बनवाया।",
+        works: [
+          "मेवाड़ चित्रकला शैली का स्वर्ण युग (चित्रकार साहिबदीन व मनोहर द्वारा 'रागमाला', 'गीतगोविंद' और 'आर्ष रामायण' का चित्रण) इन्हीं के काल में रहा।",
+          "चित्तौड़ दुर्ग की मरम्मत प्रारंभ करवाई।"
+        ],
+        battles: [
+          "प्रतापगढ़, बांसवाड़ा और डूंगरपुर के विद्रोही सामंतों पर पुनः मेवाड़ का प्रभुत्व स्थापित किया।"
+        ],
+        architecture: "उदयपुर में पंचायतन शैली का 'जगदीश मंदिर' (जिसे 'सपनों में बना मंदिर' कहते हैं; सूत्रधार: अर्जुन, भाणा, मुकुंद) तथा पिछोला झील का 'जगमंदिर पैलेस' पूर्ण करवाया।"
+      },
+      {
+        id: 21,
+        name: "महाराणा राजसिंह प्रथम",
+        reign: "1652 – 1680 ई.",
+        era: "pratap_resistance",
+        eraLabel: "प्रताप, उदयपुर व मुगल संघर्ष",
+        title: "'विजय कटकातु', औरंगजेब के प्रबल विरोधी एवं राजसमंद झील के निर्माता",
+        relation: "महाराणा जगतसिंह प्रथम के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#ea580c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा राजसिंह प्रथम ने औरंगजेब की कट्टर नीतियों और जजिया कर का खुला विरोध किया। उन्होंने किशनगढ़ की राजकुमारी चारुमती से विवाह कर औरंगजेब को चुनौती दी और वृंदावन से लाई गई श्रीनाथजी व द्वारकाधीश की मूर्तियों को मेवाड़ में प्रतिष्ठित किया।",
+        works: [
+          "1679 ई. में औरंगजेब द्वारा लगाए गए 'जजिया कर' का विरोध किया और दुर्गादास राठौड़ व बालक अजीत सिंह को मेवाड़ में शरण दी।",
+          "1672 ई. में सिहाड़ (नाथद्वारा) में श्रीनाथजी मंदिर और कांकरोली में द्वारकाधीश मंदिर की स्थापना करवाई।",
+          "अकाल राहत हेतु 1662–1676 के बीच गोमती नदी पर विशाल 'राजसमंद झील' का निर्माण करवाया।"
+        ],
+        battles: [
+          "टीका दौड़ (1658 ई.): मुगल उत्तराधिकार युद्ध के समय मुगल चौकियों पर धावा बोलकर चौथ वसूली।",
+          "राठौड़-सिसोदिया गठबंधन (1679–80 ई.): औरंगजेब की सेनाओं के विरुद्ध गुरिल्ला युद्ध।"
+        ],
+        architecture: "राजसमंद झील और उसकी 'नौचौकी पाल' (जहाँ रणछोड़ भट्ट तैलंग द्वारा रचित विश्व की सबसे बड़ी 25 शिलाओं की 'राजप्रशस्ति' उत्कीर्ण है), जानासागर तालाब (बड़ी तालाब) तथा अंबिका माता मंदिर।"
+      },
+      {
+        id: 22,
+        name: "महाराणा जयसिंह",
+        reign: "1680 – 1698 ई.",
+        era: "pratap_resistance",
+        eraLabel: "प्रताप, उदयपुर व मुगल संघर्ष",
+        title: "एशिया की दूसरी सबसे बड़ी कृत्रिम मीठे पानी की झील 'जयसमंद' के निर्माता",
+        relation: "महाराणा राजसिंह प्रथम के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fbbf24", skin: "#dca56a", beard: "full", tilak: true, bg: "#1e293b" },
+        summary: "महाराणा जयसिंह ने 24 जून 1681 ई. को औरंगजेब के साथ 'मुगल-मेवाड़ द्वितीय संधि' कर मेवाड़ में शांति स्थापित की। इसके पश्चात इन्होंने गोमती नदी पर बांध बनाकर विश्व प्रसिद्ध 'जयसमंद झील' (ढेबर झील) का निर्माण करवाया।",
+        works: [
+          "1681 ई. की संधि में जजिया कर के बदले पुर, मांडल और बदनोर के परगने मुगलों को देकर मेवाड़ की स्वायत्तता सुरक्षित रखी।"
+        ],
+        battles: [
+          "1680–81 ई. में मुगल सेनाओं के विरुद्ध प्रतिरोध के पश्चात संधि।"
+        ],
+        architecture: "1685 से 1691 ई. के मध्य 'जयसमंद झील' (ढेबर झील) का निर्माण, जिसमें 7 टापू (सबसे बड़ा बाबा का भांगड़ा, सबसे छोटा प्यारी) तथा किनारे पर नर्मदेश्वर महादेव मंदिर व रूठी रानी का महल स्थित है।"
+      },
+      {
+        id: 23,
+        name: "महाराणा अमरसिंह द्वितीय",
+        reign: "1698 – 1710 ई.",
+        era: "pratap_resistance",
+        eraLabel: "प्रताप, उदयपुर व मुगल संघर्ष",
+        title: "ऐतिहासिक 'देबारी समझौते (1708)' के सूत्रधार",
+        relation: "महाराणा जयसिंह के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#c2410c", trim: "#fde047", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#0f172a" },
+        summary: "औरंगजेब की मृत्यु के बाद बहादुरशाह प्रथम ने आमेर और मारवाड़ पर कब्जा कर लिया था। तब महाराणा अमरसिंह द्वितीय ने मेवाड़, मारवाड़ (अजीत सिंह) और आमेर (सवाई जयसिंह) का ऐतिहासिक 'देबारी समझौता' करवाकर दोनों राज्यों को मुगलों से मुक्त करवाया।",
+        works: [
+          "1708 ई. का 'देबारी समझौता' (मेवाड़, मारवाड़ और आमेर का त्रिगुट गठबंधन) संपन्न करवाया और अपनी पुत्री चंद्रकुंवरी का विवाह सवाई जयसिंह से किया।",
+          "प्रशासन में 'अमरशाही पगड़ी' प्रचलित हुई।"
+        ],
+        battles: [
+          "मुगल फौजदारों को आमेर और जोधपुर से खदेड़ने में राजपूत संघ का नेतृत्व।"
+        ],
+        architecture: "उदयपुर सिटी पैलेस में 'अमर महल' एवं बाड़ी महल का विस्तार।"
+      },
+      {
+        id: 24,
+        name: "महाराणा संग्रामसिंह द्वितीय",
+        reign: "1710 – 1734 ई.",
+        era: "lake_modern",
+        eraLabel: "उत्तर-मुगल, संधि व एकीकरण",
+        title: "सहेलियों की बाड़ी के निर्माता एवं हुरड़ा सम्मेलन के योजनाकार",
+        relation: "महाराणा अमरसिंह द्वितीय के पुत्र",
+        branchType: "direct",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#115e59" },
+        summary: "महाराणा संग्रामसिंह द्वितीय ने मुगल सम्राट फर्रुखसियर से जजिया कर समाप्त करवाया और मराठों के बढ़ते आक्रमणों को रोकने के लिए राजपूत राजाओं के सम्मेलन (हुरड़ा सम्मेलन) की रूपरेखा तैयार की।",
+        works: [
+          "मेवाड़ में कला, साहित्य और वैष्णव भक्ति को संरक्षण दिया ('कलिले-दमना' का चित्रण इसी काल में हुआ)।",
+          "मराठों के विरुद्ध राजपूत एकता हेतु हुरड़ा सम्मेलन का विचार प्रस्तुत किया (हालांकि सम्मेलन से ठीक पहले इनका निधन हो गया)।"
+        ],
+        battles: [
+          "बांदनवाड़ा का युद्ध (1711 ई.): मुगल सेनापति रणबाज खां मेवाती को पराजित किया।"
+        ],
+        architecture: "फतेहसागर झील के किनारे विश्व प्रसिद्ध 'सहेलियों की बाड़ी' उद्यान तथा सीसारमा में वैद्यनाथ महादेव मंदिर (जिसमें 'वैद्यनाथ प्रशस्ति' लगी है) बनवाया।"
+      },
+      {
+        id: 25,
+        name: "महाराणा जगतसिंह द्वितीय",
+        reign: "1734 – 1751 ई.",
+        era: "lake_modern",
+        eraLabel: "उत्तर-मुगल, संधि व एकीकरण",
+        title: "जगनिवास (लेक पैलेस) के निर्माता एवं हुरड़ा सम्मेलन के अध्यक्ष",
+        relation: "महाराणा संग्रामसिंह द्वितीय के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#ea580c", trim: "#fef08a", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा जगतसिंह द्वितीय ने 17 जुलाई 1734 को भीलवाड़ा के हुरड़ा में राजस्थान के सभी प्रमुख शासकों के ऐतिहासिक 'हुरड़ा सम्मेलन' की अध्यक्षता की। 1746 ई. में इन्होंने पिछोला झील के मध्य सफेद संगमरमर का भव्य 'जगनिवास महल' (वर्तमान ताज लेक पैलेस) बनवाया।",
+        works: [
+          "17 जुलाई 1734 ई. को मराठों के विरुद्ध आयोजित 'हुरड़ा सम्मेलन' की अध्यक्षता की।",
+          "इनके दरबारी कवि नेकराम ने 'जगत विलास' ग्रंथ की रचना की।"
+        ],
+        battles: [
+          "राजमहल युद्ध (1747) व बगरू युद्ध (1748) में माधोसिंह का समर्थन किया।"
+        ],
+        architecture: "पिछोला झील के बीचों-बीच स्थित 'जगनिवास महल' (Lake Palace - 1746 ई.) का निर्माण करवाया।"
+      },
+      {
+        id: 26,
+        name: "महाराणा भीमसिंह",
+        reign: "1778 – 1828 ई.",
+        era: "lake_modern",
+        eraLabel: "उत्तर-मुगल, संधि व एकीकरण",
+        title: "ईस्ट इंडिया कंपनी से 1818 की संधि करने वाले शासक",
+        relation: "महाराणा अरिसिंह द्वितीय के पुत्र",
+        branchType: "branch",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fbbf24", skin: "#dca56a", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा भीमसिंह के 50 वर्षीय शासनकाल में मेवाड़ मराठों और पिंडारियों की लूटपाट तथा चुंडावत-शक्तावत सामंती गुटबाजी से त्रस्त रहा। 13 जनवरी 1818 ई. को इन्होंने ईस्ट इंडिया कंपनी से संधि कर ली, जिसके बाद कर्नल जेम्स टॉड मेवाड़ के पॉलिटिकल एजेंट बने।",
+        works: [
+          "13 जनवरी 1818 ई. को अंग्रेजों (चार्ल्स मेटकॉफ) के साथ सहायक संधि पर हस्ताक्षर किए।",
+          "इन्हीं के शासनकाल में मेवाड़ के इतिहासकार कर्नल जेम्स टॉड ने 'एनल्स एंड एंटीक्विटीज ऑफ राजस्थान' के लिए सामग्री एकत्र की।"
+        ],
+        battles: [
+          "कृष्णा कुमारी विवाद (1807–1810 ई.): जयपुर और जोधपुर के बीच छिड़े युद्ध को शांत करने हेतु राजकुमारी कृष्णा कुमारी ने विषपान कर बलिदान दिया।"
+        ],
+        architecture: "उदयपुर के भीम विलास महल और मंदिरों का रखरखाव।"
+      },
+      {
+        id: 27,
+        name: "महाराणा स्वरूपसिंह",
+        reign: "1842 – 1861 ई.",
+        era: "lake_modern",
+        eraLabel: "उत्तर-मुगल, संधि व एकीकरण",
+        title: "1857 की क्रांति के शासक, विजय स्तंभ के जीर्णोद्धारकर्ता एवं समाज सुधारक",
+        relation: "महाराणा सरदारसिंह के दत्तक पुत्र (बागोर शाखा)",
+        branchType: "branch",
+        iconic: false,
+        customImage: "",
+        avatarStyle: { turban: "#c2410c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#115e59" },
+        summary: "महाराणा स्वरूपसिंह ने 1857 की क्रांति के दौरान नीमच छावनी से भागे 40 अंग्रेज अधिकारियों व परिवारों को पिछोला झील के जगमंदिर महल में सुरक्षित शरण दी। साथ ही इन्होंने सती प्रथा और डाकन प्रथा पर सख्त प्रतिबंध लगाया।",
+        works: [
+          "1853 ई. में मेवाड़ में 'डाकन प्रथा' और 1861 ई. में 'सती प्रथा' पर पूर्ण प्रतिबंध लगाया।",
+          "बिजली गिरने से क्षतिग्रस्त हुई 'विजय स्तंभ' की नौवीं मंजिल का पुनर्निर्माण करवाया।",
+          "'स्वरूपशाही' सिक्के जारी किए (जिन पर 'दोस्ती लंधन' अंकित था)।"
+        ],
+        battles: [
+          "1857 की क्रांति में ब्रिटिश सरकार का सहयोग किया (आउवा व सलूंबर के सामंतों ने क्रांतिकारियों का साथ दिया)।"
+        ],
+        architecture: "स्वरूपसागर झील (उदयपुर), विजय स्तंभ की 9वीं मंजिल का जीर्णोद्धार एवं सिटी पैलेस में स्वरूप विलास।"
+      },
+      {
+        id: 28,
+        name: "महाराणा सज्जनसिंह",
+        reign: "1874 – 1884 ई.",
+        era: "lake_modern",
+        eraLabel: "उत्तर-मुगल, संधि व एकीकरण",
+        title: "सज्जनगढ़ (मानसून पैलेस) के निर्माता एवं स्वामी दयानंद सरस्वती के शिष्य",
+        relation: "महाराणा शंभूसिंह के दत्तक पुत्र (बागोर शाखा)",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fbbf24", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा सज्जनसिंह मेवाड़ के अत्यंत प्रगतिशील और विद्वान शासक थे। 1881–82 ई. में स्वामी दयानंद सरस्वती उदयपुर आए और सज्जनसिंह के आतिथ्य में रहते हुए 'सत्यार्थ प्रकाश' के द्वितीय संस्करण का लेखन पूरा किया तथा 'परोपकारिणी सभा' की स्थापना की।",
+        works: [
+          "1879 ई. में 'सज्जन कीर्ति सुधाकर' नामक साप्ताहिक समाचार पत्र शुरू करवाया (राजस्थान के प्रारंभिक हिंदी पत्रों में प्रमुख)।",
+          "प्रशासनिक सुधारों के लिए 'महेन्द्राज सभा' (उच्च न्यायालय व मंत्रिपरिषद) की स्थापना की तथा मेवाड़ में प्रथम जनगणना (1881 ई.) करवाई।",
+          "कविराज श्यामलदास (जिन्होंने 'वीर विनोद' लिखा) को संरक्षण और 'महामहोपाध्याय' की उपाधि दी।"
+        ],
+        battles: [
+          "भील विद्रोह (1881 ई.) को संवाद और सुधारों के माध्यम से शांत किया।"
+        ],
+        architecture: "बांसदरा पहाड़ी पर 'सज्जनगढ़ पैलेस' (मानसून पैलेस), सज्जन निवास बाग (गुलाब बाग) और विक्टोरिया हॉल संग्रहालय।"
+      },
+      {
+        id: 29,
+        name: "महाराणा फतेहसिंह",
+        reign: "1884 – 1930 ई.",
+        era: "lake_modern",
+        eraLabel: "उत्तर-मुगल, संधि व एकीकरण",
+        title: "फतेहसागर झील के निर्माता एवं 1903 दिल्ली दरबार का बहिष्कार करने वाले स्वाभिमानी शासक",
+        relation: "महाराणा सज्जनसिंह के दत्तक पुत्र (शिवरती शाखा)",
+        branchType: "branch",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#ea580c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा फतेहसिंह अपने स्वाभिमान और प्रजाहितैषी कार्यों के लिए अमर हैं। 1903 ई. में जब वे लॉर्ड कर्जन के दिल्ली दरबार में जा रहे थे, तब क्रांतिकारी कवि केसरी सिंह बारहठ ने उन्हें डिंगल भाषा में 13 सोरठे ('चेतावनी रा चूंगट्या') लिखकर भेजे, जिन्हें पढ़कर फतेहसिंह दरबार में शामिल हुए बिना ही उदयपुर लौट आए।",
+        works: [
+          "1903 के दिल्ली दरबार का बहिष्कार कर मेवाड़ के स्वाभिमान की रक्षा की।",
+          "1889 ई. में ड्यूक ऑफ कनॉट द्वारा आधारशिला रखवाकर देवाली तालाब का पुनर्निर्माण कर विशाल 'फतेहसागर झील' बनवाई।",
+          "मेवाड़ में रेलवे (चित्तौड़ से उदयपुर) की शुरुआत करवाई।"
+        ],
+        battles: [
+          "ब्रिटिश दबाव के बावजूद रियासत की आंतरिक स्वायत्तता बनाए रखी (बिजोलिया किसान आंदोलन इसी काल में हुआ)।"
+        ],
+        architecture: "फतेहसागर झील, कनॉट बांध, सिटी पैलेस में 'फतेह प्रकाश पैलेस' एवं 'शिव निवास पैलेस'।"
+      },
+      {
+        id: 30,
+        name: "महाराणा भूपालसिंह",
+        reign: "1930 – 1955 ई.",
+        era: "lake_modern",
+        eraLabel: "उत्तर-मुगल, संधि व एकीकरण",
+        title: "मेवाड़ के अंतिम शासक एवं वृहद् राजस्थान के 'महाराजप्रमुख'",
+        relation: "महाराणा फतेहसिंह के पुत्र",
+        branchType: "direct",
+        iconic: true,
+        customImage: "",
+        avatarStyle: { turban: "#0f766e", trim: "#fef08a", skin: "#e0ac69", beard: "mustache", tilak: true, bg: "#0f172a" },
+        summary: "महाराणा भूपालसिंह मेवाड़ के अंतिम शासक थे। भारत की स्वतंत्रता और राजस्थान के एकीकरण में इन्होंने महान त्याग का परिचय देते हुए 18 अप्रैल 1948 को 'संयुक्त राजस्थान' में मेवाड़ का विलय किया। वे आजीवन 'महाराजप्रमुख' के पद पर आसीन रहे।",
+        works: [
+          "18 अप्रैल 1948 ई. को मेवाड़ रियासत का राजस्थान संघ में विलय किया (उदयपुर को संयुक्त राजस्थान की राजधानी बनाया गया)।",
+          "30 मार्च 1949 को वृहद् राजस्थान के गठन पर इन्हें आजीवन 'महाराजप्रमुख' (राज्यपाल से उच्च सम्मानजनक पद) नियुक्त किया गया।",
+          "1946 ई. में अखिल भारतीय देशी राज्य लोक परिषद के उदयपुर अधिवेशन की मेजबानी की और लोकतांत्रिक संविधान निर्माण का समर्थन किया।"
+        ],
+        battles: [
+          "शांतिपूर्ण व गौरवशाली रूप से राजतंत्र से लोकतांत्रिक भारत में मेवाड़ का विलय संपन्न कराया।"
+        ],
+        architecture: "भूपाल नोबल्स (BN) शिक्षण संस्थान, भूपालसागर और उदयपुर में आधुनिक शैक्षणिक व चिकित्सा संस्थानों का विकास।"
+      }
+    ];
+
+    /* =========================================================================
+       CUSTOM MEWAR SURYAVANSHI PORTRAIT (DP) SVG GENERATOR
+       Features Mewar Royal Pagri, Kesariya Tilak, Pearl Kanthi & Sun Halo
+       ========================================================================= */
+    function generateMewarAvatarSVG(ruler) {
+      if (ruler.customImage && ruler.customImage.trim() !== "") {
+        return `<img src="${ruler.customImage}" alt="${ruler.name}" class="w-full h-full object-cover" onerror="this.style.display='none'" />`;
+      }
+
+      const s = ruler.avatarStyle || { turban: "#ea580c", trim: "#fef08a", skin: "#e0ac69", beard: "full", tilak: true, bg: "#0f172a" };
+      const uid = `mw_${ruler.id}`;
+
+      const beardMarkup = s.beard === "full"
+        ? `<path d="M31 64 C31 83, 69 83, 69 64 C66 74, 57 77, 50 77 C43 77, 34 74, 31 64 Z" fill="#1e293b"/>
+           <path d="M38 62 Q50 58 62 62 Q57 67 50 64 Q43 67 38 62 Z" fill="#0f172a"/>`
+        : `<path d="M35 62 Q44 56 50 61 Q56 56 65 62 Q58 66 50 63 Q42 66 35 62 Z" fill="#1e293b"/>`;
+
+      const tilakMarkup = s.tilak
+        ? `<path d="M48.5 39 L51.5 39 L50.7 48 L49.3 48 Z" fill="#ea580c"/>
+           <circle cx="50" cy="49.5" r="1.5" fill="#fef08a"/>`
+        : "";
+
+      return `
+        <svg viewBox="0 0 100 114" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="${uid}_bg" cx="50%" cy="35%" r="68%">
+              <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.45"/>
+              <stop offset="100%" stop-color="${s.bg}"/>
+            </radialGradient>
+            <linearGradient id="${uid}_angarkha" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="${s.turban}"/>
+              <stop offset="100%" stop-color="#0f172a"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Pichola Midnight & Surya Backdrop -->
+          <rect width="100" height="114" fill="url(#${uid}_bg)"/>
+          <!-- Radiant Sunburst Rays -->
+          <circle cx="50" cy="46" r="35" fill="none" stroke="#fbbf24" stroke-width="1.4" stroke-dasharray="2 3" opacity="0.9"/>
+          <circle cx="50" cy="46" r="28" fill="#fef3c7" fill-opacity="0.14"/>
+
+          <!-- Royal Mewari Angarkha -->
+          <path d="M14 114 C16 87, 33 79, 50 79 C67 79, 84 87, 86 114 Z" fill="url(#${uid}_angarkha)" stroke="#fbbf24" stroke-width="1.5"/>
+          
+          <!-- Pearl & Ruby Royal Kantha Necklace -->
+          <path d="M35 81 Q50 94 65 81" fill="none" stroke="#fef08a" stroke-width="2.5" stroke-dasharray="2.5 1.5"/>
+          <path d="M31 84 Q50 101 69 84" fill="none" stroke="#f97316" stroke-width="1.6"/>
+          <circle cx="50" cy="90" r="3.6" fill="#dc2626" stroke="#fef08a" stroke-width="1.2"/>
+
+          <!-- Neck -->
+          <rect x="43" y="65" width="14" height="16" rx="4" fill="${s.skin}"/>
+
+          <!-- Royal Face -->
+          <path d="M33 43 C33 30, 67 30, 67 43 L66 59 C66 71, 57 77, 50 77 C43 77, 34 71, 34 59 Z" fill="${s.skin}"/>
+
+          <!-- Pearl Ear Ornaments -->
+          <circle cx="32.5" cy="56" r="2.3" fill="#fef08a" stroke="#ea580c" stroke-width="0.9"/>
+          <circle cx="67.5" cy="56" r="2.3" fill="#fef08a" stroke="#ea580c" stroke-width="0.9"/>
+
+          <!-- Eyes & Eyebrows -->
+          <path d="M38 48 Q42 45 46 48" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+          <path d="M54 48 Q58 45 62 48" fill="none" stroke="#0f172a" stroke-width="1.7" stroke-linecap="round"/>
+          <ellipse cx="42" cy="51.5" rx="2.6" ry="1.8" fill="#0f172a"/>
+          <ellipse cx="58" cy="51.5" rx="2.6" ry="1.8" fill="#0f172a"/>
+          <circle cx="42.7" cy="51" r="0.65" fill="#fff"/>
+          <circle cx="58.7" cy="51" r="0.65" fill="#fff"/>
+
+          <!-- Nose -->
+          <path d="M50 49 L48.5 57 L51.5 57" fill="none" stroke="#9a6b3b" stroke-width="1.4" stroke-linecap="round"/>
+
+          <!-- Tilak -->
+          ${tilakMarkup}
+
+          <!-- Mustache / Beard -->
+          ${beardMarkup}
+
+          <!-- Mewari Royal Pagri (Turban) -->
+          <path d="M26 40 C25 21, 75 21, 74 40 C64 34, 36 34, 26 40 Z" fill="${s.turban}" stroke="#fde047" stroke-width="1.3"/>
+          <path d="M27 37 Q50 22 73 35" fill="none" stroke="${s.trim}" stroke-width="3.2"/>
+          <path d="M73 37 Q50 22 27 35" fill="none" stroke="${s.turban}" stroke-width="4.6"/>
+          <path d="M72 37 Q50 23 28 35" fill="none" stroke="${s.trim}" stroke-width="1.5"/>
+
+          <!-- Sun-Gold Kalgi / Sarpech -->
+          <path d="M47 23 Q51 10 57 14 Q53 20 49 24 Z" fill="#fef08a" stroke="#ea580c" stroke-width="1"/>
+          <circle cx="49" cy="24" r="3.2" fill="#ea580c" stroke="#fde047" stroke-width="1.2"/>
+        </svg>
+      `;
+    }
+
+    /* =========================================================================
+       STATE MANAGEMENT (DEFAULT VIEW = 'timeline' / कालक्रम सूची)
+       ========================================================================= */
+    let currentView = 'timeline';
+    let currentEra = 'all';
+    let searchQuery = '';
+    let selectedRulerIndex = 0;
+    let currentZoom = 1;
+
+    function getFilteredRulers() {
+      return mewarRulers.filter(r => {
+        const matchesEra = currentEra === 'all' || r.era === currentEra;
+        const q = searchQuery.trim().toLowerCase();
+        if (!q) return matchesEra;
+        const searchable = [
+          r.name, r.reign, r.title, r.summary,
+          ...(r.works || []), ...(r.battles || []), r.architecture || ''
+        ].join(' ').toLowerCase();
+        return matchesEra && searchable.includes(q);
+      });
+    }
+
+    /* =========================================================================
+       RENDER CHRONOLOGICAL TIMELINE LIST (DEFAULT VIEW)
+       ========================================================================= */
+    function renderTimelineView() {
+      const container = document.getElementById('timelineList');
+      const filtered = getFilteredRulers();
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white p-8 rounded-2xl border border-slate-300 text-center shadow">
+            <i class="fa-solid fa-magnifying-glass text-3xl text-mewar-teal mb-2"></i>
+            <p class="text-slate-800 font-bold">कोई परिणाम नहीं मिला। कृपया खोज शब्द बदलें।</p>
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(ruler => `
+        <div class="relative pl-6 sm:pl-9">
+          <!-- Timeline Sun Node -->
+          <div class="absolute -left-[15px] top-6 w-7 h-7 rounded-full ${ruler.iconic ? 'bg-orange-600 ring-4 ring-amber-200' : 'bg-mewar-midnight'} border-2 border-white flex items-center justify-center text-[10px] text-white font-bold shadow">
+            ${ruler.id}
+          </div>
+
+          <!-- Ruler Card -->
+          <div onclick="openRulerModal(${ruler.id})" class="mewar-card border-2 ${ruler.iconic ? 'border-orange-400' : 'border-slate-200'} rounded-2xl p-4 sm:p-5 cursor-pointer shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+              <!-- Mewar Toran Arch Portrait -->
+              <div class="w-20 h-22 mewar-toran-arch border-2 border-mewar-teal overflow-hidden flex-shrink-0 shadow bg-slate-800 mx-auto sm:mx-0">
+                ${generateMewarAvatarSVG(ruler)}
+              </div>
+
+              <!-- Info -->
+              <div class="flex-grow text-center sm:text-left">
+                <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
+                  <span class="bg-mewar-midnight text-amber-300 text-xs font-bold px-3 py-0.5 rounded-full">
+                    क्रम #${ruler.id} • ${ruler.reign}
+                  </span>
+                  <span class="bg-teal-50 text-mewar-teal border border-teal-200 text-xs font-semibold px-3 py-0.5 rounded-full">
+                    ${ruler.eraLabel}
+                  </span>
+                  ${ruler.iconic ? `<span class="bg-orange-600 text-white text-xs font-bold px-2.5 py-0.5 rounded-full"><i class="fa-solid fa-sun text-amber-200"></i> युगप्रवर्तक</span>` : ''}
+                </div>
+
+                <h3 class="text-xl font-bold text-slate-900 mt-1.5">${ruler.name}</h3>
+                <p class="text-sm font-bold text-mewar-kesariya">${ruler.title}</p>
+                <p class="text-xs sm:text-sm text-slate-700 mt-1.5 line-clamp-2">${ruler.summary}</p>
+              </div>
+
+              <!-- Action Button -->
+              <div class="sm:self-center flex-shrink-0">
+                <span class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-mewar-teal hover:bg-mewar-midnight text-white text-xs font-bold transition shadow">
+                  पूरा इतिहास <i class="fa-solid fa-arrow-right"></i>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    /* =========================================================================
+       RENDER INTERACTIVE TREE CHART VIEW (ON TOGGLE)
+       ========================================================================= */
+    function renderTreeView() {
+      const container = document.getElementById('treeCanvas');
+      const filtered = getFilteredRulers();
+
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-16 bg-white rounded-3xl border-2 border-slate-300 max-w-md mx-auto shadow">
+            <i class="fa-solid fa-magnifying-glass text-4xl text-mewar-teal mb-3"></i>
+            <h3 class="text-lg font-bold text-slate-800">कोई शासक नहीं मिला</h3>
+            <p class="text-sm text-slate-600 mt-1">कृपया खोज शब्द बदलें या 'सभी शासक' चुनें।</p>
+          </div>
+        `;
+        return;
+      }
+
+      const cols = 4;
+      const rows = [];
+      for (let i = 0; i < filtered.length; i += cols) {
+        rows.push(filtered.slice(i, i + cols));
+      }
+
+      let html = `<div class="space-y-11 relative">`;
+
+      rows.forEach((row, rowIdx) => {
+        const isReversed = rowIdx % 2 === 1;
+        const displayRow = isReversed ? [...row].reverse() : row;
+
+        html += `
+          <div class="relative">
+            <!-- Teal & Kesariya Connector Bar Behind Row -->
+            <div class="hidden md:block absolute top-1/2 left-14 right-14 h-1 bg-gradient-to-r from-mewar-teal via-orange-500 to-mewar-teal -translate-y-1/2 z-0 rounded-full opacity-75"></div>
+            
+            <!-- Row Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-5 relative z-10">
+              ${displayRow.map((ruler, colIdx) => {
+                const isLastInRow = isReversed ? (colIdx === 0) : (colIdx === displayRow.length - 1);
+                const arrowIcon = isReversed ? 'fa-arrow-left' : 'fa-arrow-right';
+                const arrowPos = isReversed ? '-left-3.5' : '-right-3.5';
+
+                return `
+                  <div class="relative flex items-stretch">
+                    <div
+                      onclick="openRulerModal(${ruler.id})"
+                      class="mewar-card w-full border-2 ${ruler.iconic ? 'border-orange-500 iconic-mewar' : 'border-slate-300'} rounded-2xl p-3.5 cursor-pointer flex flex-col justify-between shadow-md relative overflow-hidden"
+                    >
+                      <!-- Top Corner Sun Badge for Iconic Rulers -->
+                      ${ruler.iconic ? `
+                        <div class="absolute top-0 right-0 bg-gradient-to-l from-orange-600 to-amber-600 text-white text-[10px] font-bold px-2.5 py-0.5 rounded-bl-xl shadow">
+                          <i class="fa-solid fa-sun text-amber-200 mr-0.5"></i> प्रतापी शासक
+                        </div>
+                      ` : ''}
+
+                      <div>
+                        <!-- Top Section: Mewar Toran Arch DP + Name -->
+                        <div class="flex items-center gap-3">
+                          <div class="w-16 h-18 mewar-toran-arch border-2 border-mewar-teal overflow-hidden flex-shrink-0 shadow bg-slate-800">
+                            ${generateMewarAvatarSVG(ruler)}
+                          </div>
+                          <div class="min-w-0">
+                            <span class="inline-block text-[11px] font-bold px-2 py-0.5 rounded-full bg-mewar-midnight text-amber-300 mb-1">
+                              #${ruler.id} • ${ruler.reign}
+                            </span>
+                            <h3 class="text-base font-bold text-slate-900 leading-snug truncate" title="${ruler.name}">
+                              ${ruler.name}
+                            </h3>
+                            <p class="text-[11px] text-mewar-teal font-semibold truncate">
+                              ${ruler.branchType === 'branch' ? 'शाखा / भ्राता उत्तराधिकार' : 'प्रत्यक्ष वंशक्रम'}
+                            </p>
+                          </div>
+                        </div>
+
+                        <!-- Title / Epithet -->
+                        <p class="mt-2.5 text-xs font-bold text-mewar-kesariya line-clamp-2 min-h-[2rem]">
+                          ${ruler.title}
+                        </p>
+
+                        <!-- Key Work Snippet -->
+                        <div class="mt-2 pt-2 border-t border-slate-200 text-[11px] text-slate-700 line-clamp-2">
+                          <span class="font-bold text-mewar-midnight">प्रमुख कार्य:</span> ${ruler.works[0]}
+                        </div>
+                      </div>
+
+                      <!-- Footer CTA -->
+                      <div class="mt-3 pt-1.5 flex items-center justify-between text-[11px] font-bold text-mewar-teal">
+                        <span>${ruler.eraLabel.split(' ')[0]}</span>
+                        <span class="text-mewar-kesariya flex items-center gap-1">
+                          विस्तार से देखें <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </span>
+                      </div>
+                    </div>
+
+                    <!-- Sun Connector Node -->
+                    ${!isLastInRow ? `
+                      <div class="hidden md:flex absolute ${arrowPos} top-1/2 -translate-y-1/2 z-20 w-7 h-7 rounded-full bg-mewar-kesariya text-white border-2 border-white shadow items-center justify-center text-xs">
+                        <i class="fa-solid ${arrowIcon}"></i>
+                      </div>
+                    ` : ''}
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- Vertical Generation Drop Connector -->
+            ${rowIdx < rows.length - 1 ? `
+              <div class="hidden md:flex justify-${isReversed ? 'start pl-28' : 'end pr-28'} mt-2 -mb-9 relative z-10">
+                <div class="flex flex-col items-center">
+                  <div class="w-1 h-6 bg-mewar-teal"></div>
+                  <div class="w-7 h-7 rounded-full bg-mewar-midnight text-amber-300 border-2 border-orange-400 flex items-center justify-center text-xs shadow">
+                    <i class="fa-solid fa-arrow-down"></i>
+                  </div>
+                  <div class="w-1 h-5 bg-mewar-teal"></div>
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      });
+
+      html += `</div>`;
+      container.innerHTML = html;
+    }
+
+    /* =========================================================================
+       MODAL HANDLERS
+       ========================================================================= */
+    function openRulerModal(rulerId) {
+      const idx = mewarRulers.findIndex(r => r.id === rulerId);
+      if (idx === -1) return;
+      selectedRulerIndex = idx;
+      const ruler = mewarRulers[idx];
+
+      document.getElementById('modalAvatar').innerHTML = generateMewarAvatarSVG(ruler);
+      document.getElementById('modalOrderBadge').textContent = `शासक #${ruler.id} / ${mewarRulers.length}`;
+      document.getElementById('modalEraBadge').textContent = ruler.eraLabel;
+      document.getElementById('modalName').textContent = ruler.name;
+      document.getElementById('modalTitle').textContent = ruler.title;
+      document.getElementById('modalReign').textContent = ruler.reign;
+      document.getElementById('modalRelation').textContent = ruler.relation;
+      document.getElementById('modalSummary').textContent = ruler.summary;
+
+      document.getElementById('modalWorks').innerHTML = ruler.works.map(w => `
+        <li class="flex items-start gap-2">
+          <i class="fa-solid fa-circle-check text-mewar-teal mt-1 flex-shrink-0"></i>
+          <span>${w}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('modalBattles').innerHTML = ruler.battles.map(b => `
+        <li class="flex items-start gap-2">
+          <i class="fa-solid fa-shield-halved text-mewar-kesariya mt-1 flex-shrink-0"></i>
+          <span>${b}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('modalArchitecture').textContent = ruler.architecture || "पारंपरिक प्रशासन एवं दुर्ग सुरक्षा निर्माण।";
+
+      const prevBtn = document.getElementById('btnPrevRuler');
+      const nextBtn = document.getElementById('btnNextRuler');
+      if (idx > 0) {
+        prevBtn.disabled = false;
+        prevBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+        document.getElementById('prevRulerName').textContent = mewarRulers[idx - 1].name;
+      } else {
+        prevBtn.disabled = true;
+        prevBtn.classList.add('opacity-40', 'cursor-not-allowed');
+        document.getElementById('prevRulerName').textContent = "प्रथम शासक";
+      }
+
+      if (idx < mewarRulers.length - 1) {
+        nextBtn.disabled = false;
+        nextBtn.classList.remove('opacity-40', 'cursor-not-allowed');
+        document.getElementById('nextRulerName').textContent = mewarRulers[idx + 1].name;
+      } else {
+        nextBtn.disabled = true;
+        nextBtn.classList.add('opacity-40', 'cursor-not-allowed');
+        document.getElementById('nextRulerName').textContent = "अंतिम शासक";
+      }
+
+      document.getElementById('rulerModal').classList.remove('hidden');
+    }
+
+    function navigateRuler(step) {
+      const targetIdx = selectedRulerIndex + step;
+      if (targetIdx >= 0 && targetIdx < mewarRulers.length) {
+        openRulerModal(mewarRulers[targetIdx].id);
+      }
+    }
+
+    function closeModal() {
+      document.getElementById('rulerModal').classList.add('hidden');
+    }
+
+    /* =========================================================================
+       VIEW SWITCHING, ERA FILTERING, SEARCH & ZOOM
+       ========================================================================= */
+    function switchView(view) {
+      currentView = view;
+      const treeContainer = document.getElementById('treeViewContainer');
+      const timelineContainer = document.getElementById('timelineViewContainer');
+      const btnTree = document.getElementById('btnTreeView');
+      const btnTime = document.getElementById('btnTimelineView');
+
+      if (view === 'timeline') {
+        timelineContainer.classList.remove('hidden');
+        treeContainer.classList.add('hidden');
+        btnTime.className = "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 bg-gradient-to-r from-orange-600 to-amber-500 text-white shadow transition";
+        btnTree.className = "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 text-slate-200 hover:text-white transition";
+        renderTimelineView();
+      } else {
+        timelineContainer.classList.add('hidden');
+        treeContainer.classList.remove('hidden');
+        btnTree.className = "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 bg-gradient-to-r from-orange-600 to-amber-500 text-white shadow transition";
+        btnTime.className = "px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold flex items-center gap-1.5 text-slate-200 hover:text-white transition";
+        renderTreeView();
+      }
+    }
+
+    function filterEra(era) {
+      currentEra = era;
+      document.querySelectorAll('.era-btn').forEach(btn => {
+        if (btn.dataset.era === era) {
+          btn.className = "era-btn active px-3.5 py-1 rounded-full text-xs font-semibold bg-mewar-midnight text-amber-300 shadow whitespace-nowrap";
+        } else {
+          btn.className = "era-btn px-3.5 py-1 rounded-full text-xs font-semibold bg-white text-slate-800 border border-slate-300 hover:bg-teal-50 whitespace-nowrap";
+        }
+      });
+      if (currentView === 'timeline') renderTimelineView();
+      else renderTreeView();
+    }
+
+    document.getElementById('searchInput').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      if (currentView === 'timeline') renderTimelineView();
+      else renderTreeView();
+    });
+
+    function zoomTree(delta) {
+      currentZoom = Math.min(1.4, Math.max(0.6, +(currentZoom + delta).toFixed(2)));
+      document.getElementById('treeCanvas').style.transform = `scale(${currentZoom})`;
+    }
+
+    function resetTreeZoom() {
+      currentZoom = 1;
+      document.getElementById('treeCanvas').style.transform = `scale(1)`;
+    }
+
+    /* =========================================================================
+       MOUSE DRAG-TO-PAN FOR TREE VIEWPORT
+       ========================================================================= */
+    const viewport = document.getElementById('treeViewport');
+    let isDown = false;
+    let startX, startY, scrollLeft, scrollTop;
+
+    viewport.addEventListener('mousedown', (e) => {
+      if (e.target.closest('.mewar-card')) return;
+      isDown = true;
+      startX = e.pageX - viewport.offsetLeft;
+      startY = e.pageY - viewport.offsetTop;
+      scrollLeft = viewport.scrollLeft;
+      scrollTop = viewport.scrollTop;
+    });
+    viewport.addEventListener('mouseleave', () => { isDown = false; });
+    viewport.addEventListener('mouseup', () => { isDown = false; });
+    viewport.addEventListener('mousemove', (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - viewport.offsetLeft;
+      const y = e.pageY - viewport.offsetTop;
+      viewport.scrollLeft = scrollLeft - (x - startX) * 1.3;
+      viewport.scrollTop = scrollTop - (y - startY) * 1.3;
+    });
+
+    // Keyboard Shortcuts
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal();
+      } else if (!document.getElementById('rulerModal').classList.contains('hidden')) {
+        if (e.key === 'ArrowRight') navigateRuler(1);
+        if (e.key === 'ArrowLeft') navigateRuler(-1);
+      }
+    });
+
+    document.getElementById('rulerModal').addEventListener('click', (e) => {
+      if (e.target.id === 'rulerModal') closeModal();
+    });
+
+    // Render Chronological List by Default on Load
+    window.onload = function () {
+      renderTimelineView();
+    };
+  </script>
+</body>
+</html>
