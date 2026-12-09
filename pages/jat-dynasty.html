@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>जाट राजवंश - संपूर्ण इतिहास, कालक्रम एवं वंशावली</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #7c2d12;
+            --secondary: #d97706;
+            --bg-tint: #fff7ed;
+        }
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background-color: var(--bg-tint);
+            transition: background-color 0.4s ease;
+        }
+        .royal-title {
+            font-family: 'Rozha One', serif;
+        }
+        .serif-hindi {
+            font-family: 'Tiro Devanagari Hindi', serif;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .fort-arch {
+            border-radius: 18px 18px 8px 8px;
+        }
+        .tree-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 2.5px;
+            height: 24px;
+            background-color: var(--secondary);
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-800 select-none sm:select-auto">
+
+    <!-- Top Header -->
+    <header id="main-header" class="text-white shadow-xl transition-colors duration-500 sticky top-0 z-40" style="background: linear-gradient(135deg, #431407 0%, #9a3412 100%);">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+                <div>
+                    <div class="flex items-center gap-2.5">
+                        <span class="text-2xl">🛡️</span>
+                        <h1 class="royal-title text-2xl sm:text-3xl tracking-wide text-amber-300">जाट राजवंश (संपूर्ण इतिहास)</h1>
+                    </div>
+                    <p id="branch-subtitle" class="text-xs sm:text-sm text-orange-100 mt-0.5">भरतपुर का सिनसिनवार जाट राजवंश (1669 ई. – 1948 ई.)</p>
+                </div>
+
+                <!-- View Toggle Buttons (Default: Chronological List Active) -->
+                <div class="flex items-center gap-2 bg-black/25 p-1 rounded-xl self-start md:self-auto">
+                    <button id="btn-timeline" onclick="switchView('timeline')" class="px-4 py-1.5 rounded-lg text-sm font-semibold bg-amber-400 text-slate-900 shadow transition">
+                        📜 कालक्रम सूची
+                    </button>
+                    <button id="btn-tree" onclick="switchView('tree')" class="px-4 py-1.5 rounded-lg text-sm font-semibold text-white hover:bg-white/10 transition">
+                        🌳 वंशावली ट्री
+                    </button>
+                </div>
+            </div>
+
+            <!-- 3 Branches Navigation Tabs -->
+            <div class="mt-4 flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="branch-tabs">
+                <button onclick="selectBranch('bharatpur')" data-branch="bharatpur" class="branch-tab whitespace-nowrap px-4 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-amber-400 text-slate-900 shadow">
+                    1. भरतपुर (सिनसिनवार राजवंश)
+                </button>
+                <button onclick="selectBranch('dholpur')" data-branch="dholpur" class="branch-tab whitespace-nowrap px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 text-white hover:bg-white/25">
+                    2. धौलपुर (बमरौलिया राजवंश)
+                </button>
+                <button onclick="selectBranch('jangladesh')" data-branch="jangladesh" class="branch-tab whitespace-nowrap px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 text-white hover:bg-white/25">
+                    3. जांगलदेश (नागौर-बीकानेर गणराज्य व लोकनायक)
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search & Branch Info Bar -->
+    <div id="swipe-area" class="max-w-7xl mx-auto px-4 pt-4 pb-12">
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-orange-200 mb-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+                <span id="branch-badge" class="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-orange-100 text-orange-900 mb-1">अजेय लोहागढ़ • 1669 – 1948 ई.</span>
+                <p id="branch-desc" class="text-sm text-slate-600">गोकुला व राजाराम के विद्रोह से प्रारंभ होकर महाराजा सूरजमल के नेतृत्व में उत्तर भारत की अजेय शक्ति बनने वाला सिनसिनवार राजवंश।</p>
+            </div>
+            <div class="relative min-w-[240px]">
+                <input type="text" id="search-input" oninput="renderContent()" placeholder="शासक, युद्ध या किला खोजें..." class="w-full pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500">
+                <span class="absolute left-3 top-2.5 text-slate-400 text-sm">🔍</span>
+            </div>
+        </div>
+
+        <p class="text-xs text-center text-slate-500 mb-4 sm:hidden">👈 बाएं या दाएं स्वाइप करके अगली शाखा देखें 👉</p>
+
+        <!-- VIEW 1: CHRONOLOGICAL LIST (DEFAULT VISIBLE) -->
+        <div id="timeline-view" class="space-y-4"></div>
+
+        <!-- VIEW 2: FAMILY TREE (HIDDEN BY DEFAULT) -->
+        <div id="tree-view" class="hidden overflow-x-auto pb-8">
+            <div id="tree-container" class="min-w-[760px] flex flex-col items-center py-4"></div>
+        </div>
+    </div>
+
+    <!-- Ruler Detail Modal -->
+    <div id="ruler-modal" class="fixed inset-0 bg-black/60 backdrop-blur-xs hidden items-center justify-center p-4 z-50" onclick="closeModal(event)">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border-2 border-amber-500 p-6 relative" onclick="event.stopPropagation()">
+            <button onclick="document.getElementById('ruler-modal').classList.add('hidden')" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center font-bold text-slate-700">✕</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script>
+        // Custom Royal Jat Portrait Generator (DP)
+        function getJatDP(name, primaryColor, accentColor, isHero = true) {
+            const uid = name.replace(/\s+/g, '').slice(0, 4) + Math.floor(Math.random() * 100);
+            return `
+            <svg viewBox="0 0 120 140" class="w-full h-full">
+                <defs>
+                    <radialGradient id="glow-${uid}" cx="50%" cy="40%" r="55%">
+                        <stop offset="0%" stop-color="#fef08a" stop-opacity="0.9"/>
+                        <stop offset="65%" stop-color="${accentColor}" stop-opacity="0.45"/>
+                        <stop offset="100%" stop-color="${primaryColor}" stop-opacity="0.15"/>
+                    </radialGradient>
+                </defs>
+                <rect width="120" height="140" fill="${primaryColor}"/>
+                <circle cx="60" cy="58" r="46" fill="url(#glow-${uid})"/>
+                <!-- Royal Angrakha / Armor -->
+                <path d="M20 140 C20 105, 100 105, 100 140 Z" fill="${accentColor}"/>
+                <path d="M45 107 L60 132 L75 107 Z" fill="#fef3c7"/>
+                <!-- Royal Necklace -->
+                <path d="M40 110 Q60 129 80 110" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="3,2"/>
+                <!-- Face -->
+                <ellipse cx="60" cy="68" rx="19.5" ry="23" fill="#eab676"/>
+                <!-- Broad Warrior Mustache -->
+                <path d="M46 77 Q53 72 60 76 Q67 72 74 77 Q68 81 60 77 Q52 81 46 77 Z" fill="#1e293b"/>
+                <!-- Eyes & Tilak -->
+                <circle cx="53" cy="65" r="1.8" fill="#1e293b"/>
+                <circle cx="67" cy="65" r="1.8" fill="#1e293b"/>
+                <path d="M60 54 L60 62" stroke="#dc2626" stroke-width="2.6" stroke-linecap="round"/>
+                <!-- Braj / Marwari Royal Safa (Turban) -->
+                <path d="M35 56 C33 32, 87 32, 85 56 C75 48, 45 48, 35 56 Z" fill="#b91c1c"/>
+                <path d="M38 45 Q60 30 82 45" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+                <path d="M41 51 Q60 39 79 51" fill="none" stroke="#fde047" stroke-width="2"/>
+                <!-- Royal Kalgi -->
+                <path d="M60 35 Q67 19 74 24 Q68 32 60 35 Z" fill="#fbbf24"/>
+                <circle cx="60" cy="37" r="3.5" fill="#fef08a" stroke="#92400e" stroke-width="1"/>
+                ${isHero ? '<line x1="97" y1="22" x2="97" y2="140" stroke="#e2e8f0" stroke-width="2.5"/><polygon points="97,12 92,25 102,25" fill="#cbd5e1"/>' : ''}
+            </svg>`;
+        }
+
+        const JAT_DATA = {
+            bharatpur: {
+                title: "भरतपुर का सिनसिनवार जाट राजवंश",
+                period: "1669 ई. – 1948 ई.",
+                badge: "अजेय लोहागढ़ • ब्रज क्षेत्र",
+                desc: "सिनसिनी ग्राम से प्रारंभ होकर गोकुला, राजाराम, चूड़ामन और महाराजा सूरजमल के नेतृत्व में अजेय भरतपुर राज्य की स्थापना करने वाला गौरवशाली राजवंश।",
+                gradient: "linear-gradient(135deg, #431407 0%, #9a3412 100%)",
+                primary: "#7c2d12",
+                accent: "#d97706",
+                bgTint: "#fff7ed",
+                rulers: [
+                    { id: "bh1", name: "गोकुला जाट (तिलपत)", reign: "1669 – 1670 ई.", title: "प्रथम संगठित विद्रोह के नायक", relation: "तिलपत के जमींदार", works: ["औरंगजेब की धार्मिक व कृषि विरोधी नीतियों के विरुद्ध 20,000 किसानों की सेना संगठित की।", "मथुरा क्षेत्र में किसानों को लगान न देने के लिए प्रेरित किया।"], battles: "1669 ई. में मुगल सूबेदार अब्दुन नबी को मार गिराया; 1670 में तिलपत के युद्ध में बंदी बनाकर आगरा में शहीद हुए।" },
+                    { id: "bh2", name: "राजाराम जाट (सिनसिनी)", reign: "1670 – 1688 ई.", title: "सिनसिनी के वीर सेनानायक", relation: "सिनसिनवार गोत्र के प्रमुख नेता", works: ["बिखरे हुए जाट पालों (खापों) को एकजुट कर छापामार युद्ध प्रणाली विकसित की।", "सिनसिनी व सोंघर की गढ़ियों को मजबूत किया।"], battles: "1688 ई. में सिकंदरा स्थित अकबर के मकबरे पर आक्रमण कर लूट की; बीजापुर युद्ध में वीरगति प्राप्त की।" },
+                    { id: "bh3", name: "चूड़ामन जाट", reign: "1695 – 1721 ई.", title: "जाट राज्य के वास्तविक संस्थापक", relation: "राजाराम के छोटे भाई (भज्जा सिंह के पुत्र)", works: ["थून (भरतपुर) में विशाल और सुदृढ़ दुर्ग का निर्माण करवाकर राजधानी बनाया।", "सिनसिनवार जाटों को एक संगठित राजनीतिक शक्ति का रूप दिया।"], battles: "मुगल बादशाह फर्रुखसियर व सैयद बंधुओं से संधि कर शाही राजमार्गों की सुरक्षा का अधिकार (राहदारी) प्राप्त किया।" },
+                    { id: "bh4", name: "बदनसिंह", reign: "1722 – 1756 ई.", title: "ब्रजराज (जयसिंह द्वारा प्रदत्त उपाधि)", relation: "चूड़ामन के भतीजे (भावसिंह के पुत्र)", works: ["डीग को अपनी राजधानी बनाया और डीग के प्रसिद्ध जलमहलों व किले की नींव रखी।", "कुम्हेर, भरतपुर और वैर में मजबूत दुर्ग बनवाए।", "सवाई जयसिंह के साथ मैत्री कर भरतपुर रियासत को वैधानिक मान्यता दिलाई।"], battles: "आंतरिक गृहयुद्ध (मोहकम सिंह) को शांत कर राज्य की सीमाओं को सुदृढ़ किया।" },
+                    { id: "bh5", name: "महाराजा सूरजमल", reign: "1756 – 1763 ई.", title: "जाटों का अफलातून (प्लेटो)", relation: "बदनसिंह के योग्य पुत्र", works: ["1733 ई. में 'भरतपुर' नगर बसाया और अजेय 'लोहागढ़ दुर्ग' का निर्माण करवाया।", "डीग के भव्य जलमहलों और गोपाल भवन का निर्माण पूर्ण करवाया।", "पानीपत के तीसरे युद्ध (1761) के बाद घायल मराठा सैनिकों को भरतपुर में शरण व चिकित्सा दी।"], battles: "1753 में दिल्ली पर आक्रमण, 1754 में कुम्हेर के युद्ध में मराठों को रोका, 1761 में आगरा किला जीता; 1763 में हिंडन नदी के तट पर नजीबुद्दौला से युद्ध करते हुए वीरगति।" },
+                    { id: "bh6", name: "महाराजा जवाहर सिंह", reign: "1764 – 1768 ई.", title: "दिल्ली विजेता पराक्रमी शासक", relation: "महाराजा सूरजमल के पुत्र", works: ["दिल्ली विजय के प्रतीक रूप में लाल किले से 'अष्टधातु के किवाड़' उतारकर भरतपुर के लोहागढ़ दुर्ग में लगवाए (जो मूलतः चित्तौड़ के थे)।", "भरतपुर में जवाहर बुर्ज का निर्माण करवाया, जहाँ बाद में भरतपुर राजाओं का राजतिलक होता था।"], battles: "पिता की मृत्यु का बदला लेने हेतु 1764 में दिल्ली पर आक्रमण कर नजीबुद्दौला को हराया; 1767 में मावंडा-मंडोली युद्ध में जयपुर से संघर्ष।" },
+                    { id: "bh7", name: "रतन सिंह एवं केहरी सिंह", reign: "1768 – 1777 ई.", title: "संक्रमणकालीन शासक", relation: "जवाहर सिंह के भाई व भतीजे", works: ["डीग व कुम्हेर की प्रशासनिक व्यवस्था को संभाला।"], battles: "नजफ खान के नेतृत्व में मुगल सेना और मराठों के साथ सीमावर्ती संघर्ष।" },
+                    { id: "bh8", name: "महाराजा रणजीत सिंह", reign: "1777 – 1805 ई.", title: "अजेय लोहागढ़ के रक्षक", relation: "रतन सिंह के भाई", works: ["लोहागढ़ दुर्ग की सुरक्षा को अभेद्य बनाया (मिट्टी की दोहरी प्राचीर व सुजानगंगा नहर)।", "29 सितंबर 1803 को अंग्रेजों से प्रथम संधि की।"], battles: "1805 ई. में मराठा सरदार जसवंतराव होलकर को शरण देने पर ब्रिटिश जनरल लॉर्ड लेक ने लोहागढ़ पर 5 बार आक्रमण किया, पर हर बार बुरी तरह हारकर लौटना पड़ा।" },
+                    { id: "bh9", name: "रणधीर सिंह, बलदेव सिंह व बलवंत सिंह", reign: "1805 – 1853 ई.", title: "1826 का लोहागढ़ युद्ध काल", relation: "रणजीत सिंह के उत्तराधिकारी", works: ["बलवंत सिंह के समय 1826 में लॉर्ड कॉम्बरमेयर के आक्रमण के बाद प्रशासनिक सुधार हुए।"], battles: "1826 ई. में दुर्जनसाल के विद्रोह के समय ब्रिटिश सेना द्वारा भरतपुर पर घेराबंदी।" },
+                    { id: "bh10", name: "जसवंत सिंह, राम सिंह व किशन सिंह", reign: "1853 – 1929 ई.", title: "आधुनिक भरतपुर के निर्माता", relation: "भरतपुर के आधुनिक शासक", works: ["महाराजा किशन सिंह ने हिंदी को राजभाषा बनाया, ग्राम पंचायतों की स्थापना की और ब्रजभाषा साहित्य को प्रोत्साहन दिया।", "घना पक्षी विहार (केवलादेव) का संरक्षण शुरू किया।"], battles: "1857 की क्रांति और प्रथम विश्व युद्ध के दौरान ब्रिटिश शासन के साथ संधि संबंध।" },
+                    { id: "bh11", name: "महाराजा बृजेंद्र सिंह", reign: "1929 – 1948 ई.", title: "भरतपुर के अंतिम शासक", relation: "महाराजा किशन सिंह के पुत्र", works: ["18 मार्च 1948 को भरतपुर रियासत का 'मत्स्य संघ' में विलय कर आधुनिक राजस्थान निर्माण में योगदान दिया।", "स्वतंत्र भारत में लोकसभा सांसद भी रहे।"], battles: "स्वतंत्रता और एकीकरण का शांतिपूर्ण संक्रमण काल।" }
+                ]
+            },
+            dholpur: {
+                title: "धौलपुर का बमरौलिया जाट राजवंश",
+                period: "1505 ई. – 1949 ई.",
+                badge: "गोहद से धौलपुर • मत्स्य संघ राजप्रमुख",
+                desc: "मध्य प्रदेश के गोहद से प्रारंभ होकर ग्वालियर विजय करने वाला और 1805 ई. में धौलपुर को राजधानी बनाने वाला बमरौलिया (राणा) जाट राजवंश।",
+                gradient: "linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%)",
+                primary: "#1e40af",
+                accent: "#f59e0b",
+                bgTint: "#eff6ff",
+                rulers: [
+                    { id: "dh1", name: "राणा सिंहदेव द्वितीय (गोहद)", reign: "1505 ई. से", title: "गोहद के बमरौलिया वंश के संस्थापक", relation: "बमरौली (आगरा) के जाट सरदार", works: ["1505 ई. में ग्वालियर के निकट 'गोहद' में स्वतंत्र जाट राज्य की स्थापना की और 'राणा' की उपाधि धारण की।"], battles: "स्थानीय तोमर व अफगान शासकों के बीच गोहद की स्वतंत्र सत्ता कायम की।" },
+                    { id: "dh2", name: "महाराणा भीमसिंह राणा", reign: "1707 – 1756 ई.", title: "ग्वालियर दुर्ग विजेता", relation: "गोहद के सबसे प्रतापी राणा", works: ["गोहद के किले का विस्तार किया और मराठों के उत्तर भारत अभियान के बीच राज्य की स्वतंत्रता बचाई।"], battles: "1740 ई. में मुगल किलेदार से प्रसिद्ध 'ग्वालियर दुर्ग' छीनकर उस पर अपना अधिकार स्थापित किया।" },
+                    { id: "dh3", name: "महाराणा छत्रसिंह", reign: "1757 – 1785 ई.", title: "महादजी सिंधिया के प्रबल प्रतिद्वंद्वी", relation: "गोहद के शासक", works: ["1779 ई. में ईस्ट इंडिया कंपनी के साथ मैत्री संधि की।"], battles: "ग्वालियर और गोहद की रक्षा के लिए मराठा सरदार महादजी सिंधिया से लंबे समय तक युद्ध किया।" },
+                    { id: "dh4", name: "महाराणा कीरत सिंह", reign: "1804 – 1836 ई.", title: "धौलपुर रियासत के संस्थापक", relation: "गोहद-धौलपुर के शासक", works: ["1805 ई. में अंग्रेजों से संधि कर गोहद के बदले 'धौलपुर, बाड़ी और राजाखेड़ा' परगने प्राप्त किए और धौलपुर को अपनी राजधानी बनाया।", "धौलपुर में निहालगंज और कई जलाशयों का निर्माण करवाया।"], battles: "मराठों के साथ सीमा विवाद सुलझाकर धौलपुर को सुरक्षित रियासत बनाया।" },
+                    { id: "dh5", name: "महाराणा भगवंत सिंह एवं निहाल सिंह", reign: "1836 – 1901 ई.", title: "निहाल टावर निर्माता", relation: "कीरत सिंह के पुत्र व पौत्र", works: ["भगवंत सिंह ने 1857 की क्रांति के समय अंग्रेजों को सहायता दी।", "निहाल सिंह ने धौलपुर के प्रसिद्ध 'निहाल टावर' (घंटाघर) का निर्माण शुरू करवाया।"], battles: "1857 में ग्वालियर व इंदौर के विद्रोही सैनिकों के धौलपुर से गुजरने के समय प्रशासन संभाला।" },
+                    { id: "dh6", name: "महाराणा राम सिंह एवं उदयभान सिंह", reign: "1901 – 1949 ई.", title: "मत्स्य संघ के प्रथम राजप्रमुख", relation: "धौलपुर के अंतिम शासक", works: ["महाराणा उदयभान सिंह ने निहाल टावर पूर्ण करवाया और धौलपुर में शिक्षा व रेल मार्ग का विस्तार किया।", "18 मार्च 1948 को बने 'मत्स्य संघ' के प्रथम राजप्रमुख बने और 1949 में वृहत् राजस्थान में विलय किया।"], battles: "राजस्थान के एकीकरण के प्रथम चरण में महत्वपूर्ण संवैधानिक भूमिका।" }
+                ]
+            },
+            jangladesh: {
+                title: "जांगलदेश (नागौर-बीकानेर) के जाट गणराज्य एवं लोकनायक",
+                period: "7वीं सदी – 15वीं सदी",
+                badge: "नागौर-बीकानेर क्षेत्र • 6 जाट जनपद",
+                desc: "राठौड़ों के आगमन से पूर्व बीकानेर और नागौर (जांगलदेश) में स्वतंत्र गणतंत्रात्मक शासन चलाने वाले 6 प्रमुख जाट जनपद एवं लोकदेवता।",
+                gradient: "linear-gradient(135deg, #064e3b 0%, #047857 100%)",
+                primary: "#065f46",
+                accent: "#d97706",
+                bgTint: "#ecfdf5",
+                rulers: [
+                    { id: "jg1", name: "वीर तेजाजी महाराज (खरनाल, नागौर)", reign: "1074 – 1103 ई.", title: "सत्यवादी लोकदेवता एवं गौरक्षक", relation: "ताहड़जी व रामकुंवरी के पुत्र (धौल्या गोत्र, खरनाल)", works: ["वचन पालन और गौरक्षा के लिए अपने प्राणों का बलिदान दिया।", "राजस्थान के किसानों द्वारा हल जोतते समय 'तेजा टेर' गाई जाती है; परबतसर (नागौर) में विशाल पशु मेला लगता है।"], battles: "लाछा गूजरी की गायों को मेर के मीणाओं से छुड़ाने के लिए मंडावरिया में भीषण युद्ध किया और सुरसुरा में सर्पदंश से वीरगति पाई।" },
+                    { id: "jg2", name: "जांगलदेश के 6 जाट गणराज्य (जनपद)", reign: "10वीं – 15वीं शताब्दी", title: "गोदारा, सारण, पूनिया, बेनीवाल, कस्वां व सिहाग", relation: "जांगलदेश (बीकानेर-नागौर) के स्वतंत्र शासक", works: ["राजतंत्र के बजाय पंचायत और गणतंत्रात्मक व्यवस्था से 84 से अधिक गांवों का शासन चलाया।", "रूंधिया (शेखावाटी) व नागौर की सीमा पर कृषि और जल संरक्षण को बढ़ावा दिया।"], battles: "भाटी और जोहिया आक्रमणकारियों से अपने जनपदों की रक्षा की।" },
+                    { id: "jg3", name: "पांडू गोदारा (शेखसर / लूणकरणसर)", reign: "1465 – 1488 ई.", title: "बीकानेर स्थापना के निर्णायक सहयोगी", relation: "गोदारा जाट गणराज्य के प्रमुख", works: ["सारण और बेनीवालों के आपसी संघर्ष को समाप्त करने के लिए जोधपुर के राव बीका को जांगलदेश आमंत्रित किया।", "शर्त के अनुसार बीकानेर के प्रत्येक नए महाराजा के राजतिलक में गोदारा जाट द्वारा तिलक करने की परंपरा शुरू हुई।"], battles: "राव बीका के साथ मिलकर जांगलदेश के विरोधी गुटों को पराजित कर बीकानेर राज्य की नींव रखी।" },
+                    { id: "jg4", name: "भगत धन्ना जी (धुआं कलां, टोंक)", reign: "1415 – 1475 ई.", title: "निर्गुण भक्ति आंदोलन के अग्रदूत", relation: "जाट किसान परिवार में जन्मे महान संत", works: ["स्वामी रामानंद के शिष्य बनकर निस्वार्थ भक्ति और कर्मयोग का संदेश दिया।", "इनके पद 'गुरु ग्रंथ साहिब' में भी सम्मानपूर्वक संकलित हैं।"], battles: "सा
