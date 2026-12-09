@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>चौहान राजवंश - संपूर्ण इतिहास एवं वंशावली (सभी 6 शाखाएं)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4c1d95;
+            --secondary: #d97706;
+            --bg-tint: #f5f3ff;
+            --border-tint: #ddd6fe;
+        }
+        body {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            background-color: var(--bg-tint);
+            transition: background-color 0.4s ease;
+        }
+        .royal-title {
+            font-family: 'Rozha One', serif;
+        }
+        .serif-hindi {
+            font-family: 'Tiro Devanagari Hindi', serif;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .arch-frame {
+            border-radius: 50% 50% 12px 12px / 40% 40% 12px 12px;
+        }
+        .tree-line::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 2px;
+            height: 24px;
+            background-color: var(--secondary);
+            transform: translateX(-50%);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-slate-800 select-none sm:select-auto">
+
+    <!-- Top Header -->
+    <header id="main-header" class="text-white shadow-xl transition-colors duration-500 sticky top-0 z-40" style="background: linear-gradient(135deg, #3b0764 0%, #6d28d9 100%);">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-2xl">⚔️</span>
+                        <h1 class="royal-title text-2xl sm:text-3xl tracking-wide text-amber-300">चौहान राजवंश (संपूर्ण इतिहास)</h1>
+                    </div>
+                    <p id="branch-subtitle" class="text-xs sm:text-sm text-purple-100 mt-0.5">शाकंभरी एवं अजमेर की मूल शाखा (551 ई. – 1194 ई.)</p>
+                </div>
+
+                <!-- View Toggle Buttons (Default: Timeline List Active) -->
+                <div class="flex items-center gap-2 bg-black/25 p-1 rounded-xl self-start md:self-auto">
+                    <button id="btn-timeline" onclick="switchView('timeline')" class="px-4 py-1.5 rounded-lg text-sm font-semibold bg-amber-400 text-slate-900 shadow transition">
+                        📜 कालक्रम सूची
+                    </button>
+                    <button id="btn-tree" onclick="switchView('tree')" class="px-4 py-1.5 rounded-lg text-sm font-semibold text-white hover:bg-white/10 transition">
+                        🌳 वंशावली ट्री
+                    </button>
+                </div>
+            </div>
+
+            <!-- 6 Branches Navigation Tabs -->
+            <div class="mt-4 flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" id="branch-tabs">
+                <button onclick="selectBranch('ajmer')" data-branch="ajmer" class="branch-tab whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-amber-400 text-slate-900 shadow">
+                    1. शाकंभरी एवं अजमेर
+                </button>
+                <button onclick="selectBranch('nadol')" data-branch="nadol" class="branch-tab whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 text-white hover:bg-white/25">
+                    2. नाडोल (पाली)
+                </button>
+                <button onclick="selectBranch('ranthambore')" data-branch="ranthambore" class="branch-tab whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 text-white hover:bg-white/25">
+                    3. रणथंभौर
+                </button>
+                <button onclick="selectBranch('jalore')" data-branch="jalore" class="branch-tab whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 text-white hover:bg-white/25">
+                    4. जालोर (सोनगरा)
+                </button>
+                <button onclick="selectBranch('sirohi')" data-branch="sirohi" class="branch-tab whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 text-white hover:bg-white/25">
+                    5. सिरोही (देवड़ा)
+                </button>
+                <button onclick="selectBranch('hadoti')" data-branch="hadoti" class="branch-tab whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 text-white hover:bg-white/25">
+                    6. हाड़ौती (बूंदी-कोटा)
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search & Branch Info Bar -->
+    <div id="swipe-area" class="max-w-7xl mx-auto px-4 pt-4 pb-12">
+        <div class="bg-white rounded-2xl p-4 shadow-sm border border-slate-200 mb-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+                <span id="branch-badge" class="inline-block px-2.5 py-0.5 rounded-md text-xs font-bold bg-purple-100 text-purple-800 mb-1">मूल शाखा • 551 – 1194 ई.</span>
+                <p id="branch-desc" class="text-sm text-slate-600">वासुदेव चौहान द्वारा सांभर झील के निकट स्थापित आदि-शाखा, जिसने अजमेर को राजधानी बनाकर उत्तर भारत में साम्राज्य विस्तार किया।</p>
+            </div>
+            <div class="relative min-w-[240px]">
+                <input type="text" id="search-input" oninput="renderContent()" placeholder="राजा, युद्ध या कार्य खोजें..." class="w-full pl-9 pr-3 py-2 text-sm border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-amber-500">
+                <span class="absolute left-3 top-2.5 text-slate-400 text-sm">🔍</span>
+            </div>
+        </div>
+
+        <p class="text-xs text-center text-slate-500 mb-4 sm:hidden">👈 बाएं या दाएं स्वाइप करके अगली चौहान शाखा देखें 👉</p>
+
+        <!-- VIEW 1: CHRONOLOGICAL LIST (DEFAULT VISIBLE) -->
+        <div id="timeline-view" class="space-y-4"></div>
+
+        <!-- VIEW 2: FAMILY TREE (HIDDEN BY DEFAULT) -->
+        <div id="tree-view" class="hidden overflow-x-auto pb-8">
+            <div id="tree-container" class="min-w-[760px] flex flex-col items-center py-4"></div>
+        </div>
+    </div>
+
+    <!-- Ruler Detail Modal -->
+    <div id="ruler-modal" class="fixed inset-0 bg-black/60 backdrop-blur-xs hidden items-center justify-center p-4 z-50" onclick="closeModal(event)">
+        <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border-2 border-amber-400 p-6 relative" onclick="event.stopPropagation()">
+            <button onclick="document.getElementById('ruler-modal').classList.add('hidden')" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center font-bold text-slate-700">✕</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script>
+        // Custom Royal SVG Portrait Generator (DP)
+        function getRoyalDP(name, primaryColor, accentColor, isWarrior = true) {
+            const initials = name.replace(/^(राव|महाराजा|महाराव|पृथ्वीराज|विग्रहराज|हम्मीर|कान्हड़देव)\s*/g, '').slice(0, 2);
+            return `
+            <svg viewBox="0 0 120 140" class="w-full h-full">
+                <defs>
+                    <radialGradient id="halo-${initials}" cx="50%" cy="40%" r="50%">
+                        <stop offset="0%" stop-color="#fde68a" stop-opacity="0.9"/>
+                        <stop offset="70%" stop-color="${accentColor}" stop-opacity="0.4"/>
+                        <stop offset="100%" stop-color="${primaryColor}" stop-opacity="0.1"/>
+                    </radialGradient>
+                </defs>
+                <rect width="120" height="140" fill="${primaryColor}"/>
+                <circle cx="60" cy="58" r="46" fill="url(#halo-${initials})"/>
+                <!-- Royal Attire (Angrakha) -->
+                <path d="M22 140 C22 106, 98 106, 98 140 Z" fill="${accentColor}"/>
+                <path d="M44 108 L60 132 L76 108 Z" fill="#fef3c7"/>
+                <!-- Pearl Necklace -->
+                <path d="M42 110 Q60 128 78 110" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="3,2"/>
+                <!-- Face -->
+                <ellipse cx="60" cy="68" rx="19" ry="23" fill="#f1c27d"/>
+                <!-- Rajput Mustache -->
+                <path d="M48 77 Q54 73 60 76 Q66 73 72 77 Q67 80 60 77 Q53 80 48 77 Z" fill="#1e293b"/>
+                <!-- Eyes & Tilak -->
+                <circle cx="53" cy="65" r="1.8" fill="#1e293b"/>
+                <circle cx="67" cy="65" r="1.8" fill="#1e293b"/>
+                <path d="M60 55 L60 62" stroke="#dc2626" stroke-width="2.5" stroke-linecap="round"/>
+                <!-- Royal Rajput Pagdi (Turban) -->
+                <path d="M37 56 C35 34, 85 34, 83 56 C74 49, 46 49, 37 56 Z" fill="#dc2626"/>
+                <path d="M40 46 Q60 32 80 46" fill="none" stroke="#fbbf24" stroke-width="3.5"/>
+                <path d="M43 52 Q60 40 77 52" fill="none" stroke="#fef08a" stroke-width="2"/>
+                <!-- Kalgi (Plume) -->
+                <path d="M60 36 Q66 20 73 25 Q67 33 60 36 Z" fill="#fbbf24"/>
+                <circle cx="60" cy="38" r="3.5" fill="#fef08a" stroke="#b45309" stroke-width="1"/>
+                ${isWarrior ? '<line x1="96" y1="25" x2="96" y2="140" stroke="#e2e8f0" stroke-width="2.5"/><polygon points="96,15 92,27 100,27" fill="#cbd5e1"/>' : ''}
+            </svg>`;
+        }
+
+        const CHAUHAN_DATA = {
+            ajmer: {
+                title: "शाकंभरी एवं अजमेर (मूल शाखा)",
+                period: "551 ई. – 1194 ई.",
+                badge: "आदि एवं मूल शाखा • सांभर-अजमेर",
+                desc: "551 ई. में वासुदेव चौहान द्वारा सांभर झील के किनारे स्थापित मूल राजवंश, जिसने अजमेर को राजधानी बनाकर दिल्ली तक साम्राज्य विस्तार किया।",
+                gradient: "linear-gradient(135deg, #3b0764 0%, #6d28d9 100%)",
+                primary: "#4c1d95",
+                accent: "#d97706",
+                bgTint: "#f5f3ff",
+                rulers: [
+                    { id: "aj1", name: "वासुदेव चौहान", reign: "लगभग 551 ई.", title: "आदि पुरुष एवं संस्थापक", relation: "शाकंभरी चौहान वंश के प्रवर्तक", works: ["551 ई. में सपादलक्ष (सांभर) में चौहान राज्य की नींव रखी।", "बिजौलिया शिलालेख के अनुसार सांभर झील का निर्माण करवाया।", "अहिच्छत्रपुर (नागौर) को प्रारंभिक राजधानी बनाया।"], battles: "स्थानीय जनपदों को संगठित कर सपादलक्ष राज्य की स्थापना की।" },
+                    { id: "aj2", name: "सामंतराज व नरदेव", reign: "7वीं–8वीं शताब्दी", title: "प्रारंभिक शासक", relation: "वासुदेव के उत्तराधिकारी", works: ["सपादलक्ष की सीमाओं को सुदृढ़ किया।", "शैव धर्म एवं शाकंभरी माता के मंदिर की परंपरा को आगे बढ़ाया।"], battles: "पश्चिमी सीमाओं की रक्षा की।" },
+                    { id: "aj3", name: "गूवक प्रथम", reign: "809 – 836 ई.", title: "प्रथम स्वतंत्र चौहान शासक", relation: "दुर्लभराज प्रथम के पुत्र", works: ["प्रतिहार शासक नागभट्ट द्वितीय के सामंत रहते हुए 'वीर' की उपाधि पाई।", "सीकर में प्रसिद्ध 'हर्षनाथ मंदिर' का निर्माण प्रारंभ करवाया।"], battles: "कन्नौज के प्रतिहारों के साथ मिलकर अरब आक्रमणकारियों को खदेड़ा।" },
+                    { id: "aj4", name: "चंदनराज", reign: "890 – 917 ई.", title: "दिल्ली तोमर विजेता", relation: "गूवक द्वितीय के पुत्र", works: ["इनकी रानी आत्मप्रभा (रुद्राणी) ने पुष्कर झील के तट पर प्रतिदिन 1000 दीपक जलाने की परंपरा शुरू की।"], battles: "दिल्ली के तोमर शासक रुद्रेण को युद्ध में पराजित कर वध किया।" },
+                    { id: "aj5", name: "वाक्पतिराज प्रथम", reign: "917 – 944 ई.", title: "महाराजाधिराज (108 युद्ध विजेता)", relation: "चंदनराज के पुत्र", works: ["पुष्कर में शिव मंदिर का निर्माण करवाया।", "इनके पुत्र लक्ष्मण ने नाडोल (पाली) शाखा की स्थापना की।"], battles: "प्रतिहारों की अधीनता त्यागकर स्वतंत्र सत्ता स्थापित की; 108 युद्ध जीतने का उल्लेख।" },
+                    { id: "aj6", name: "सिंहराज एवं विग्रहराज द्वितीय", reign: "944 – 998 ई.", title: "गुजरात चालुक्य विजेता", relation: "वाक्पतिराज के पुत्र-पौत्र", works: ["सिंहराज ने हर्षनाथ मंदिर को भव्य रूप दिया।", "विग्रहराज द्वितीय ने भड़ौच (गुजरात) में कुलदेवी आशापुरा माता का मंदिर बनवाया।"], battles: "विग्रहराज द्वितीय ने गुजरात के चालुक्य शासक मूलराज प्रथम को पराजित किया।" },
+                    { id: "aj7", name: "पृथ्वीराज प्रथम एवं अजयराज", reign: "1090 – 1133 ई.", title: "अजमेर नगर के संस्थापक", relation: "अजयराज (पृथ्वीराज प्रथम के पुत्र)", works: ["अजयराज ने 1113 ई. में 'अजयमेरू' (अजमेर) नगर बसाया और राजधानी बनाया।", "अजयमेरू दुर्ग (तारागढ़) का निर्माण करवाया तथा 'अजयप्रिय द्रम्म' नामक चांदी के सिक्के चलाए।"], battles: "मालवा के परमार शासक नरवर्मा को पराजित किया और गजनवी सेना को खदेड़ा।" },
+                    { id: "aj8", name: "अर्णोराज (आनाजी)", reign: "1133 – 1155 ई.", title: "आनासागर झील निर्माता", relation: "अजयराज के पुत्र", works: ["1137 ई. में तुर्क सेना के रक्त से रंजित भूमि को शुद्ध करने हेतु अजमेर में 'आनासागर झील' बनवाई।", "पुष्कर में वराह मंदिर का निर्माण करवाया।"], battles: "अजमेर के निकट तुर्क आक्रमणकारियों का संहार किया; गुजरात के जयसिंह सिद्धराज व कुमारपाल से संघर्ष।" },
+                    { id: "aj9", name: "विग्रहराज चतुर्थ (बीसलदेव)", reign: "1158 – 1163 ई.", title: "कवि बांधव / चौहानों का स्वर्ण काल", relation: "अर्णोराज के पुत्र", works: ["संस्कृत नाटक 'हरिकेलि' की रचना की।", "अजमेर में संस्कृत पाठशाला बनवाई (जिसे बाद में तोड़कर अढ़ाई दिन का झोंपड़ा बनाया गया)।", "टोंक में बीसलपुर कस्बा व बांध बनवाया।"], battles: "दिल्ली के तोमरों को पराजित कर दिल्ली पर अधिकार किया; गजनी के अमीर खुसरो शाह को हराया।" },
+                    { id: "aj10", name: "सोमेश्वर चौहान", reign: "1169 – 1177 ई.", title: "पृथ्वीराज तृतीय के पिता", relation: "अर्णोराज व कंचनदेवी के पुत्र", works: ["अजमेर में वैद्यनाथ मंदिर बनवाया और अपने पिता व स्वयं की मूर्तियां स्थापित करवाईं।"], battles: "गुजरात के चालुक्यों के साथ संघर्ष में वीरगति को प्राप्त हुए।" },
+                    { id: "aj11", name: "पृथ्वीराज चौहान तृतीय", reign: "1177 – 1192 ई.", title: "राय पिथौरा / दल पुंगल (विश्व विजेता)", relation: "सोमेश्वर व कर्पूरी देवी के पुत्र", works: ["दिल्ली में 'पिथौरागढ़' किले का निर्माण करवाया।", "दरबार में चंदबरदाई (पृथ्वीराज रासो), जयानक (पृथ्वीराज विजय) व वागीश्वर जैसे विद्वान थे।"], battles: "1182 में महोबा (तुमुल युद्ध) में परमर्दिदेव चंदेल को हराया; 1191 में तराइन के प्रथम युद्ध में मोहम्मद गोरी को हराया; 1192 में तराइन के द्वितीय युद्ध में वीरगति।" },
+                    { id: "aj12", name: "गोविंदराज व हरिराज", reign: "1192 – 1194 ई.", title: "अजमेर के अंतिम चौहान शासक", relation: "पृथ्वीराज तृतीय के पुत्र व भाई", works: ["गोविंदराज ने 1194 ई. में अजमेर छोड़कर रणथंभौर में नई चौहान शाखा की नींव रखी।"], battles: "हरिराज ने कुतुबुद्दीन ऐबक से अजमेर छीनने का अंतिम प्रयास किया और 1194 ई. में जौहर/वीरगति प्राप्त की।" }
+                ]
+            },
+            nadol: {
+                title: "नाडोल (पाली) के चौहान",
+                period: "960 ई. – 1197 ई.",
+                badge: "जालोर व सिरोही शाखाओं की जननी",
+                desc: "शाकंभरी नरेश वाक्पतिराज के पुत्र लक्ष्मण चौहान द्वारा 960 ई. में स्थापित शाखा, जिससे आगे चलकर जालोर के सोनगरा और सिरोही के देवड़ा चौहान निकले।",
+                gradient: "linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%)",
+                primary: "#1e40af",
+                accent: "#f59e0b",
+                bgTint: "#eff6ff",
+                rulers: [
+                    { id: "nd1", name: "राव लक्ष्मण चौहान", reign: "960 – 982 ई.", title: "नाडोल शाखा के संस्थापक", relation: "शाकंभरी के वाक्पतिराज प्रथम के पुत्र", works: ["960 ई. में नाडोल (पाली) में स्वतंत्र चौहान राज्य की स्थापना की।", "नाडोल में आशापुरा माता का भव्य मंदिर और दुर्ग बनवाया।"], battles: "मेवाड़ और गुजरात के सीमावर्ती सामंतों को पराजित कर गोडवाड़ क्षेत्र पर अधिकार किया।" },
+                    { id: "nd2", name: "शोभित, बलिराज एवं महेंद्र", reign: "982 – 1015 ई.", title: "प्रारंभिक विस्तारक शासक", relation: "लक्ष्मण चौहान के उत्तराधिकारी", works: ["नाडोल दुर्ग की प्राचीर का विस्तार किया।"], battles: "परमार शासक मुंज और गुजरात के चालुक्य चामुंडराज के आक्रमणों का सफलतापूर्वक सामना किया।" },
+                    { id: "nd3", name: "अणहिल एवं बालप्रसाद", reign: "1024 – 1060 ई.", title: "महमूद गजनवी प्रतिरोधक", relation: "नाडोल के पराक्रमी शासक", works: ["राज्य की सैन्य व्यवस्था को सुदृढ़ किया।"], battles: "1025 ई. में सोमनाथ जाते समय महमूद गजनवी की सेना से नाडोल में लोहा लिया; मालवा के भोज परमार के सेनापति साढ़ को मारा।" },
+                    { id: "nd4", name: "आशापाल एवं रायपाल", reign: "1110 – 1145 ई.", title: "जन-कल्याणकारी शासक", relation: "नाडोल के शासक", works: ["रायपाल के समय के शिलालेखों में पंचायती व स्थानीय स्वशासन व्यवस्था का उल्लेख मिलता है।"], battles: "गुजरात के चालुक्यों के साथ संधि एवं सीमा सुरक्षा बनाए रखी।" },
+                    { id: "nd5", name: "आल्हण एवं केल्हण", reign: "1152 – 1193 ई.", title: "मोहम्मद गोरी विजेता (कासहरादा युद्ध)", relation: "आशापाल के वंशज", works: ["नाडोल में कई जैन और शिव मंदिरों को दान दिया।", "आल्हण के छोटे पुत्र कीर्तिपाल ने 1181 ई. में जालोर शाखा की स्थापना की।"], battles: "1178 ई. में आबू के निकट कासहरादा के युद्ध में गुजरात की सेना के साथ मिलकर मोहम्मद गोरी को करारी शिकस्त दी।" },
+                    { id: "nd6", name: "जयतसिंह", reign: "1193 – 1197 ई.", title: "नाडोल के अंतिम स्वतंत्र शासक", relation: "केल्हण के पुत्र", works: ["नाडोल की स्वतंत्रता के लिए अंतिम समय तक संघर्ष किया; इसके बाद यह क्षेत्र जालोर शाखा में विलीन हो गया।"], battles: "1197 ई. में कुतुबुद्दीन ऐबक की विशाल सेना से युद्ध करते हुए वीरगति पाई।" }
+                ]
+            },
+            ranthambore: {
+                title: "रणथंभौर के चौहान",
+                period: "1194 ई. – 1301 ई.",
+                badge: "हठ और शरणागत रक्षा का प्रतीक",
+                desc: "पृथ्वीराज तृतीय के पुत्र गोविंदराज द्वारा 1194 ई. में स्थापित शाखा, जो महाराजा हम्मीर देव चौहान के शौर्य और राजस्थान के प्रथम साके (1301 ई.) के लिए अमर है।",
+                gradient: "linear-gradient(135deg, #064e3b 0%, #059669 100%)",
+                primary: "#065f46",
+                accent: "#d97706",
+                bgTint: "#ecfdf5",
+                rulers: [
+                    { id: "rt1", name: "गोविंदराज चौहान", reign: "1194 ई. से", title: "रणथंभौर शाखा के संस्थापक", relation: "पृथ्वीराज चौहान तृतीय के पुत्र", works: ["अजमेर छिन जाने के बाद 1194 ई. में रणथंभौर दुर्ग को केंद्र बनाकर चौहान सत्ता को पुनर्जीवित किया।"], battles: "तुर्क आक्रमणों के बीच रणथंभौर को सुरक्षित गढ़ बनाया।" },
+                    { id: "rt2", name: "वल्हण एवं प्रह्लादन", reign: "13वीं शताब्दी प्रारंभ", title: "प्रारंभिक शासक", relation: "गोविंदराज के पुत्र व पौत्र", works: ["रणथंभौर दुर्ग की किलेबंदी को अभेद्य बनाया।"], battles: "दिल्ली सल्तनत के प्रारंभिक सुल्तानों के दबाव का सामना किया।" },
+                    { id: "rt3", name: "वीरनारायण एवं वाग्भट्ट", reign: "1226 – 1254 ई.", title: "इल्तुतमिश व रजिया प्रतिरोधक", relation: "प्रह्लादन के पुत्र व चाचा", works: ["वाग्भट्ट ने रणथंभौर पर पुनः चौहानों का एकछत्र अधिकार स्थापित किया।"], battles: "वीरनारायण को इल्तुतमिश ने धोखे से दिल्ली बुलाकर विष दिया; वाग्भट्ट ने रजिया सुल्तान व बलबन की सेनाओं को खदेड़कर दुर्ग वापस जीता।" },
+                    { id: "rt4", name: "जैत्रसिंह चौहान", reign: "1254 – 1282 ई.", title: "32 वर्षों के सुशासन का प्रतीक", relation: "वाग्भट्ट के पुत्र", works: ["अपने जीवनकाल में ही 1282 ई. में योग्य पुत्र हम्मीर देव का राज्याभिषेक कर दिया।", "इन्हीं के 32 वर्ष के शासन की याद में हम्मीर ने दुर्ग में '32 खंभों की छतरी' बनवाई।"], battles: "सुल्तान नसीरुद्दीन महमूद और बलबन के आक्रमणों को विफल किया।" },
+                    { id: "rt5", name: "हम्मीर देव चौहान", reign: "1282 – 1301 ई.", title: "हठी हम्मीर / 16 युद्धों के विजेता", relation: "जैत्रसिंह व हीरादेवी के पुत्र", works: ["'कोटि यज्ञ' का आयोजन करवाया (पुरोहित विश्वरूप)।", "पिता की स्मृति में 'न्याय की छतरी' (32 खंभों की छतरी) बनवाई।", "दरबारी कवि बीजादित्य को संरक्षण दिया।"], battles: "17 में से 16 युद्ध जीते; जलालुद्दीन खिलजी को दुर्ग जीतने में विफल किया; शरणागत मंगोल नेता मुहम्मद शाह की रक्षा हेतु 1301 ई. में अलाउद्दीन खिलजी से युद्ध करते हुए वीरगति (राजस्थान का प्रथम साका व रानी रंगदेवी का जल जौहर)।" }
+                ]
+            },
+            jalore: {
+                title: "जालोर के सोनगरा चौहान",
+                period: "1181 ई. – 1311 ई.",
+                badge: "सुवर्णगिरी (सोनगरा) की शौर्य गाथा",
+                desc: "नाडोल के कीर्तिपाल द्वारा 1181 ई. में स्थापित शाखा, जो सुवर्णगिरी दुर्ग के कारण 'सोनगरा' कहलाई और कान्हड़देव व वीरमदेव के बलिदान के लिए प्रसिद्ध है।",
+                gradient: "linear-gradient(135deg, #78350f 0%, #b45309 100%)",
+                primary: "#92400e",
+                accent: "#f59e0b",
+                bgTint: "#fffbeb",
+                rulers: [
+                    { id: "jl1", name: "कीर्तिपाल चौहान", reign: "1181 – 1182 ई.", title: "कीतू एक महान राजा (मुहणोत नैणसी)", relation: "नाडोल के आल्हण के पुत्र", works: ["1181 ई. में परमारों से जाबालिपुर (जालोर) और सिवाना जीतकर सोनगरा शाखा की नींव रखी।"], battles: "मेवाड़ के शासक सामंतसिंह को हराया और बाद में परमारों से जालोर दुर्ग जीता।" },
+                    { id: "jl2", name: "समरसिंह चौहान", reign: "1182 – 1205 ई.", title: "दुर्ग प्राचीर निर्माता", relation: "कीर्तिपाल के पुत्र", works: ["जालोर दुर्ग की सुरक्षा के लिए सुदृढ़ प्राचीर, कोष और शस्त्रागार का निर्माण करवाया।"], battles: "गुजरात के चालुक्यों से वैवाहिक व कूटनीतिक संबंध स्थापित कर राज्य को सुरक्षित किया।" },
+                    { id: "jl3", name: "उदयसिंह चौहान", reign: "1205 – 1257 ई.", title: "सोनगरा वंश का सबसे प्रतापी शासक", relation: "समरसिंह के पुत्र", works: ["मारवाड़ के बड़े हिस्से (नाडोल, मंडोर, बाड़मेर, भीनमाल) को जालोर राज्य में मिलाया।"], battles: "1228 ई. में दिल्ली सुल्तान इल्तुतमिश के आक्रमण का डटकर मुकाबला किया।" },
+                    { id: "jl4", name: "चाचिगदेव एवं सामंतसिंह", reign: "1257 – 1305 ई.", title: "सल्तनत प्रतिरोधक शासक", relation: "उदयसिंह के पुत्र व पौत्र", works: ["सामंतसिंह ने अलाउद्दीन खिलजी के बढ़ते खतरों को भांपकर 1296 ई. में ही प्रशासन अपने वीर पुत्र कान्हड़देव को सौंप दिया।"], battles: "बलबन और नसीरुद्दीन के अभियानों को विफल किया।" },
+                    { id: "jl5", name: "कान्हड़देव चौहान (एवं वीरमदेव)", reign: "1305 – 1311 ई.", title: "जालोर का अमर योद्धा", relation: "सामंतसिंह के पुत्र", works: ["सोमनाथ मंदिर के खंडित शिवलिंग को तुर्क सेना से छुड़ाकर जालोर क्षेत्र में स्थापित करवाया (कान्हड़देव प्रबंध में वर्णित)।"], battles: "1308 ई. में सिवाना दुर्ग (शीतलदेव का साका) और 1311 ई. में अलाउद्दीन खिलजी की सेना से ऐतिहासिक युद्ध करते हुए वीरगति; पुत्र वीरमदेव ने भी अद्वितीय वीरता दिखाई (जालोर का साका)।" }
+                ]
+            },
+            sirohi: {
+                title: "सिरोही के देवड़ा चौहान",
+                period: "1311 ई. – 1949 ई.",
+                badge: "आबू-चंद्रावती के अजेय देवड़ा शासक",
+                desc: "नाडोल शाखा के वंशज राव लुम्बा द्वारा 1311 ई. में आबू व चंद्रावती जीतकर स्थापित देवड़ा शाखा, जिसने मुगलों व मारवाड़ के विरुद्ध अपनी स्वतंत्रता बनाए रखी।",
+                gradient: "linear-gradient(135deg, #134e4a 0%, #0d9488 100%)",
+                primary: "#115e59",
+                accent: "#f59e0b",
+                bgTint: "#f0fdfa",
+                rulers: [
+                    { id: "sr1", name: "राव लुम्बा देवड़ा", reign: "1311 – 1321 ई.", title: "देवड़ा शाखा के संस्थापक", relation: "नाडोल वंशज (विजयराज के पुत्र)", works: ["1311 ई. में परमारों से आबू और चंद्रावती छीनकर देवड़ा चौहान राज्य की स्थापना की और चंद्रावती को राजधानी बनाया।", "अचलेश्वर महादेव मंदिर का जीर्णोद्धार करवाया।"], battles: "आबू के परमार शासकों को पराजित किया।" },
+                    { id: "sr2", name: "राव शिवभान एवं सहसमल", reign: "1392 – 1451 ई.", title: "सिरोही नगर के संस्थापक", relation: "राव लुम्बा के वंशज", works: ["राव शिवभान ने 1405 ई. में शिवपुरी बसाई।", "राव सहसमल ने 1425 ई. में वर्तमान 'सिरोही' नगर की स्थापना कर उसे राजधानी बनाया।"], battles: "महाराणा कुंभा के विस्तारवादी अभियानों का सामना किया।" },
+                    { id: "sr3", name: "राव लाखा एवं जगमाल", reign: "1451 – 1523 ई.", title: "पावागढ़ कालिका माता प्रतिष्ठापक", relation: "सहसमल के उत्तराधिकारी", works: ["राव लाखा ने सिरोही में कालिका माता की मूर्ति स्थापित करवाई और लाखानाव तालाब बनवाया।"], battles: "जगमाल ने गुजरात के सुल्तान महमूद बेगड़ा को युद्ध में पराजित किया; खानवा के युद्ध में सिरोही की सेना ने राणा सांगा का साथ दिया।" },
+                    { id: "sr4", name: "राव सुल्तान देवड़ा", reign: "1572 – 1610 ई.", title: "दत्ताणी युद्ध विजेता / अजेय योद्धा", relation: "सिरोही के महानतम शासक", works: ["आजीवन मुगल सम्राट अकबर की अधीनता स्वीकार नहीं की।", "कवि दुरसा आढ़ा ने इनके शौर्य पर 'राव सुरताण रा कवित्त' की रचना की।"], battles: "1583 ई. में 'दत्ताणी के युद्ध' में अकबर की शाही सेना और जगमाल (प्रताप के भाई) को पराजित किया।" },
+                    { id: "sr5", name: "राव अखेराज द्वितीय व वैरीसाल", reign: "1620 – 1697 ई.", title: "मुगल-मारवाड़ संतुलनकारी शासक", relation: "सुल्तान देवड़ा के वंशज", works: ["सिरोही में राजमहलों और मंदिरों का विस्तार करवाया।"], battles: "मेवाड़ और मारवाड़ के साथ मिलकर मुगल दबाव का मुकाबला किया।" },
+                    { id: "sr6", name: "राव शिवसिंह एवं अभयसिंह", reign: "1818 – 1949 ई.", title: "आधुनिक सिरोही एवं राजस्थान एकीकरण", relation: "अंतिम देवड़ा शासक", works: ["राव शिवसिंह ने 11 सितंबर 1823 को ईस्ट इंडिया कंपनी से संधि की (सिरोही संधि करने वाली अंतिम रियासत थी)।", "अभयसिंह के समय सिरोही का राजस्थान में विलय हुआ।"], battles: "मारवाड़ के अतिक्रमण से सिरोही की स्वतंत्र पहचान बचाई।" }
+                ]
+            },
+            hadoti: {
+                title: "हाड़ौती (बूंदी एवं कोटा) के हाड़ा चौहान",
+                period: "1241 ई. – 1948 ई.",
+                badge: "चंबल एवं हाड़ौती का वीर राजवंश",
+                desc: "1241 ई. में देवा हाड़ा द्वारा बूंदी में स्थापित शाखा, जो आगे चलकर बूंदी और कोटा (1631 ई.) दो शक्तिशाली रियासतों में विभक्त हुई।",
+                gradient: "linear-gradient(135deg, #7f1d1d 0%, #dc2626 100%)",
+                primary: "#991b1b",
+                accent: "#f59e0b",
+                bgTint: "#fef2f2",
+                rulers: [
+                    { id: "hd1", name: "राव देवा हाड़ा", reign: "1241 – 1243 ई.", title: "हाड़ौती राज्य के संस्थापक", relation: "बंबावदा के हरराज के वंशज", works: ["1241 ई. में मीणा शासक जैता को हराकर बूंदी राज्य की स्थापना की और हाड़ा चौहान वंश की नींव डाली।"], battles: "बूंदी घाटी पर अधिकार कर स्वतंत्र हाड़ा राज्य कायम किया।" },
+                    { id: "hd2", name: "राव समरसिंह एवं बरसिंह हाड़ा", reign: "1243 – 1370 ई.", title: "तारागढ़ दुर्ग (बूंदी) निर्माता", relation: "देवा हाड़ा के वंशज", works: ["राव बरसिंह ने 1354 ई. में बूंदी में भव्य 'तारागढ़ किले' का निर्माण करवाया।", "समरसिंह ने कोटा को मीणाओं से जीतकर अपने पुत्र जैत्रसिंह को सौंपा।"], battles: "मेवाड़ और मालवा के आक्रमणों से हाड़ौती की रक्षा की।" },
+                    { id: "hd3", name: "राव सुरजन हाड़ा", reign: "1554 – 1585 ई.", title: "रणथंभौर संधि व स्थापत्य प्रेमी", relation: "बूंदी के प्रमुख शासक", works: ["बनारस (काशी) में गंगा तट पर घाटों व महलों का निर्माण करवाया।", "दरबारी कवि चंद्रशेखर ने 'सुरजन चरित्र' ग्रंथ लिखा।"], battles: "1569 ई. में अकबर के साथ रणथंभौर की संधि की, जिसमें बूंदी के स्वाभिमान की शर्तें मनवाईं।" },
+                    { id: "hd4", name: "राव रतनसिंह एवं माधोसिंह (कोटा)", reign: "1607 – 1648 ई.", title: "कोटा स्वतंत्र रियासत की स्थापना", relation: "रतनसिंह (बूंदी) व पुत्र माधोसिंह (कोटा)", works: ["जहांगीर ने रतनसिंह को 'रामराज' और 'सरबुलंदराय' की उपाधि दी।", "1631 ई. में शाहजहां ने रतनसिंह के पुत्र माधोसिंह को बूंदी से अलग कर 'कोटा' का स्वतंत्र शासक बनाया।"], battles: "दक्षिण भारत और खुर्रम (शाहजहां) के विद्रोह के समय मुगल अभियानों में वीरता दिखाई।" },
+                    { id: "hd5", name: "राव बुद्धसिंह एवं उमेदसिंह (बूंदी)", reign: "1695 – 1770 ई.", title: "बूंदी चित्रशैली का स्वर्ण युग", relation: "बूंदी के शासक", works: ["बुद्धसिंह ने 'नेहतरंग' ग्रंथ लिखा।", "उमेदसिंह ने तारागढ़ में प्रसिद्ध 'चित्रशाला' (रंगमहल) का निर्माण करवाया।"], battles: "मराठा हस्तक्षेप और जयपुर से उत्तराधिकार संघर्ष का सामना किया।" },
+                    { id: "hd6", name: "महाराव जालिमसिंह (दीवान) व भीमसिंह (कोटा)", reign: "1771 – 1948 ई.", title: "कोटा का आधुनिकीकरण एवं विलय", relation: "कोटा रियासत के अंतिम शासक", works: ["झाला जालिमसिंह ने कोटा को मराठा लूट से बचाकर 'झालरापाटन' नगर बसाया।", "महाराव भीमसिंह द्वितीय 1948 में बने 'संयुक्त राजस्थान' के उप-राजप्रमुख बने।"], battles: "1817 ई. में कोटा ने अंग्रेजों से संधि की; 1948 में राजस्थान संघ में विलय हुआ।" }
+                ]
+            }
+        };
+
+        const BRANCH_ORDER = ['ajmer', 'nadol', 'ranthambore', 'jalore', 'sirohi', 'hadoti'];
+        let currentBranch = 'ajmer';
+        let currentView = 'timeline'; // Default: Chronological List
+
+        function selectBranch(branchKey) {
+            currentBranch = branchKey;
+            const data = CHAUHAN_DATA[branchKey];
+
+            // Update theme colors
+            document.documentElement.style.setProperty('--primary', data.primary);
+            document.documentElement.style.setProperty('--secondary', data.accent);
+            document.documentElement.style.setProperty('--bg-tint', data.bgTint);
+            document.getElementById('main-header').style.background = data.gradient;
+
+            // Update Header & Info texts
+            document.getElementById('branch-subtitle').textContent = `${data.title} (${data.period})`;
+            document.getElementById('branch-badge').textContent = `${data.badge} • ${data.period}`;
+            document.getElementById('branch-desc').textContent = data.desc;
+
+            // Update Tab Styles
+            document.querySelectorAll('.branch-tab').forEach(btn => {
+                if (btn.dataset.branch === branchKey) {
+                    btn.className = "branch-tab whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold bg-amber-400 text-slate-900 shadow transition";
+                    btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+                } else {
+                    btn.className = "branch-tab whitespace-nowrap px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white/15 text-white hover:bg-white/25 transition";
+                }
+            });
+
+            renderContent();
+        }
+
+        function switchView(view) {
+            currentView = view;
+            const btnTimeline = document.getElementById('btn-timeline');
+            const btnTree = document.getElementById('btn-tree');
+            const timelineView = document.getElementById('timeline-view');
+            const treeView = document.getElementById('tree-view');
+
+            if (view === 'timeline') {
+                btnTimeline.className = "px-4 py-1.5 rounded-lg text-sm font-semibold bg-amber-400 text-slate-900 shadow transition";
+                btnTree.className = "px-4 py-1.5 rounded-lg text-sm font-semibold text-white hover:bg-white/10 transition";
+                timelineView.classList.remove('hidden');
+                treeView.classList.add('hidden');
+            } else {
+                btnTree.className = "px-4 py-1.5 rounded-lg text-sm font-semibold bg-amber-400 text-slate-900 shadow transition";
+                btnTimeline.className = "px-4 py-1.5 rounded-lg text-sm font-semibold text-white hover:bg-white/10 transition";
+                treeView.classList.remove('hidden');
+                timelineView.classList.add('hidden');
+            }
+            renderContent();
+        }
+
+        function renderContent() {
+            const data = CHAUHAN_DATA[currentBranch];
+            const query = document.getElementById('search-input').value.trim().toLowerCase();
+
+            const filtered = data.rulers.filter(r =>
+                r.name.toLowerCase().includes(query) ||
+                r.title.toLowerCase().includes(query) ||
+                r.reign.toLowerCase().includes(query) ||
+                r.battles.toLowerCase().includes(query) ||
+                r.works.some(w => w.toLowerCase().includes(query))
+            );
+
+            // Render Chronological Timeline List
+            const timelineEl = document.getElementById('timeline-view');
+            if (filtered.length === 0) {
+                timelineEl.innerHTML = `<div class="text-center py-12 bg-white rounded-2xl border border-slate-200 text-slate-500">कोई शासक या घटना नहीं मिली। कृपया दूसरा शब्द खोजें।</div>`;
+            } else {
+                timelineEl.innerHTML = filtered.map((r, idx) => `
+                    <div onclick="openRulerModal('${r.id}')" class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm hover:shadow-md border border-slate-200 transition cursor-pointer flex flex-col sm:flex-row gap-4 items-start">
+                        <div class="flex items-center gap-3.5 shrink-0">
+                            <span class="w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold text-white shrink-0" style="background-color:${data.primary}">${idx + 1}</span>
+                            <div class="w-16 h-20 arch-frame overflow-hidden border-2 border-amber-400 shadow-sm shrink-0">
+                                ${getRoyalDP(r.name, data.primary, data.accent)}
+                            </div>
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h3 class="serif-hindi text-xl font-bold text-slate-900">${r.name}</h3>
+                                <span class="px-3 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-900 border border-amber-300">⏳ ${r.reign}</span>
+                            </div>
+                            <p class="text-xs font-semibold mt-0.5" style="color:${data.primary}">${r.title} • <span class="text-slate-500 font-normal">${r.relation}</span></p>
+                            <ul class="mt-2.5 space-y-1 text-sm text-slate-700 list-disc list-inside">
+                                ${r.works.map(w => `<li>${w}</li>`).join('')}
+                            </ul>
+                            <div class="mt-2.5 pt-2 border-t border-slate-100 text-xs text-slate-600 flex items-center justify-between">
+                                <span>⚔️ <strong>प्रमुख संघर्ष:</strong> ${r.battles}</span>
+                                <span class="text-amber-700 font-semibold whitespace-nowrap ml-2">विस्तार से देखें →</span>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            // Render Family Tree View
+            const treeEl = document.getElementById('tree-container');
+            treeEl.innerHTML = filtered.map((r, idx) => `
+                <div class="flex flex-col items-center w-full max-w-md relative ${idx > 0 ? 'pt-6 tree-line' : ''}">
+                    <div onclick="openRulerModal('${r.id}')" class="w-full bg-white rounded-2xl p-3.5 shadow-md hover:shadow-lg border-2 cursor-pointer transition flex items-center gap-3.5" style="border-color:${data.accent}">
+                        <div class="w-14 h-16 arch-frame overflow-hidden border border-amber-400 shrink-0">
+                            ${getRoyalDP(r.name, data.primary, data.accent)}
+                        </div>
+                        <div class="flex-1 min-w-0">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="text-[11px] font-bold px-2 py-0.5 rounded bg-slate-100 text-slate-700">${r.reign}</span>
+                                <span class="text-[11px] font-bold text-amber-700">पीढ़ी #${idx + 1}</span>
+                            </div>
+                            <h4 class="serif-hindi text-lg font-bold text-slate-900 truncate mt-0.5">${r.name}</h4>
+                            <p class="text-xs text-slate-600 truncate">${r.title}</p>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openRulerModal(rulerId) {
+            const data = CHAUHAN_DATA[currentBranch];
+            const r = data.rulers.find(item => item.id === rulerId);
+            if (!r) return;
+
+            document.getElementById('modal-body').innerHTML = `
+                <div class="flex flex-col sm:flex-row items-center sm:items-start gap-5">
+                    <div class="w-24 h-28 arch-frame overflow-hidden border-4 border-amber-400 shadow-lg shrink-0">
+                        ${getRoyalDP(r.name, data.primary, data.accent)}
+                    </div>
+                    <div class="text-center sm:text-left">
+                        <span class="inline-block px-3 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-900 mb-1">${data.title}</span>
+                        <h2 class="royal-title text-2xl sm:text-3xl text-slate-900">${r.name}</h2>
+                        <p class="text-sm font-semibold text-slate-600 mt-0.5">शासनकाल: <span class="text-slate-900">${r.reign}</span></p>
+                        <p class="text-xs text-slate-500 mt-0.5">${r.title} (${r.relation})</p>
+                    </div>
+                </div>
+                <div class="mt-5 space-y-4">
+                    <div class="bg-amber-50/70 rounded-2xl p-4 border border-amber-200">
+                        <h4 class="font-bold text-sm text-amber-950 mb-2">🏛️ प्रमुख ऐतिहासिक कार्य एवं योगदान</h4>
+                        <ul class="space-y-1.5 text-sm text-slate-800 list-disc list-inside">
+                            ${r.works.map(w => `<li>${w}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200">
+                        <h4 class="font-bold text-sm text-slate-900 mb-1">⚔️ प्रमुख युद्ध एवं राजनीतिक घटनाक्रम</h4>
+                        <p class="text-sm text-slate-700">${r.battles}</p>
+                    </div>
+                </div>
+            `;
+            const modal = document.getElementById('ruler-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(e) {
+            if (e.target.id === 'ruler-modal') {
+                e.target.classList.add('hidden');
+                e.target.classList.remove('flex');
+            }
+        }
+
+        // Touch Swipe Support for Switching Branches
+        let touchStartX = 0;
+        const swipeArea = document.getElementById('swipe-area');
+        swipeArea.addEventListener('touchstart', e => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+
+        swipeArea.addEventListener('touchend', e => {
+            const diff = e.changedTouches[0].screenX - touchStartX;
+            if (Math.abs(diff) > 65) {
+                const idx = BRANCH_ORDER.indexOf(currentBranch);
+                if (diff < 0 && idx < BRANCH_ORDER.length - 1) {
+                    selectBranch(BRANCH_ORDER[idx + 1]);
+                } else if (diff > 0 && idx > 0) {
+                    selectBranch(BRANCH_ORDER[idx - 1]);
+                }
+            }
+        }, { passive: true });
+
+        // Initialize Default View
+        selectBranch('ajmer');
+    </script>
+</body>
+</html>
