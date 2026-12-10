@@ -1,220 +1,228 @@
-[
-  {
-    "id": "blii-011",
-    "code": "BLII-011",
-    "title": "पुस्तकालय : एक परिचय",
-    "englishTitle": "Libraries: An Introduction",
-    "lessons": [
-      {
-        "unit": 1,
-        "title": "समाज में पुस्तकालयों की भूमिका",
-        "pyq": { "file": "blii-011/u1-pyq.json", "count": 83, "ready": true },
-        "most": { "file": "blii-011/u1-most.json", "count": 167, "ready": true }
-      },
-      {
-        "unit": 2,
-        "title": "पुस्तकालयों के प्रकार और उनके कार्य",
-        "pyq": { "file": "blii-011/u2-pyq.json", "count": 93, "ready": true },
-        "most": { "file": "blii-011/u2-most.json", "count": 210, "ready": true }
-      },
-      {
-        "unit": 3,
-        "title": "कार्यात्मक इकाइयाँ और संरचनात्मक पहलू",
-        "pyq": { "file": "blii-011/u3-pyq.json", "count": 49, "ready": true },
-        "most": { "file": "blii-011/u3-most.json", "count": 121, "ready": true }
-      },
-      {
-        "unit": 4,
-        "title": "पुस्तकालय कर्मचारी : भूमिका और उत्तरदायित्व",
-        "pyq": { "file": "blii-011/u4-pyq.json", "count": 24, "ready": true },
-        "most": { "file": "blii-011/u4-most.json", "count": 81, "ready": true }
-      },
-      {
-        "unit": 5,
-        "title": "प्रलेखन चयन और अधिग्रहण",
-        "pyq": { "file": "blii-011/u5-pyq.json", "count": 52, "ready": true },
-        "most": { "file": "blii-011/u5-most.json", "count": 124, "ready": true }
-      },
-      {
-        "unit": 6,
-        "title": "भौतिक प्रक्रियाकरण",
-        "pyq": { "file": "blii-011/u6-pyq.json", "count": 24, "ready": true },
-        "most": { "file": "blii-011/u6-most.json", "count": 34, "ready": true }
-      },
-      {
-        "unit": 7,
-        "title": "पुस्तकालय रिकॉर्ड",
-        "pyq": { "file": "blii-011/u7-pyq.json", "count": 28, "ready": true },
-        "most": { "file": "blii-011/u7-most.json", "count": 57, "ready": true }
-      },
-      {
-        "unit": 8,
-        "title": "पुस्तकालय रख-रखाव",
-        "pyq": { "file": "blii-011/u8-pyq.json", "count": 50, "ready": true },
-        "most": { "file": "blii-011/u8-most.json", "count": 50, "ready": true }
-      },
-      {
-        "unit": 9,
-        "title": "विगत सत्रांत प्रश्न-पत्र (50-50 प्रश्न : सेट 1 व 2)",
-        "pyq": { "file": "blii-011/paper-1.json", "count": 50, "ready": true },
-        "most": { "file": "blii-011/paper-2.json", "count": 50, "ready": true }
-      },
-      {
-        "unit": 10,
-        "title": "विगत सत्रांत प्रश्न-पत्र (50 प्रश्न : सेट 3)",
-        "pyq": { "file": "blii-011/paper-3.json", "count": 50, "ready": true },
-        "most": { "file": "blii-011/paper-3.json", "count": 0, "ready": false }
-      }
-    ]
-  },
-  {
-    "id": "blii-012",
-    "code": "BLII-012",
-    "title": "प्रलेख प्रसंस्करण एवं संगठन",
-    "englishTitle": "Document Processing and Organisation",
-    "lessons": [
-      {
-        "unit": 1,
-        "title": "पुस्तकालय वर्गीकरण : परिचय",
-        "pyq": { "file": "blii-012/u1-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-012/u1-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 2,
-        "title": "वर्गीकरण पद्धतियाँ : डी.डी.सी. व सी.सी.",
-        "pyq": { "file": "blii-012/u2-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-012/u2-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 3,
-        "title": "कॉल नंबर : वर्ग संख्या, ग्रंथांक व संग्रहांक",
-        "pyq": { "file": "blii-012/u3-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-012/u3-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 4,
-        "title": "पुस्तकालय प्रसूची : उद्देश्य एवं प्रकार",
-        "pyq": { "file": "blii-012/u4-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-012/u4-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 5,
-        "title": "प्रसूची संहिताएँ : AACR-2 एवं CCC",
-        "pyq": { "file": "blii-012/u5-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-012/u5-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 6,
-        "title": "विषय शीर्षक एवं मानक सूचियाँ",
-        "pyq": { "file": "blii-012/u6-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-012/u6-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 7,
-        "title": "विगत सत्रांत प्रश्न-पत्र (50-50 प्रश्न सेट)",
-        "pyq": { "file": "blii-012/paper-1.json", "count": 0, "ready": false },
-        "most": { "file": "blii-012/paper-2.json", "count": 0, "ready": false }
-      }
-    ]
-  },
-  {
-    "id": "blii-013",
-    "code": "BLII-013",
-    "title": "सूचना स्रोत एवं पुस्तकालय सेवाएँ",
-    "englishTitle": "Information Sources and Library Services",
-    "lessons": [
-      {
-        "unit": 1,
-        "title": "सूचना स्रोत : प्राथमिक, द्वितीयक एवं तृतीयक",
-        "pyq": { "file": "blii-013/u1-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-013/u1-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 2,
-        "title": "संदर्भ ग्रंथ : विश्वकोश, शब्दकोश व वार्षिकी",
-        "pyq": { "file": "blii-013/u2-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-013/u2-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 3,
-        "title": "भौगोलिक एवं जीवनीपरक सूचना स्रोत",
-        "pyq": { "file": "blii-013/u3-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-013/u3-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 4,
-        "title": "संदर्भ सेवा : त्वरित एवं दीर्घकालीन",
-        "pyq": { "file": "blii-013/u4-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-013/u4-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 5,
-        "title": "सामयिक जागरूकता सेवा (CAS) एवं SDI",
-        "pyq": { "file": "blii-013/u5-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-013/u5-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 6,
-        "title": "उपयोक्ता अध्ययन एवं सूचना साक्षरता",
-        "pyq": { "file": "blii-013/u6-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-013/u6-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 7,
-        "title": "विगत सत्रांत प्रश्न-पत्र (50-50 प्रश्न सेट)",
-        "pyq": { "file": "blii-013/paper-1.json", "count": 0, "ready": false },
-        "most": { "file": "blii-013/paper-2.json", "count": 0, "ready": false }
-      }
-    ]
-  },
-  {
-    "id": "blii-014",
-    "code": "BLII-014",
-    "title": "पुस्तकालयों में आई.सी.टी. (ICT in Libraries)",
-    "englishTitle": "ICT in Libraries",
-    "lessons": [
-      {
-        "unit": 1,
-        "title": "कम्प्यूटर : हार्डवेयर, सॉफ्टवेयर एवं ऑपरेटिंग सिस्टम",
-        "pyq": { "file": "blii-014/u1-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-014/u1-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 2,
-        "title": "पुस्तकालय स्वचालन (Library Automation)",
-        "pyq": { "file": "blii-014/u2-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-014/u2-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 3,
-        "title": "पुस्तकालय प्रबंधन सॉफ्टवेयर : Koha व SOUL",
-        "pyq": { "file": "blii-014/u3-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-014/u3-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 4,
-        "title": "नेटवर्किंग, इंटरनेट एवं वेब सेवाएँ",
-        "pyq": { "file": "blii-014/u4-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-014/u4-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 5,
-        "title": "डिजिटल पुस्तकालय एवं संस्थागत निक्षेपागार",
-        "pyq": { "file": "blii-014/u5-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-014/u5-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 6,
-        "title": "पुस्तकालय नेटवर्क एवं कंसोर्टिया",
-        "pyq": { "file": "blii-014/u6-pyq.json", "count": 0, "ready": false },
-        "most": { "file": "blii-014/u6-most.json", "count": 0, "ready": false }
-      },
-      {
-        "unit": 7,
-        "title": "विगत सत्रांत प्रश्न-पत्र (50-50 प्रश्न सेट)",
-        "pyq": { "file": "blii-014/paper-1.json", "count": 0, "ready": false },
-        "most": { "file": "blii-014/paper-2.json", "count": 0, "ready": false }
-      }
-    ]
-  }
-]
+{
+  "courses": [
+    {
+      "id": "blii-011",
+      "code": "BLII-011",
+      "shortTitle": "पुस्तकालय : एक परिचय",
+      "title": "BLII-011 : पुस्तकालय : एक परिचय (Libraries : An Introduction)",
+      "lessons": [
+        {
+          "unit": 1,
+          "title": "समाज में पुस्तकालयों की भूमिका (Role of Libraries in Society)",
+          "pyq": { "file": "blii-011/u1-pyq.json", "count": 83, "ready": true },
+          "most": { "file": "blii-011/u1-most.json", "count": 167, "ready": true }
+        },
+        {
+          "unit": 2,
+          "title": "पुस्तकालयों के प्रकार और उनके कार्य (Types of Libraries and their Functions)",
+          "pyq": { "file": "blii-011/u2-pyq.json", "count": 93, "ready": true },
+          "most": { "file": "blii-011/u2-most.json", "count": 210, "ready": true }
+        },
+        {
+          "unit": 3,
+          "title": "कार्यात्मक इकाइयाँ और संरचनात्मक पहलू (Functional Units and Operational Aspects)",
+          "pyq": { "file": "blii-011/u3-pyq.json", "count": 49, "ready": true },
+          "most": { "file": "blii-011/u3-most.json", "count": 121, "ready": true }
+        },
+        {
+          "unit": 4,
+          "title": "पुस्तकालय कर्मचारी : भूमिका और उत्तरदायित्व (Library Staff: Role and Responsibilities)",
+          "pyq": { "file": "blii-011/u4-pyq.json", "count": 24, "ready": true },
+          "most": { "file": "blii-011/u4-most.json", "count": 81, "ready": true }
+        },
+        {
+          "unit": 5,
+          "title": "प्रलेखन चयन और अधिग्रहण (Document Selection and Acquisition)",
+          "pyq": { "file": "blii-011/u5-pyq.json", "count": 52, "ready": true },
+          "most": { "file": "blii-011/u5-most.json", "count": 124, "ready": true }
+        },
+        {
+          "unit": 6,
+          "title": "भौतिक प्रक्रियाकरण (Physical Processing)",
+          "pyq": { "file": "blii-011/u6-pyq.json", "count": 24, "ready": true },
+          "most": { "file": "blii-011/u6-most.json", "count": 34, "ready": true }
+        },
+        {
+          "unit": 7,
+          "title": "पुस्तकालय रिकॉर्ड (Library Records)",
+          "pyq": { "file": "blii-011/u7-pyq.json", "count": 28, "ready": true },
+          "most": { "file": "blii-011/u7-most.json", "count": 57, "ready": true }
+        },
+        {
+          "unit": 8,
+          "title": "पुस्तकालय रख-रखाव (Library Maintenance)",
+          "pyq": { "file": "blii-011/u8-pyq.json", "count": 50, "ready": true },
+          "most": { "file": "blii-011/u8-most.json", "count": 50, "ready": true }
+        },
+        {
+          "unit": 9,
+          "title": "विगत सत्रांत प्रश्न-पत्र : सेट 1 व 2 (Full 50-50 MCQ Papers)",
+          "pyq": { "file": "blii-011/paper-1.json", "count": 50, "ready": true },
+          "most": { "file": "blii-011/paper-2.json", "count": 50, "ready": true }
+        },
+        {
+          "unit": 10,
+          "title": "विगत सत्रांत प्रश्न-पत्र : सेट 3 (Full 50 MCQ Paper)",
+          "pyq": { "file": "blii-011/paper-3.json", "count": 50, "ready": true },
+          "most": { "file": "blii-011/paper-3.json", "count": 0, "ready": false }
+        }
+      ]
+    },
+    {
+      "id": "blii-012",
+      "code": "BLII-012",
+      "shortTitle": "प्रलेख प्रक्रियाकरण एवं व्यवस्थापन",
+      "title": "BLII-012 : प्रलेख प्रक्रियाकरण एवं व्यवस्थापन (Document Processing and Organisation)",
+      "lessons": [
+        {
+          "unit": 1,
+          "title": "वर्गीकरण के मूल तत्त्व (Basics of Classification)",
+          "pyq": { "file": "blii-012/u1-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-012/u1-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 2,
+          "title": "डीडीसी का उपयोग करके दस्तावेजों का वर्गीकरण करना (Classifying Documents Using DDC)",
+          "pyq": { "file": "blii-012/u2-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-012/u2-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 3,
+          "title": "प्रसूचीकरण के मूल तत्त्व (Basics of Cataloguing)",
+          "pyq": { "file": "blii-012/u3-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-012/u3-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 4,
+          "title": "AACR-2R का प्रयोग करके दस्तावेजों का प्रसूचीकरण करना (Cataloguing Documents Using AACR-2R)",
+          "pyq": { "file": "blii-012/u4-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-012/u4-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 5,
+          "title": "व्यवस्थापन नियम (Filing Rules)",
+          "pyq": { "file": "blii-012/u5-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-012/u5-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 6,
+          "title": "निधानीकरण तथा शेल्फ संशोधन (Shelving and Shelf Rectification)",
+          "pyq": { "file": "blii-012/u6-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-012/u6-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 7,
+          "title": "विगत सत्रांत प्रश्न-पत्र (Full 50-50 MCQ Papers)",
+          "pyq": { "file": "blii-012/paper-1.json", "count": 0, "ready": false },
+          "most": { "file": "blii-012/paper-2.json", "count": 0, "ready": false }
+        }
+      ]
+    },
+    {
+      "id": "blii-013",
+      "code": "BLII-013",
+      "shortTitle": "सूचना स्रोत एवं पुस्तकालय सेवाएँ",
+      "title": "BLII-013 : सूचना स्रोत एवं पुस्तकालय सेवाएँ (Information Sources and Library Services)",
+      "lessons": [
+        {
+          "unit": 1,
+          "title": "सूचना स्रोतों की श्रेणियाँ (Categories of Information Sources)",
+          "pyq": { "file": "blii-013/u1-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-013/u1-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 2,
+          "title": "सूचना स्रोतों के प्रकार (Types of Information Sources)",
+          "pyq": { "file": "blii-013/u2-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-013/u2-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 3,
+          "title": "परिसंचरण सेवाएँ (Circulation Services)",
+          "pyq": { "file": "blii-013/u3-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-013/u3-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 4,
+          "title": "संदर्भ सेवा (Reference Services)",
+          "pyq": { "file": "blii-013/u4-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-013/u4-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 5,
+          "title": "जागरूकता सेवाएँ (Awareness Services)",
+          "pyq": { "file": "blii-013/u5-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-013/u5-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 6,
+          "title": "उपयोक्ता अभिमुखीकरण (User Orientation)",
+          "pyq": { "file": "blii-013/u6-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-013/u6-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 7,
+          "title": "विगत सत्रांत प्रश्न-पत्र (Full 50-50 MCQ Papers)",
+          "pyq": { "file": "blii-013/paper-1.json", "count": 0, "ready": false },
+          "most": { "file": "blii-013/paper-2.json", "count": 0, "ready": false }
+        }
+      ]
+    },
+    {
+      "id": "blii-014",
+      "code": "BLII-014",
+      "shortTitle": "पुस्तकालयों में ICT",
+      "title": "BLII-014 : पुस्तकालयों में सूचना एवं संचार प्रौद्योगिकी (ICT In Libraries)",
+      "lessons": [
+        {
+          "unit": 1,
+          "title": "कम्प्यूटर के मूल तत्त्व (Computer Basics)",
+          "pyq": { "file": "blii-014/u1-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-014/u1-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 2,
+          "title": "ऑफिस टूल्स (Office Tools)",
+          "pyq": { "file": "blii-014/u2-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-014/u2-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 3,
+          "title": "नित्य प्रति कार्य (House Keeping Operations)",
+          "pyq": { "file": "blii-014/u3-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-014/u3-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 4,
+          "title": "पुस्तकालय स्वचालन पैकेज (Library Automation Package)",
+          "pyq": { "file": "blii-014/u4-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-014/u4-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 5,
+          "title": "इंटरनेट के मूल तत्त्व (Internet Basics)",
+          "pyq": { "file": "blii-014/u5-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-014/u5-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 6,
+          "title": "वेब टूल्स (Web Tools)",
+          "pyq": { "file": "blii-014/u6-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-014/u6-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 7,
+          "title": "वेब आधारित सेवाएँ (Web Based Services)",
+          "pyq": { "file": "blii-014/u7-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "blii-014/u7-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 8,
+          "title": "विगत सत्रांत प्रश्न-पत्र (Full 50-50 MCQ Papers)",
+          "pyq": { "file": "blii-014/paper-1.json", "count": 0, "ready": false },
+          "most": { "file": "blii-014/paper-2.json", "count": 0, "ready": false }
+        }
+      ]
+    }
+  ]
+}
