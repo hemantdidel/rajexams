@@ -1,5 +1,5 @@
 let coursesData = [];
-let activeCourseId = "bli-011";
+let activeCourseId = "blii-011";
 
 function getProgressMap() {
   try {
