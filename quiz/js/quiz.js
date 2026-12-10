@@ -1,12 +1,16 @@
+const params = new URLSearchParams(window.location.search);
+const courseId = params.get("course") || "bli-011";
+const jsonFile = params.get("file") || "bli-011/u1-pyq.json";
+const lessonTitle = params.get("title") || "समाज में पुस्तकालय की भूमिका";
+const testType = params.get("type") === "MOST" ? "अति महत्त्वपूर्ण प्रश्न" : "विगत वर्षों के प्रश्न (PYQ)";
+
 let allQuestions = [];
 let activeQuestions = [];
 let currentIndex = 0;
 let userAnswers = {};
 let bookmarks = new Set();
-let selectedCount = 25;
+let selectedCount = "all";
 let soundEnabled = true;
-
-// Stopwatch variables (No countdown, tracks elapsed time)
 let elapsedSeconds = 0;
 let timerInterval = null;
 
@@ -39,7 +43,6 @@ function playTone(type) {
   }
 }
 
-// Telegram-style Flower & Confetti Burst
 function triggerFlowerBurst() {
   if (typeof confetti !== "function") return;
   const colors = ["#ff4d6d", "#ffb703", "#06d6a0", "#3a86ff", "#ff85a1", "#ffd166"];
@@ -48,24 +51,11 @@ function triggerFlowerBurst() {
     spread: 70,
     origin: { y: 0.65 },
     colors: colors,
-    shapes: ["circle", "square"],
     scalar: 1.15
   });
   setTimeout(() => {
-    confetti({
-      particleCount: 30,
-      angle: 60,
-      spread: 55,
-      origin: { x: 0 },
-      colors: colors
-    });
-    confetti({
-      particleCount: 30,
-      angle: 120,
-      spread: 55,
-      origin: { x: 1 },
-      colors: colors
-    });
+    confetti({ particleCount: 30, angle: 60, spread: 55, origin: { x: 0 }, colors });
+    confetti({ particleCount: 30, angle: 120, spread: 55, origin: { x: 1 }, colors });
   }, 150);
 }
 
@@ -89,23 +79,43 @@ function stopStopwatch() {
   clearInterval(timerInterval);
 }
 
-// Load JSON Data
-async function loadQuizData() {
-  const res = await fetch("data/blii-011-pyq.json");
+async function initQuiz() {
+  if (localStorage.getItem("rajexams_theme") === "dark") {
+    document.body.classList.add("dark");
+  }
+
+  const backUrl = `index.html?course=${encodeURIComponent(courseId)}`;
+  document.getElementById("backDashLink").href = backUrl;
+  document.getElementById("finishDashBtn").href = backUrl;
+
+  document.getElementById("testHeading").textContent = lessonTitle;
+  document.getElementById("testSubheading").textContent = `${courseId.toUpperCase()} • ${testType}`;
+  document.getElementById("courseBadge").textContent = `${courseId.toUpperCase()} • ${testType}`;
+  document.getElementById("lessonTitleStart").textContent = lessonTitle;
+
+  const res = await fetch(`data/${jsonFile}`);
   allQuestions = await res.json();
+
+  document.getElementById("lessonDescStart").innerHTML =
+    `इस अध्याय में कुल <strong>${allQuestions.length} प्रश्न</strong> उपलब्ध हैं।`;
+  document.querySelector('.mode-btn[data-count="all"]').textContent =
+    `सभी ${allQuestions.length} प्रश्न`;
 }
 
-// Mode selection
 document.querySelectorAll(".mode-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
     document.querySelectorAll(".mode-btn").forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
-    selectedCount = parseInt(btn.dataset.count, 10);
+    selectedCount = btn.dataset.count;
   });
 });
 
 document.getElementById("themeToggle").addEventListener("click", () => {
   document.body.classList.toggle("dark");
+  localStorage.setItem(
+    "rajexams_theme",
+    document.body.classList.contains("dark") ? "dark" : "light"
+  );
 });
 
 document.getElementById("soundToggle").addEventListener("click", (e) => {
@@ -118,7 +128,8 @@ document.getElementById("startBtn").addEventListener("click", () => {
   if (document.getElementById("shuffleCheck").checked) {
     pool.sort(() => Math.random() - 0.5);
   }
-  activeQuestions = pool.slice(0, selectedCount);
+  const limit = selectedCount === "all" ? pool.length : parseInt(selectedCount, 10);
+  activeQuestions = pool.slice(0, limit);
   beginQuiz();
 });
 
@@ -191,15 +202,12 @@ function handleAnswer(selectedIdx) {
   if (userAnswers[q.id] !== undefined) return;
 
   userAnswers[q.id] = selectedIdx;
-  const isCorrect = selectedIdx === q.answer;
-
-  if (isCorrect) {
+  if (selectedIdx === q.answer) {
     playTone("correct");
     triggerFlowerBurst();
   } else {
     playTone("wrong");
   }
-
   renderQuestion();
 }
 
@@ -286,6 +294,13 @@ function showResults() {
   const secs = elapsedSeconds % 60;
   const avgSec = Math.round(elapsedSeconds / total);
 
+  // Save progress for Dashboard
+  try {
+    const progress = JSON.parse(localStorage.getItem("rajexams_clis_progress") || "{}");
+    progress[jsonFile] = { score: correct, total, accuracy };
+    localStorage.setItem("rajexams_clis_progress", JSON.stringify(progress));
+  } catch {}
+
   document.getElementById("resScore").textContent = `${correct} / ${total}`;
   document.getElementById("resAccuracy").textContent = `${accuracy}%`;
   document.getElementById("resTotalTime").textContent = `${mins} मि ${secs} से`;
@@ -293,11 +308,11 @@ function showResults() {
 
   if (accuracy >= 75) {
     document.getElementById("resultEmoji").textContent = "🏆";
-    document.getElementById("resultRemark").textContent = "अद्भुत! आपकी तैयारी बहुत मजबूत है।";
+    document.getElementById("resultRemark").textContent = "उत्कृष्ट प्रदर्शन!";
     triggerFlowerBurst();
   } else if (accuracy >= 50) {
     document.getElementById("resultEmoji").textContent = "🎯";
-    document.getElementById("resultRemark").textContent = "अच्छा प्रयास! गलत प्रश्नों को एक बार फिर देखें।";
+    document.getElementById("resultRemark").textContent = "अच्छा प्रयास! गलत प्रश्नों को पुनः देखें।";
   } else {
     document.getElementById("resultEmoji").textContent = "📖";
     document.getElementById("resultRemark").textContent = "अभ्यास जारी रखें — विवरण पढ़कर पुनः प्रयास करें।";
@@ -305,7 +320,7 @@ function showResults() {
 
   document.getElementById("retryWrongBtn").onclick = () => {
     if (wrongList.length === 0) {
-      alert("कोई गलत उत्तर नहीं है! 🎉");
+      alert("कोई गलत उत्तर नहीं है।");
       return;
     }
     activeQuestions = wrongList;
@@ -315,7 +330,7 @@ function showResults() {
   document.getElementById("retryBookmarkedBtn").onclick = () => {
     const bmList = allQuestions.filter((q) => bookmarks.has(q.id));
     if (bmList.length === 0) {
-      alert("आपने अभी तक कोई प्रश्न बुकमार्क नहीं किया है।");
+      alert("कोई प्रश्न बुकमार्क नहीं किया गया है।");
       return;
     }
     activeQuestions = bmList;
@@ -329,4 +344,4 @@ document.getElementById("restartBtn").addEventListener("click", () => {
   document.getElementById("startScreen").classList.remove("hidden");
 });
 
-loadQuizData();
+initQuiz();
