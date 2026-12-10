@@ -1,0 +1,23 @@
+{
+  "courses": [
+    {
+      "id": "bli-011",
+      "code": "BLI-011",
+      "title": "पुस्तकालय : एक परिचय",
+      "lessons": [
+        {
+          "unit": 1,
+          "title": "समाज में पुस्तकालय की भूमिका",
+          "pyq": { "file": "bli-011/u1-pyq.json", "count": 83, "ready": true },
+          "most": { "file": "bli-011/u1-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 2,
+          "title": "पुस्तकालयों के प्रकार एवं उनके कार्य",
+          "pyq": { "file": "bli-011/u2-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "bli-011/u2-most.json", "count": 0, "ready": false }
+        }
+      ]
+    }
+  ]
+}
