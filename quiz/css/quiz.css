@@ -423,3 +423,9 @@ body {
   flex-direction: column;
   gap: 10px;
 }
+.back-link, .dash-return {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
