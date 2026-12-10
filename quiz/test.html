@@ -27,9 +27,32 @@
     <!-- Start Screen -->
     <main id="startScreen" class="tg-container">
       <div class="tg-bubble welcome-card">
-        <div class="badge-tag" id="courseBadge">BLI-011 • विगत वर्षों के प्रश्न</div>
+        <div class="badge-tag" id="courseBadge">BLII-011 • विगत वर्षों के प्रश्न</div>
         <h2 id="lessonTitleStart">लोड हो रहा है...</h2>
         <p id="lessonDescStart">इस अध्याय के प्रश्नों की संख्या नीचे से चुनकर अभ्यास शुरू करें।</p>
+
+        <!-- Student Name & District Input -->
+        <div class="student-form">
+          <div class="input-group">
+            <label for="studentName">आपका नाम <span class="req">*</span></label>
+            <input
+              type="text"
+              id="studentName"
+              class="text-field"
+              placeholder="अपना पूरा नाम लिखें..."
+              required
+            />
+          </div>
+          <div class="input-group">
+            <label for="studentCity">जिला / शहर (वैकल्पिक)</label>
+            <input
+              type="text"
+              id="studentCity"
+              class="text-field"
+              placeholder="जैसे: नागौर, जयपुर..."
+            />
+          </div>
+        </div>
 
         <div class="mode-selector">
           <label>प्रश्नों की संख्या चुनें:</label>
@@ -94,8 +117,9 @@
     <main id="resultScreen" class="tg-container hidden">
       <div class="tg-bubble result-card">
         <div class="result-emoji" id="resultEmoji">🏆</div>
-        <h2>परीक्षण परिणाम</h2>
+        <h2 id="resultHeading">परीक्षण परिणाम</h2>
         <p class="result-sub" id="resultRemark"></p>
+        <p class="save-status" id="saveStatus"></p>
 
         <div class="stats-grid">
           <div class="stat-box">
