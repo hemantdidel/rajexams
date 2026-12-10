@@ -3,7 +3,8 @@
     {
       "id": "bli-011",
       "code": "BLI-011",
-      "title": "पुस्तकालय : एक परिचय",
+      "shortTitle": "पुस्तकालय : एक परिचय",
+      "title": "BLI-011 : पुस्तकालय : एक परिचय",
       "lessons": [
         {
           "unit": 1,
@@ -16,7 +17,99 @@
           "title": "पुस्तकालयों के प्रकार एवं उनके कार्य",
           "pyq": { "file": "bli-011/u2-pyq.json", "count": 0, "ready": false },
           "most": { "file": "bli-011/u2-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 3,
+          "title": "आधुनिक पुस्तकालय : सेवाएँ",
+          "pyq": { "file": "bli-011/u3-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "bli-011/u3-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 4,
+          "title": "पुस्तकालय विज्ञान के पाँच सूत्र",
+          "pyq": { "file": "bli-011/u4-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "bli-011/u4-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 5,
+          "title": "पुस्तकालय व्यवसाय एवं नैतिकता",
+          "pyq": { "file": "bli-011/u5-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "bli-011/u5-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 6,
+          "title": "पुस्तकालय विधान एवं सार्वजनिक पुस्तकालय प्रणाली",
+          "pyq": { "file": "bli-011/u6-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "bli-011/u6-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 7,
+          "title": "भारत में पुस्तकालय आंदोलन एवं संघ",
+          "pyq": { "file": "bli-011/u7-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "bli-011/u7-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 8,
+          "title": "प्रलेख : प्रकार एवं विशेषताएँ",
+          "pyq": { "file": "bli-011/u8-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "bli-011/u8-most.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 9,
+          "title": "अंतर्राष्ट्रीय पुस्तकालय संगठन (IFLA, UNESCO)",
+          "pyq": { "file": "bli-011/u9-pyq.json", "count": 0, "ready": false },
+          "most": { "file": "bli-011/u9-most.json", "count": 0, "ready": false }
         }
+      ]
+    },
+    {
+      "id": "blii-012",
+      "code": "BLII-012",
+      "shortTitle": "प्रलेख प्रसंस्करण एवं संगठन",
+      "title": "BLII-012 : प्रलेख प्रसंस्करण एवं संगठन",
+      "lessons": [
+        { "unit": 1, "title": "पुस्तकालय वर्गीकरण : परिचय एवं आवश्यकता", "pyq": { "file": "blii-012/u1-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-012/u1-most.json", "count": 0, "ready": false } },
+        { "unit": 2, "title": "वर्गीकरण की प्रमुख पद्धतियाँ (DDC, CC, UDC)", "pyq": { "file": "blii-012/u2-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-012/u2-most.json", "count": 0, "ready": false } },
+        { "unit": 3, "title": "दशमलव वर्गीकरण (DDC) की संरचना एवं प्रयोग", "pyq": { "file": "blii-012/u3-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-012/u3-most.json", "count": 0, "ready": false } },
+        { "unit": 4, "title": "द्विबिन्दु वर्गीकरण (CC) : मूलभूत श्रेणियाँ", "pyq": { "file": "blii-012/u4-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-012/u4-most.json", "count": 0, "ready": false } },
+        { "unit": 5, "title": "पुस्तकालय प्रसूचीकरण : उद्देश्य एवं स्वरूप", "pyq": { "file": "blii-012/u5-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-012/u5-most.json", "count": 0, "ready": false } },
+        { "unit": 6, "title": "AACR-2 एवं CCC प्रसूची संहिताएँ", "pyq": { "file": "blii-012/u6-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-012/u6-most.json", "count": 0, "ready": false } },
+        { "unit": 7, "title": "विषय शीर्षक एवं अनुक्रमणीकरण", "pyq": { "file": "blii-012/u7-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-012/u7-most.json", "count": 0, "ready": false } },
+        { "unit": 8, "title": "प्रलेखों का भौतिक प्रसंस्करण एवं रख-रखाव", "pyq": { "file": "blii-012/u8-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-012/u8-most.json", "count": 0, "ready": false } },
+        { "unit": 9, "title": "संग्रह विकास एवं भंडार सत्यापन", "pyq": { "file": "blii-012/u9-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-012/u9-most.json", "count": 0, "ready": false } }
+      ]
+    },
+    {
+      "id": "blii-013",
+      "code": "BLII-013",
+      "shortTitle": "सूचना स्रोत एवं सेवाएँ",
+      "title": "BLII-013 : सूचना स्रोत एवं पुस्तकालय सेवाएँ",
+      "lessons": [
+        { "unit": 1, "title": "सूचना स्रोत : प्राथमिक, द्वितीयक एवं तृतीयक", "pyq": { "file": "blii-013/u1-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-013/u1-most.json", "count": 0, "ready": false } },
+        { "unit": 2, "title": "संदर्भ ग्रंथ : शब्दकोश एवं विश्वकोश", "pyq": { "file": "blii-013/u2-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-013/u2-most.json", "count": 0, "ready": false } },
+        { "unit": 3, "title": "वार्षिकी, निर्देशिका एवं जीवनचरित स्रोत", "pyq": { "file": "blii-013/u3-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-013/u3-most.json", "count": 0, "ready": false } },
+        { "unit": 4, "title": "भौगोलिक एवं सांख्यिकीय सूचना स्रोत", "pyq": { "file": "blii-013/u4-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-013/u4-most.json", "count": 0, "ready": false } },
+        { "unit": 5, "title": "संदर्भ सेवा : संकल्पना एवं प्रकार", "pyq": { "file": "blii-013/u5-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-013/u5-most.json", "count": 0, "ready": false } },
+        { "unit": 6, "title": "सामयिक जागरूकता सेवा (CAS) एवं SDI", "pyq": { "file": "blii-013/u6-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-013/u6-most.json", "count": 0, "ready": false } },
+        { "unit": 7, "title": "प्रलेख आपूर्ति एवं अंतर-पुस्तकालय ऋण", "pyq": { "file": "blii-013/u7-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-013/u7-most.json", "count": 0, "ready": false } },
+        { "unit": 8, "title": "उपयोक्ता शिक्षा एवं सूचना साक्षरता", "pyq": { "file": "blii-013/u8-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-013/u8-most.json", "count": 0, "ready": false } },
+        { "unit": 9, "title": "ई-संसाधन एवं डिजिटल संदर्भ सेवाएँ", "pyq": { "file": "blii-013/u9-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-013/u9-most.json", "count": 0, "ready": false } }
+      ]
+    },
+    {
+      "id": "blii-014",
+      "code": "BLII-014",
+      "shortTitle": "पुस्तकालय स्वचालन एवं ICT",
+      "title": "BLII-014 : पुस्तकालयों में सूचना प्रौद्योगिकी",
+      "lessons": [
+        { "unit": 1, "title": "कंप्यूटर : मूलभूत परिचय एवं हार्डवेयर", "pyq": { "file": "blii-014/u1-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-014/u1-most.json", "count": 0, "ready": false } },
+        { "unit": 2, "title": "ऑपरेटिंग सिस्टम एवं एप्लीकेशन सॉफ्टवेयर", "pyq": { "file": "blii-014/u2-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-014/u2-most.json", "count": 0, "ready": false } },
+        { "unit": 3, "title": "पुस्तकालय स्वचालन : आवश्यकता एवं मॉड्यूल", "pyq": { "file": "blii-014/u3-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-014/u3-most.json", "count": 0, "ready": false } },
+        { "unit": 4, "title": "पुस्तकालय प्रबंधन सॉफ्टवेयर (Koha, SOUL)", "pyq": { "file": "blii-014/u4-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-014/u4-most.json", "count": 0, "ready": false } },
+        { "unit": 5, "title": "कंप्यूटर नेटवर्क एवं इंटरनेट प्रोटोकॉल", "pyq": { "file": "blii-014/u5-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-014/u5-most.json", "count": 0, "ready": false } },
+        { "unit": 6, "title": "पुस्तकालय नेटवर्क (INFLIBNET, DELNET)", "pyq": { "file": "blii-014/u6-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-014/u6-most.json", "count": 0, "ready": false } },
+        { "unit": 7, "title": "डिजिटल पुस्तकालय एवं संस्थागत निक्षेपागार", "pyq": { "file": "blii-014/u7-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-014/u7-most.json", "count": 0, "ready": false } },
+        { "unit": 8, "title": "साइबर सुरक्षा एवं सूचना प्रौद्योगिकी कानून", "pyq": { "file": "blii-014/u8-pyq.json", "count": 0, "ready": false }, "most": { "file": "blii-014/u8-most.json", "count": 0, "ready": false } }
       ]
     }
   ]
