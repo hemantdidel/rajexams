@@ -3,137 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BLII-011 PYQ Quiz | RajExams</title>
-  <link rel="stylesheet" href="css/quiz.css" />
-  <!-- Confetti / Flower Burst Library -->
-  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <title>CLIS ऑनलाइन टेस्ट सीरीज | RajExams</title>
+  <link rel="stylesheet" href="css/dashboard.css" />
 </head>
 <body>
-  <div class="tg-app">
-    <!-- Telegram Style Header -->
-    <header class="tg-header">
-      <div class="tg-bot-info">
-        <div class="tg-avatar">📚</div>
-        <div>
-          <h1 class="tg-title">RajExams CLIS Quiz Bot</h1>
-          <span class="tg-subtitle" id="headerSubtitle">BLII-011 • विगत वर्षों के 83 प्रश्न</span>
-        </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <a href="../index.html" class="back-home">← RajExams</a>
+        <h1>IGNOU CLIS ऑनलाइन टेस्ट सीरीज</h1>
+        <p>अध्यायवार विगत वर्षों के प्रश्न (PYQ) एवं अति महत्त्वपूर्ण प्रश्न</p>
       </div>
-      <div class="tg-actions">
-        <span class="tg-timer-pill" id="liveTimer" title="बीता हुआ समय">⏱ 00:00</span>
-        <button id="soundToggle" class="icon-btn" title="ध्वनि चालू/बंद">🔊</button>
-        <button id="themeToggle" class="icon-btn" title="थीम बदलें">🌙</button>
+      <button id="themeToggle" class="theme-btn" title="थीम बदलें">🌙</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Overall Progress Strip -->
+    <section class="summary-bar" id="summaryBar">
+      <div class="summary-item">
+        <span class="sum-num" id="totalCompleted">0</span>
+        <span class="sum-label">पूर्ण किए गए टेस्ट</span>
       </div>
-    </header>
-
-    <!-- Start Screen -->
-    <main id="startScreen" class="tg-container">
-      <div class="tg-bubble welcome-card">
-        <div class="badge-tag">IGNOU CLIS • BLII-011</div>
-        <h2>पुस्तकालय : एक परिचय (विगत वर्षों के प्रश्न)</h2>
-        <p>कुल <strong>83 विगत-वर्षों के PYQs</strong> (जून-2020 से दिसम्बर-2025 तक) विस्तृत व्याख्या सहित।</p>
-        <ul class="feature-list">
-          <li>🌸 सही उत्तर पर Telegram जैसा फूलों/कन्फेटी का जश्न</li>
-          <li>💡 हर प्रश्न के साथ परीक्षा वर्ष व सरल विवरण</li>
-          <li>⏱ कोई उलटी गिनती (Countdown) नहीं — अंत में कुल समय दिखेगा</li>
-        </ul>
-
-        <div class="mode-selector">
-          <label>प्रश्नों की संख्या चुनें:</label>
-          <div class="mode-buttons">
-            <button class="mode-btn active" data-count="25">25 प्रश्न</button>
-            <button class="mode-btn" data-count="50">50 प्रश्न (IGNOU पैटर्न)</button>
-            <button class="mode-btn" data-count="83">सभी 83 प्रश्न</button>
-          </div>
-        </div>
-
-        <div class="checkbox-row">
-          <input type="checkbox" id="shuffleCheck" />
-          <label for="shuffleCheck">प्रश्नों का क्रम बदलें (Shuffle Questions)</label>
-        </div>
-
-        <button id="startBtn" class="primary-btn">🚀 क्विज़ शुरू करें (Start Quiz)</button>
+      <div class="summary-item">
+        <span class="sum-num" id="totalAvailable">1</span>
+        <span class="sum-label">उपलब्ध टेस्ट</span>
       </div>
-    </main>
-
-    <!-- Quiz Screen -->
-    <main id="quizScreen" class="tg-container hidden">
-      <div class="progress-wrap">
-        <div class="progress-meta">
-          <span id="qCounter">प्रश्न 1 / 83</span>
-          <span id="scoreLive">सही: 0 | गलत: 0</span>
-        </div>
-        <div class="progress-bar">
-          <div class="progress-fill" id="progressFill"></div>
-        </div>
+      <div class="summary-item">
+        <span class="sum-num" id="avgAccuracy">0%</span>
+        <span class="sum-label">औसत सटीकता</span>
       </div>
+    </section>
 
-      <div class="tg-bubble question-card" id="questionCard">
-        <div class="q-top-row">
-          <span class="exam-badge" id="examBadge">जून-2023</span>
-          <button id="bookmarkBtn" class="bookmark-btn" title="सवाल बुकमार्क करें">☆ बुकमार्क</button>
-        </div>
-        <h3 class="q-text" id="questionText">प्रश्न लोड हो रहा है...</h3>
-        <div class="options-list" id="optionsList"></div>
+    <!-- 4 Subject Tabs -->
+    <nav class="subject-tabs" id="subjectTabs" aria-label="विषय चुनें"></nav>
 
-        <!-- Explanation Box (Hidden until answered) -->
-        <div class="explanation-box hidden" id="explanationBox">
-          <div class="exp-title">💡 विवरण (Explanation):</div>
-          <p id="explanationText"></p>
-        </div>
+    <!-- Active Subject Info & Search -->
+    <div class="course-banner" id="courseBanner">
+      <div>
+        <span class="course-code" id="activeCourseCode">BLI-011</span>
+        <h2 id="activeCourseTitle">पुस्तकालय : एक परिचय</h2>
       </div>
+      <input
+        type="search"
+        id="lessonSearch"
+        class="search-input"
+        placeholder="अध्याय (Lesson) खोजें..."
+      />
+    </div>
 
-      <div class="nav-controls">
-        <button id="prevBtn" class="secondary-btn">⬅ पिछला</button>
-        <button id="paletteToggleBtn" class="secondary-btn">🔢 सभी प्रश्न</button>
-        <button id="nextBtn" class="primary-btn">अगला ➡</button>
-      </div>
+    <!-- Lessons Grid -->
+    <section class="lessons-list" id="lessonsList"></section>
+  </main>
 
-      <!-- Question Palette Modal/Drawer -->
-      <div id="paletteBox" class="tg-bubble palette-box hidden">
-        <div class="palette-header">
-          <strong>प्रश्न पैलेट (किसी भी प्रश्न पर जाएँ)</strong>
-          <button id="closePalette" class="icon-btn">✖</button>
-        </div>
-        <div class="palette-grid" id="paletteGrid"></div>
-      </div>
-    </main>
+  <footer class="site-footer">
+    <p>© 2026 RajExams • CHOUDHARY HEMANT DIDEL</p>
+  </footer>
 
-    <!-- Result Screen -->
-    <main id="resultScreen" class="tg-container hidden">
-      <div class="tg-bubble result-card">
-        <div class="result-emoji" id="resultEmoji">🏆</div>
-        <h2>क्विज़ परिणाम (Result Scorecard)</h2>
-        <p class="result-sub" id="resultRemark">शानदार प्रदर्शन!</p>
-
-        <div class="stats-grid">
-          <div class="stat-box">
-            <span class="stat-val" id="resScore">0 / 0</span>
-            <span class="stat-lbl">कुल स्कोर</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-val" id="resAccuracy">0%</span>
-            <span class="stat-lbl">सटीकता (Accuracy)</span>
-          </div>
-          <div class="stat-box highlight-time">
-            <span class="stat-val" id="resTotalTime">00 मि 00 से</span>
-            <span class="stat-lbl">कुल लगा समय</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-val" id="resAvgTime">0 सेकंड</span>
-            <span class="stat-lbl">औसत समय / प्रश्न</span>
-          </div>
-        </div>
-
-        <div class="result-actions">
-          <button id="retryWrongBtn" class="secondary-btn">❌ गलत प्रश्नों का पुनः अभ्यास करें</button>
-          <button id="retryBookmarkedBtn" class="secondary-btn">⭐ बुकमार्क प्रश्न देखें</button>
-          <button id="restartBtn" class="primary-btn">🔄 फिर से शुरू करें</button>
-        </div>
-      </div>
-    </main>
-  </div>
-
-  <script src="js/quiz.js"></script>
+  <script src="js/dashboard.js"></script>
 </body>
 </html>
