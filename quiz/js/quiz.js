@@ -1,7 +1,10 @@
+// यहाँ चरण 1 से प्राप्त अपना Google Apps Script Web App URL पेस्ट करें
+const GOOGLE_SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycby-T-zT9vD7cBv9UdiWhxwhtyjCsLhLbBbZJ0wD-tMCSenBQBduFIFhjlqrAJ17Ebqb/exec";
+
 const params = new URLSearchParams(window.location.search);
-const courseId = params.get("course") || "bli-011";
-const jsonFile = params.get("file") || "bli-011/u1-pyq.json";
-const lessonTitle = params.get("title") || "समाज में पुस्तकालय की भूमिका";
+const courseId = params.get("course") || "blii-011";
+const jsonFile = params.get("file") || "blii-011/u1-pyq.json";
+const lessonTitle = params.get("title") || "समाज में पुस्तकालयों की भूमिका";
 const testType = params.get("type") === "MOST" ? "अति महत्त्वपूर्ण प्रश्न" : "विगत वर्षों के प्रश्न (PYQ)";
 
 let allQuestions = [];
@@ -13,6 +16,7 @@ let selectedCount = "all";
 let soundEnabled = true;
 let elapsedSeconds = 0;
 let timerInterval = null;
+let isRetryMode = false;
 
 const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
 
@@ -84,6 +88,12 @@ async function initQuiz() {
     document.body.classList.add("dark");
   }
 
+  // पहले से सेव किया गया नाम व शहर भरें
+  const savedName = localStorage.getItem("rajexams_student_name") || "";
+  const savedCity = localStorage.getItem("rajexams_student_city") || "";
+  document.getElementById("studentName").value = savedName;
+  document.getElementById("studentCity").value = savedCity;
+
   const backUrl = `index.html?course=${encodeURIComponent(courseId)}`;
   document.getElementById("backDashLink").href = backUrl;
   document.getElementById("finishDashBtn").href = backUrl;
@@ -124,12 +134,25 @@ document.getElementById("soundToggle").addEventListener("click", (e) => {
 });
 
 document.getElementById("startBtn").addEventListener("click", () => {
+  const nameVal = document.getElementById("studentName").value.trim();
+  const cityVal = document.getElementById("studentCity").value.trim();
+
+  if (!nameVal) {
+    alert("कृपया टेस्ट शुरू करने से पहले अपना नाम लिखें।");
+    document.getElementById("studentName").focus();
+    return;
+  }
+
+  localStorage.setItem("rajexams_student_name", nameVal);
+  localStorage.setItem("rajexams_student_city", cityVal);
+
   let pool = [...allQuestions];
   if (document.getElementById("shuffleCheck").checked) {
     pool.sort(() => Math.random() - 0.5);
   }
   const limit = selectedCount === "all" ? pool.length : parseInt(selectedCount, 10);
   activeQuestions = pool.slice(0, limit);
+  isRetryMode = false;
   beginQuiz();
 });
 
@@ -276,6 +299,27 @@ function renderPalette() {
   });
 }
 
+async function sendResultToGoogleSheet(payload) {
+  const statusEl = document.getElementById("saveStatus");
+  if (!GOOGLE_SHEET_WEBHOOK_URL || GOOGLE_SHEET_WEBHOOK_URL.includes("YOUR_GOOGLE")) {
+    statusEl.textContent = "";
+    return;
+  }
+
+  statusEl.textContent = "परिणाम रिकॉर्ड किया जा रहा है...";
+  try {
+    await fetch(GOOGLE_SHEET_WEBHOOK_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(payload)
+    });
+    statusEl.textContent = "✓ आपका परिणाम सफलतापूर्वक दर्ज कर लिया गया है।";
+  } catch {
+    statusEl.textContent = "";
+  }
+}
+
 function showResults() {
   stopStopwatch();
   document.getElementById("quizScreen").classList.add("hidden");
@@ -293,8 +337,13 @@ function showResults() {
   const mins = Math.floor(elapsedSeconds / 60);
   const secs = elapsedSeconds % 60;
   const avgSec = Math.round(elapsedSeconds / total);
+  const timeFormatted = `${mins} मि ${secs} से`;
 
-  // Save progress for Dashboard
+  const studentName = localStorage.getItem("rajexams_student_name") || "अभ्यर्थी";
+  const studentCity = localStorage.getItem("rajexams_student_city") || "-";
+
+  document.getElementById("resultHeading").textContent = `${studentName} — परीक्षण परिणाम`;
+
   try {
     const progress = JSON.parse(localStorage.getItem("rajexams_clis_progress") || "{}");
     progress[jsonFile] = { score: correct, total, accuracy };
@@ -303,8 +352,22 @@ function showResults() {
 
   document.getElementById("resScore").textContent = `${correct} / ${total}`;
   document.getElementById("resAccuracy").textContent = `${accuracy}%`;
-  document.getElementById("resTotalTime").textContent = `${mins} मि ${secs} से`;
+  document.getElementById("resTotalTime").textContent = timeFormatted;
   document.getElementById("resAvgTime").textContent = `${avgSec} सेकंड`;
+
+  if (!isRetryMode) {
+    sendResultToGoogleSheet({
+      name: studentName,
+      city: studentCity,
+      course: courseId.toUpperCase(),
+      lesson: lessonTitle,
+      type: testType,
+      score: correct,
+      total: total,
+      accuracy: accuracy,
+      time: timeFormatted
+    });
+  }
 
   if (accuracy >= 75) {
     document.getElementById("resultEmoji").textContent = "🏆";
@@ -323,6 +386,7 @@ function showResults() {
       alert("कोई गलत उत्तर नहीं है।");
       return;
     }
+    isRetryMode = true;
     activeQuestions = wrongList;
     beginQuiz();
   };
@@ -333,6 +397,7 @@ function showResults() {
       alert("कोई प्रश्न बुकमार्क नहीं किया गया है।");
       return;
     }
+    isRetryMode = true;
     activeQuestions = bmList;
     beginQuiz();
   };
