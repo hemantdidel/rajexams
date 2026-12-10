@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ऑनलाइन अभ्यास टेस्ट | RajExams</title>
+  <link rel="stylesheet" href="css/quiz.css" />
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+  <div class="tg-app">
+    <header class="tg-header">
+      <div class="tg-bot-info">
+        <a href="index.html" id="backDashLink" class="icon-btn back-link" title="सभी अध्याय">←</a>
+        <div>
+          <h1 class="tg-title" id="testHeading">अध्याय अभ्यास टेस्ट</h1>
+          <span class="tg-subtitle" id="testSubheading">RajExams CLIS टेस्ट सीरीज</span>
+        </div>
+      </div>
+      <div class="tg-actions">
+        <span class="tg-timer-pill" id="liveTimer" title="बीता हुआ समय">⏱ 00:00</span>
+        <button id="soundToggle" class="icon-btn" title="ध्वनि चालू/बंद">🔊</button>
+        <button id="themeToggle" class="icon-btn" title="थीम बदलें">🌙</button>
+      </div>
+    </header>
+
+    <!-- Start Screen -->
+    <main id="startScreen" class="tg-container">
+      <div class="tg-bubble welcome-card">
+        <div class="badge-tag" id="courseBadge">BLI-011 • विगत वर्षों के प्रश्न</div>
+        <h2 id="lessonTitleStart">लोड हो रहा है...</h2>
+        <p id="lessonDescStart">इस अध्याय के प्रश्नों की संख्या नीचे से चुनकर अभ्यास शुरू करें।</p>
+
+        <div class="mode-selector">
+          <label>प्रश्नों की संख्या चुनें:</label>
+          <div class="mode-buttons" id="modeButtons">
+            <button class="mode-btn" data-count="25">25 प्रश्न</button>
+            <button class="mode-btn" data-count="50">50 प्रश्न</button>
+            <button class="mode-btn active" data-count="all">सभी प्रश्न</button>
+          </div>
+        </div>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="shuffleCheck" />
+          <label for="shuffleCheck">प्रश्नों का क्रम बदलें (Shuffle)</label>
+        </div>
+
+        <button id="startBtn" class="primary-btn">अभ्यास शुरू करें</button>
+      </div>
+    </main>
+
+    <!-- Quiz Screen -->
+    <main id="quizScreen" class="tg-container hidden">
+      <div class="progress-wrap">
+        <div class="progress-meta">
+          <span id="qCounter">प्रश्न 1 / 83</span>
+          <span id="scoreLive">सही: 0 | गलत: 0</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="tg-bubble question-card">
+        <div class="q-top-row">
+          <span class="exam-badge" id="examBadge">PYQ</span>
+          <button id="bookmarkBtn" class="bookmark-btn">☆ बुकमार्क</button>
+        </div>
+        <h3 class="q-text" id="questionText"></h3>
+        <div class="options-list" id="optionsList"></div>
+
+        <div class="explanation-box hidden" id="explanationBox">
+          <div class="exp-title">💡 विवरण:</div>
+          <p id="explanationText"></p>
+        </div>
+      </div>
+
+      <div class="nav-controls">
+        <button id="prevBtn" class="secondary-btn">⬅ पिछला</button>
+        <button id="paletteToggleBtn" class="secondary-btn">🔢 सभी प्रश्न</button>
+        <button id="nextBtn" class="primary-btn">अगला ➡</button>
+      </div>
+
+      <div id="paletteBox" class="tg-bubble palette-box hidden">
+        <div class="palette-header">
+          <strong>प्रश्न सूची</strong>
+          <button id="closePalette" class="icon-btn">✖</button>
+        </div>
+        <div class="palette-grid" id="paletteGrid"></div>
+      </div>
+    </main>
+
+    <!-- Result Screen -->
+    <main id="resultScreen" class="tg-container hidden">
+      <div class="tg-bubble result-card">
+        <div class="result-emoji" id="resultEmoji">🏆</div>
+        <h2>परीक्षण परिणाम</h2>
+        <p class="result-sub" id="resultRemark"></p>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-val" id="resScore">0 / 0</span>
+            <span class="stat-lbl">कुल स्कोर</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-val" id="resAccuracy">0%</span>
+            <span class="stat-lbl">सटीकता</span>
+          </div>
+          <div class="stat-box highlight-time">
+            <span class="stat-val" id="resTotalTime">00 मि 00 से</span>
+            <span class="stat-lbl">कुल लगा समय</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-val" id="resAvgTime">0 सेकंड</span>
+            <span class="stat-lbl">औसत समय / प्रश्न</span>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button id="retryWrongBtn" class="secondary-btn">❌ गलत प्रश्नों का पुनः अभ्यास करें</button>
+          <button id="retryBookmarkedBtn" class="secondary-btn">⭐ बुकमार्क प्रश्न देखें</button>
+          <button id="restartBtn" class="primary-btn">🔄 पुनः प्रयास करें</button>
+          <a href="index.html" id="finishDashBtn" class="secondary-btn dash-return">📚 सभी अध्यायों पर वापस जाएँ</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/quiz.js"></script>
+</body>
+</html>
