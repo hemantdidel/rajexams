@@ -77,20 +77,20 @@
         {
           "unit": 1,
           "title": "वर्गीकरण के मूल तत्त्व (Basics of Classification)",
-          "pyq": { "file": "blii-012/u1-pyq.json", "count": 0, "ready": false },
-          "most": { "file": "blii-012/u1-most.json", "count": 0, "ready": false }
+          "pyq": { "file": "blii-012/u1-pyq.json", "count": 130, "ready": true },
+          "most": { "file": "blii-012/u1-most.json", "count": 159, "ready": true }
         },
         {
           "unit": 2,
           "title": "डीडीसी का उपयोग करके दस्तावेजों का वर्गीकरण करना (Classifying Documents Using DDC)",
-          "pyq": { "file": "blii-012/u2-pyq.json", "count": 0, "ready": false },
-          "most": { "file": "blii-012/u2-most.json", "count": 0, "ready": false }
+          "pyq": { "file": "blii-012/u2-pyq.json", "count": 88, "ready": true },
+          "most": { "file": "blii-012/u2-most.json", "count": 70, "ready": true }
         },
         {
           "unit": 3,
           "title": "प्रसूचीकरण के मूल तत्त्व (Basics of Cataloguing)",
-          "pyq": { "file": "blii-012/u3-pyq.json", "count": 0, "ready": false },
-          "most": { "file": "blii-012/u3-most.json", "count": 0, "ready": false }
+          "pyq": { "file": "blii-012/u3-pyq.json", "count": 81, "ready": true },
+          "most": { "file": "blii-012/u3-most.json", "count": 152, "ready": true }
         },
         {
           "unit": 4,
@@ -112,9 +112,15 @@
         },
         {
           "unit": 7,
-          "title": "विगत सत्रांत प्रश्न-पत्र (Full 50-50 MCQ Papers)",
-          "pyq": { "file": "blii-012/paper-1.json", "count": 0, "ready": false },
-          "most": { "file": "blii-012/paper-2.json", "count": 0, "ready": false }
+          "title": "विगत सत्रांत प्रश्न-पत्र : सेट 1 व 2 (Full 50-50 MCQ Papers)",
+          "pyq": { "file": "blii-012/paper-1.json", "count": 50, "ready": true },
+          "most": { "file": "blii-012/paper-2.json", "count": 50, "ready": true }
+        },
+        {
+          "unit": 8,
+          "title": "विगत सत्रांत प्रश्न-पत्र : सेट 3 (Full 50 MCQ Paper)",
+          "pyq": { "file": "blii-012/paper-3.json", "count": 50, "ready": true },
+          "most": { "file": "blii-012/paper-3.json", "count": 0, "ready": false }
         }
       ]
     },
@@ -162,9 +168,15 @@
         },
         {
           "unit": 7,
-          "title": "विगत सत्रांत प्रश्न-पत्र (Full 50-50 MCQ Papers)",
+          "title": "विगत सत्रांत प्रश्न-पत्र : सेट 1 व 2 (Full 50-50 MCQ Papers)",
           "pyq": { "file": "blii-013/paper-1.json", "count": 0, "ready": false },
           "most": { "file": "blii-013/paper-2.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 8,
+          "title": "विगत सत्रांत प्रश्न-पत्र : सेट 3 (Full 50 MCQ Paper)",
+          "pyq": { "file": "blii-013/paper-3.json", "count": 0, "ready": false },
+          "most": { "file": "blii-013/paper-3.json", "count": 0, "ready": false }
         }
       ]
     },
@@ -218,9 +230,15 @@
         },
         {
           "unit": 8,
-          "title": "विगत सत्रांत प्रश्न-पत्र (Full 50-50 MCQ Papers)",
+          "title": "विगत सत्रांत प्रश्न-पत्र : सेट 1 व 2 (Full 50-50 MCQ Papers)",
           "pyq": { "file": "blii-014/paper-1.json", "count": 0, "ready": false },
           "most": { "file": "blii-014/paper-2.json", "count": 0, "ready": false }
+        },
+        {
+          "unit": 9,
+          "title": "विगत सत्रांत प्रश्न-पत्र : सेट 3 (Full 50 MCQ Paper)",
+          "pyq": { "file": "blii-014/paper-3.json", "count": 0, "ready": false },
+          "most": { "file": "blii-014/paper-3.json", "count": 0, "ready": false }
         }
       ]
     }
