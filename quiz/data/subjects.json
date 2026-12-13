@@ -95,20 +95,20 @@
         {
           "unit": 4,
           "title": "AACR-2R का प्रयोग करके दस्तावेजों का प्रसूचीकरण करना (Cataloguing Documents Using AACR-2R)",
-          "pyq": { "file": "blii-012/u4-pyq.json", "count": 0, "ready": false },
-          "most": { "file": "blii-012/u4-most.json", "count": 0, "ready": false }
+          "pyq": { "file": "blii-012/u4-pyq.json", "count": 70, "ready": true },
+          "most": { "file": "blii-012/u4-most.json", "count": 112, "ready": true }
         },
         {
           "unit": 5,
           "title": "व्यवस्थापन नियम (Filing Rules)",
-          "pyq": { "file": "blii-012/u5-pyq.json", "count": 0, "ready": false },
-          "most": { "file": "blii-012/u5-most.json", "count": 0, "ready": false }
+          "pyq": { "file": "blii-012/u5-pyq.json", "count": 35, "ready": true },
+          "most": { "file": "blii-012/u5-most.json", "count": 113, "ready": true }
         },
         {
           "unit": 6,
           "title": "निधानीकरण तथा शेल्फ संशोधन (Shelving and Shelf Rectification)",
-          "pyq": { "file": "blii-012/u6-pyq.json", "count": 0, "ready": false },
-          "most": { "file": "blii-012/u6-most.json", "count": 0, "ready": false }
+          "pyq": { "file": "blii-012/u6-pyq.json", "count": 17, "ready": true },
+          "most": { "file": "blii-012/u6-most.json", "count": 54, "ready": true }
         },
         {
           "unit": 7,
