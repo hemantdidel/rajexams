@@ -133,14 +133,14 @@
         {
           "unit": 1,
           "title": "सूचना स्रोतों की श्रेणियाँ (Categories of Information Sources)",
-          "pyq": { "file": "blii-013/u1-pyq.json", "count": 0, "ready": false },
-          "most": { "file": "blii-013/u1-most.json", "count": 0, "ready": false }
+          "pyq": { "file": "blii-013/u1-pyq.json", "count": 0, "ready": true },
+          "most": { "file": "blii-013/u1-most.json", "count": 0, "ready": true }
         },
         {
           "unit": 2,
           "title": "सूचना स्रोतों के प्रकार (Types of Information Sources)",
-          "pyq": { "file": "blii-013/u2-pyq.json", "count": 0, "ready": false },
-          "most": { "file": "blii-013/u2-most.json", "count": 0, "ready": false }
+          "pyq": { "file": "blii-013/u2-pyq.json", "count": 0, "ready": true },
+          "most": { "file": "blii-013/u2-most.json", "count": 0, "ready": true }
         },
         {
           "unit": 3,
