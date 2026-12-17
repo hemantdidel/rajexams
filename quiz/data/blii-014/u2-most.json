@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "LibreOffice विंडोज ऑपरेटिंग सिस्टम पर नहीं चलता है।",
+    "options": ["सत्य", "असत्य"],
+    "answer": 1,
+    "explanation": "असत्य — यह Windows, Linux और macOS तीनों पर कार्य करता है।"
+  },
+  {
+    "id": 2,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "लिब्रेऑफिस वर्ड डॉक्यूमेंट को किस नाम से जाना जाता है?",
+    "options": ["वर्ड", "ओपन वर्ड", "राइटर (Writer)", "इनमें से कोई नहीं"],
+    "answer": 2,
+    "explanation": "इसे LibreOffice Writer कहा जाता है।"
+  },
+  {
+    "id": 3,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "Writer का डिफॉल्ट फाइल एक्सटेंशन क्या है?",
+    "options": [".odt", ".odp", ".ods", ".odd"],
+    "answer": 0,
+    "explanation": "OpenDocument Text का एक्सटेंशन .odt होता है।"
+  },
+  {
+    "id": 4,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "निम्नलिखित में से कौन-सा फाइल एक्सटेंशन OpenOffice/LibreOffice Writer से संबंधित है?",
+    "options": [".txt", ".odt", ".doc", ".csv"],
+    "answer": 1,
+    "explanation": ".odt ओपन डॉक्यूमेंट टेक्स्ट फाइलों का मानक एक्सटेंशन है।"
+  },
+  {
+    "id": 5,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "LibreOffice में वर्ड प्रोसेसिंग घटक है?",
+    "options": ["Writer", "Calc", "Impress", "MS-Word"],
+    "answer": 0,
+    "explanation": "Writer वर्ड प्रोसेसिंग एप्लीकेशन है।"
+  },
+  {
+    "id": 6,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "LibreOffice में स्प्रेडशीट घटक है?",
+    "options": ["Excel", "Impress", "Calc", "Draw"],
+    "answer": 2,
+    "explanation": "Calc स्प्रेडशीट एप्लीकेशन है।"
+  },
+  {
+    "id": 7,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "LibreOffice में पावरपॉइंट के समान घटक को किस नाम से जाना जाता है?",
+    "options": ["Draw", "Writer", "Impress", "Calc"],
+    "answer": 2,
+    "explanation": "Impress प्रेजेंटेशन बनाने वाला सॉफ्टवेयर है।"
+  },
+  {
+    "id": 8,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "LibreOffice Calc का डिफॉल्ट फाइल एक्सटेंशन क्या है?",
+    "options": [".odt", ".ods", ".odp", ".odd"],
+    "answer": 1,
+    "explanation": "OpenDocument Spreadsheet का डिफॉल्ट एक्सटेंशन .ods होता है।"
+  },
+  {
+    "id": 9,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "LibreOffice Calc में कोई भी फॉर्मूला ......... प्रतीक से शुरू होता है।",
+    "options": ["%", "&", "$", "="],
+    "answer": 3,
+    "explanation": "किसी भी स्प्रेडशीट (Calc या Excel) में फॉर्मूला बराबर चिह्न '=' से शुरू होता है।"
+  },
+  {
+    "id": 10,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "लिब्रेऑफिस सॉफ्टवेयर किन ऑपरेटिंग सिस्टम पर चलाया जा सकता है?",
+    "options": ["macOS पर", "Linux पर", "Windows पर", "Linux, Windows और macOS तीनों पर"],
+    "answer": 3,
+    "explanation": "लिब्रेऑफिस एक क्रॉस-प्लेटफॉर्म सूट है।"
+  },
+  {
+    "id": 11,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "लिब्रेऑफिस राइटर में डिफॉल्ट फॉन्ट साइज़ सामान्यतः क्या होता है?",
+    "options": ["10", "12 pt", "5", "8"],
+    "answer": 1,
+    "explanation": "लिब्रेऑफिस राइटर का डिफॉल्ट फॉन्ट साइज़ 12 pt होता है।"
+  },
+  {
+    "id": 12,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "जब हम लिब्रेऑफिस राइटर खोलते हैं तो कौन-सा डिफॉल्ट फॉन्ट होता है?",
+    "options": ["Liberation Serif", "Linux Biolinum", "Andalus", "इनमें से कोई नहीं"],
+    "answer": 0,
+    "explanation": "लिब्रेऑफिस राइटर का डिफॉल्ट फॉन्ट Liberation Serif होता है।"
+  },
+  {
+    "id": 13,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "लिब्रेऑफिस राइटर में फॉर्मूला बार खोलने के लिए शॉर्टकट कुंजी क्या है?",
+    "options": ["F2", "F4", "F5", "F6"],
+    "answer": 0,
+    "explanation": "F2 दबाने से राइटर में फॉर्मूला बार खुलता है।"
+  },
+  {
+    "id": 14,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "लिब्रेऑफिस राइटर तथा कैल्क में टेक्स्ट को कॉपी करने के लिए शॉर्टकट कुंजी है:",
+    "options": ["Alt+C", "Shift+C", "Ctrl+C", "Ctrl+L"],
+    "answer": 2,
+    "explanation": "Ctrl+C चयनित टेक्स्ट को कॉपी करने की मानक शॉर्टकट कुंजी है।"
+  },
+  {
+    "id": 15,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "राइटर में टेबल इंसर्ट करने के लिए शॉर्टकट कुंजी क्या है?",
+    "options": ["Ctrl+F2", "Ctrl+F3", "Ctrl+F12", "इनमें से कोई नहीं"],
+    "answer": 2,
+    "explanation": "Ctrl+F12 से LibreOffice Writer में टेबल इंसर्ट डायलॉग बॉक्स खुलता है।"
+  },
+  {
+    "id": 16,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "लिब्रेऑफिस सूट घटकों में शब्द प्रक्रिया, स्प्रेडशीट, प्रस्तुति, ग्राफिक्स, डेटाबेस, ड्राइंग और ......... उपकरण शामिल हैं।",
+    "options": ["अनुदेश", "चिह्न", "गणित (Math)", "चित्रकला"],
+    "answer": 2,
+    "explanation": "Math घटक गणितीय समीकरण संपादन हेतु है।"
+  },
+  {
+    "id": 17,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "लिब्रेऑफिस 115 से अधिक भाषाओं में उपलब्ध एक व्यापक कार्यालय उपकरण है।",
+    "options": ["सही", "गलत"],
+    "answer": 0,
+    "explanation": "सही — लिब्रेऑफिस 115 से अधिक भाषाओं का समर्थन करता है।"
+  },
+  {
+    "id": 18,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "कम्प्यूटर भंडारण तकनीक को सही विकासक्रम में व्यवस्थित करें: (i) Punched Card (ii) Magnetic Disc (iii) Floppy Disc (iv) Optical Disc",
+    "options": [
+      "(ii) (iii) (i) (iv)",
+      "(i) (iii) (ii) (iv)",
+      "(i) (ii) (iii) (iv)",
+      "(iv) (i) (ii) (iii)"
+    ],
+    "answer": 2,
+    "explanation": "सही विकासक्रम: पंच कार्ड → मैग्नेटिक डिस्क → फ्लॉपी डिस्क → ऑप्टिकल डिस्क (CD/DVD)।"
+  },
+  {
+    "id": 19,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "निम्न में से किसके द्वारा डेटा प्रविष्टि (Data Entry) नहीं की जा सकती है?",
+    "options": ["OCR/OMR", "COM (Computer Output Microfilm)", "Voice-recognition systems", "MICR"],
+    "answer": 1,
+    "explanation": "COM एक आउटपुट तकनीक है, इनपुट नहीं।"
+  },
+  {
+    "id": 20,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "निम्न में से कौन-सा 'अनाम FTP' (Anonymous FTP) को संदर्भित करता है?",
+    "options": [
+      "Internet file transfer protocol",
+      "Protocol that requires password",
+      "सार्वजनिक फाइल पहुँच जिसमें उपयोगकर्ता 'anonymous' नाम से बिना निजी खाते के लॉगिन करता है",
+      "None of these"
+    ],
+    "answer": 2,
+    "explanation": "Anonymous FTP में किसी विशिष्ट पासवर्ड या खाते के बिना सार्वजनिक फाइलें डाउनलोड की जा सकती हैं।"
+  },
+  {
+    "id": 21,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "निम्न में से कौन-सा कथन सत्य है?",
+    "options": [
+      "ROM is a read/write memory",
+      "PC points to the last instruction that was executed",
+      "Stack works on the principle of LIFO (Last-In First-Out)",
+      "All instructions affect the flag"
+    ],
+    "answer": 2,
+    "explanation": "स्टैक (Stack) डेटा संरचना हमेशा LIFO (जो अंत में आया, वह पहले बाहर) सिद्धांत पर कार्य करती है।"
+  },
+  {
+    "id": 22,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "मुद्रित प्रति के बिना स्क्रीन पर दर्शाए जाने वाले कम्प्यूटर निर्गत को क्या कहा जाता है?",
+    "options": ["Soft copy", "Hardware", "Hard copy", "None of these"],
+    "answer": 0,
+    "explanation": "मॉनिटर पर दिखने वाला डिजिटल आउटपुट 'Soft Copy' कहलाता है।"
+  },
+  {
+    "id": 23,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "कम्प्यूटर सिस्टम के प्रभावी संचालन से संबंधित प्रोग्रामों, प्रक्रियाओं और दस्तावेजों के सेट को कहा जाता है:",
+    "options": ["Software", "Hard copy", "Hardware", "Soft copy"],
+    "answer": 0,
+    "explanation": "इसे सॉफ्टवेयर (Software) कहा जाता है।"
+  },
+  {
+    "id": 24,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "कम्प्यूटर को बूट किए जाने पर निम्न में से किसे मुख्य मेमोरी में लोड किया जाता है?",
+    "options": [
+      "Internal command instructions",
+      "External command instructions",
+      "Utility programs",
+      "Word processing instructions"
+    ],
+    "answer": 0,
+    "explanation": "बूटिंग के दौरान ऑपरेटिंग सिस्टम के आंतरिक कमांड निर्देश मुख्य मेमोरी में लोड होते हैं।"
+  },
+  {
+    "id": 25,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "DOS चलाते समय एक पूरी फ्लॉपी डिस्क की दूसरी डिस्क पर अनुलिपि (कॉपी) बनाने के लिए किस कमांड का उपयोग किया जाता है?",
+    "options": ["COPY", "DISKCOPY", "CHKDSK", "TYPE"],
+    "answer": 1,
+    "explanation": "DISKCOPY कमांड पूरी डिस्क की हूबहू कॉपी बनाने में प्रयुक्त होती है।"
+  },
+  {
+    "id": 26,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "ऑब्जेक्ट-ओरिएंटेड सिस्टम में बुनियादी रन-टाइम एंटिटी क्या होते हैं?",
+    "options": ["Objects", "Abstraction", "Classes", "Inheritance"],
+    "answer": 0,
+    "explanation": "OOP सिस्टम में Objects मूलभूत रन-टाइम इकाइयाँ होती हैं।"
+  },
+  {
+    "id": 27,
+    "exam": "परीक्षोपयोगी प्रश्न",
+    "question": "कौन से दो अधिकार किसी प्रोसेस को एक्सेस मैट्रिक्स के कॉलम की प्रविष्टियाँ बदलने देते हैं?",
+    "options": [
+      "Copy and transfer",
+      "Copy and owner",
+      "Owner and transfer",
+      "Deny and copy"
+    ],
+    "answer": 1,
+    "explanation": "पुस्तक में दिए गए विकल्प के अनुसार (ब) Copy and owner।"
+  }
+]
